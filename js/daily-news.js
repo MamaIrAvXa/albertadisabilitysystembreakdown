@@ -9,6 +9,268 @@
    ─────────────────────────────────────────────────────────────── */
 const DAILY_NEWS = [
   {
+    date: "2026-11-28",
+    stream: "AISH / ADAP / CPP-D",
+    title: "Where Things Stand — November 28, 2026",
+    body: `Weekend check-in. Nothing new came out of the province on AISH or ADAP since Thursday in what I could read, and the law itself hasn't changed.
+
+## PAYMENTS
+**1. Energy Rebate: Monday, November 30 is the last day to fix your payment details if your payment failed.** I checked the page again tonight and there's no extension. No rebate payments go out after Monday.
+
+**2. Your January AISH and ADAP payment is still Friday, December 18.** That money has to last until the end of January, so plan for the long stretch.
+
+## IN THE LEGISLATURE
+Bill 41 still hasn't had Royal Assent. The Legislature is back on Monday.
+
+## STILL WAITING
+**Couples back pay:** still nothing in writing. Keep your statements.
+
+## DATES TO KEEP
+**Monday, November 30:** Energy Rebate cutoff
+
+**Friday, December 11:** Canada Child Benefit (early this month)
+
+**Thursday, December 17:** Canada Disability Benefit
+
+**Friday, December 18:** January AISH and ADAP payment
+
+**Tuesday, December 22:** January Income Support payment, and CPP and OAS
+
+**December 24 to January 3:** government offices and the Alberta Supports Contact Centre closed. They reopen Monday, January 4.
+
+If something on your statement looks wrong, the fillable forms are in **Take Action** on this site.
+
+If you're raising a child with a disability, see tonight's **Where Things Stand for Kids and Families**. If you're 65 or older, see **Where Things Stand for Seniors**.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-11-28",
+    stream: "Seniors Benefits CPP/CPPD",
+    title: "Where Things Stand for Seniors — November 28, 2026",
+    body: `## PAYMENTS
+**Energy Rebate:** if your $100 shows as failed, you have until **Monday, November 30** to fix your payment details. After that, no more payments go out.
+
+## IN THE LEGISLATURE
+**1. Bill 39, the care-abuse complaints bill, is scheduled for committee Monday night, with the final vote planned for Tuesday.** Committee is the last chance for changes, so **if you want your MLA to hear from you, reach out before Monday evening.**
+
+**2. Bill 41 and the Public Trustee:** I checked the bill itself. **The change to how the Public Trustee can invest clients' money starts when the government proclaims it, not the day the bill gets Royal Assent.** Neither has happened yet. I'm watching for both.
+
+**3. Bill 33** is still waiting for Royal Assent too.
+
+## COMING UP
+**1. OAS and GIS go up 0.4% in January.** Service Canada still hasn't posted the new dollar amounts. I'll share them when they're up.
+
+**2. If you worked in Argentina:** the social security agreement with Canada starts **Tuesday, December 1.** Service Canada's page still hasn't been updated. I'll share the forms when they're posted.
+
+## DATES TO KEEP
+**Monday, November 30:** Energy Rebate cutoff
+
+**Tuesday, December 1:** Canada and Argentina agreement starts
+
+**Thursday, December 17:** Seniors Benefit
+
+**Tuesday, December 22:** CPP and OAS
+
+**December 24 to January 3:** government offices closed, reopening Monday, January 4
+
+**Monday, January 25:** first 2027 Seniors Benefit
+
+**Wednesday, January 27:** first 2027 CPP and OAS
+
+Nothing else changed tonight in what I could read for Alberta seniors' benefits, care charges, or OAS, GIS and CPP amounts. I didn't read policy manuals, forms, consultations, or court and tribunal decisions.
+
+If you're on AISH or ADAP, see tonight's main **Where Things Stand**. If you're raising a child with a disability, see **Where Things Stand for Kids and Families**.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-11-28",
+    stream: "Children / FSCD",
+    title: "Where Things Stand for Kids and Families — November 28, 2026",
+    body: `Quiet night. Nothing new was filed this week that touches FSCD, PDD, schools or human rights.
+
+## MONEY FOR FAMILIES
+**1. The Canada Child Benefit comes early in December, on Friday, December 11, not the 20th.** That's 13 days from now.
+
+**2. The Alberta Child and Family Benefit paid yesterday was the last one of 2026.** The next one is in late February.
+
+**3.** No 2027 payment dates have been posted yet for either benefit.
+
+## STILL NOT LAW
+**Bill 33 has now been waiting 23 days for Royal Assent.** It's still not law, and the Education Act hasn't changed.
+
+## TURNING 18
+**Alberta's page for young people turning 18 still doesn't mention the Canada Disability Benefit.** It hasn't been updated since March 2023. **If your child is getting close to 18, ask about the Canada Disability Benefit yourself.** Don't wait for anyone to bring it up.
+
+## FSCD
+Every FSCD rate was checked again tonight, straight from the regulation. **Nothing changed.**
+
+## DATES TO KEEP
+**Tuesday, December 1:** school code of conduct deadline
+
+**Friday, December 11:** Canada Child Benefit (early)
+
+**Friday, December 18:** January AISH and ADAP payment
+
+**December 24 to January 3:** government offices closed
+
+**Monday, January 4:** flag rule takes effect
+
+**January 18 to February 5:** winter reading and math screening for Kindergarten to Grade 3
+
+Nothing else changed tonight in what I could read. I couldn't read the federal Orders in Council database or the federal bills site.
+
+If you're on AISH or ADAP, see tonight's main **Where Things Stand**. If you're 65 or older, see **Where Things Stand for Seniors**.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-11-27",
+    stream: "AISH / ADAP / CPP-D",
+    title: "Where Things Stand — November 27, 2026",
+    body: `## PAYMENTS
+**1. Energy Rebate: Monday, November 30 is the last day to fix your payment details if your payment failed.** No rebate payments go out after that.
+
+**2. Your January AISH and ADAP payment is still Friday, December 18.** That money has to last until the end of January, so plan for the long stretch.
+
+## THE PROVINCE'S MONEY UPDATE, IN MORE DETAIL
+I went back through the province's fall money update page by page. Two things stood out:
+
+**1. Social services spending (the ministry that runs AISH and ADAP) is forecast at about $11.3 billion this year.** That's $148 million more than budgeted. The update doesn't break it down, so there's no way to tell if any of that is AISH or ADAP.
+
+**2. The update says about $3.9 billion in surplus cash will be _"tentatively"_ split, with the final decision in June 2027.** But the document says it two different ways. In one place it says half goes to paying down debt. In another it says half goes into the Heritage Fund. **So I'm not going to tell you a Heritage Fund deposit is coming.**
+
+## IN THE LEGISLATURE
+Bill 41 still hasn't had Royal Assent. The Legislature is back on Monday.
+
+## FROM TODAY'S MESSAGES
+**1. Filing your taxes matters for your AISH or ADAP.** You can't get a CDB decision without your taxes filed, and until there's a decision on file, AISH and ADAP can take off a CDB deduction whether Ottawa pays you or not (the government's page says up to $200 a month). Applying for federal benefits is one of your responsibilities on both programs. **If paperwork is too much for you, ask for help.** That's what free tax clinics, social workers and this community are for.
+
+**2. If you're denied a personal benefit and the letter says you can't appeal, that isn't always the end.** Most of these letters say they'll reconsider if you send new information. Send it in writing, point to exactly where your proof is, and copy your MLA.
+
+**3. If your brand-name medication was suddenly switched to a generic, check whether your Special Authorization ran out.** Those approvals only last for a set time, and your doctor can send a renewal.
+
+## STILL WAITING
+**Couples back pay:** still nothing in writing. Keep your statements.
+
+## DATES TO KEEP
+**Monday, November 30:** Energy Rebate cutoff
+
+**Friday, December 11:** Canada Child Benefit (early this month)
+
+**Thursday, December 17:** Canada Disability Benefit
+
+**Friday, December 18:** January AISH and ADAP payment
+
+**Tuesday, December 22:** January Income Support payment, and CPP
+
+**December 24 to January 3:** government offices and the Alberta Supports Contact Centre closed. They reopen Monday, January 4.
+
+If something on your statement looks wrong, the fillable forms are in **Take Action** on this site.
+
+If you're raising a child with a disability, see tonight's **Where Things Stand for Kids and Families**. If you're 65 or older, see **Where Things Stand for Seniors**.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-11-27",
+    stream: "Seniors Benefits CPP/CPPD",
+    title: "Where Things Stand for Seniors — November 27, 2026",
+    body: `## PAYMENTS
+**Energy Rebate:** if your $100 shows as failed, you have until **Monday, November 30** to fix your payment details. After that, no more payments go out.
+
+## IN THE LEGISLATURE
+**1. Bill 39, the care-abuse complaints bill, passed second reading 43 to 14.** The government's schedule has it in committee Monday night and up for its final vote on Tuesday. **Committee is the last chance for changes, so if you want your MLA to hear from you, this weekend is the time.**
+
+**2. Bill 41** (the Public Trustee investment change) **and Bill 33** are still waiting for Royal Assent. Neither is law yet.
+
+## FROM OTTAWA
+I read the part of Ottawa's budget bill **(C-43)** about Service Canada. It's about sharing information between federal programs and using your SIN to confirm who you are. **It doesn't change what OAS, GIS or CPP pays.** It's a bill, not law yet.
+
+## COMING UP
+**1. OAS and GIS go up 0.4% in January.** Service Canada still hasn't posted the new dollar amounts. I'll share them when they're up.
+
+**2. If you worked in Argentina:** the social security agreement with Canada starts **Tuesday, December 1.** Service Canada's page still hasn't been updated. I'll share the forms when they're posted.
+
+## DATES TO KEEP
+**Monday, November 30:** Energy Rebate cutoff
+
+**Tuesday, December 1:** Canada and Argentina agreement starts
+
+**Thursday, December 17:** Seniors Benefit
+
+**Tuesday, December 22:** CPP and OAS
+
+**December 24 to January 3:** government offices closed, reopening Monday, January 4
+
+**Monday, January 25:** first 2027 Seniors Benefit
+
+**Wednesday, January 27:** first 2027 CPP and OAS
+
+Nothing else changed tonight in what I could read for Alberta seniors' benefits, care charges, or OAS, GIS and CPP amounts. I didn't read policy manuals, forms, consultations, or court and tribunal decisions.
+
+If you're on AISH or ADAP, see tonight's main **Where Things Stand**. If you're raising a child with a disability, see **Where Things Stand for Kids and Families**.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-11-27",
+    stream: "Children / FSCD",
+    title: "Where Things Stand for Kids and Families — November 27, 2026",
+    body: `## MONEY FOR FAMILIES
+**1. The Alberta Child and Family Benefit was paid today. It's the last one of 2026.** The next one isn't until late February, about 13 weeks away, so plan around Christmas.
+
+**2. The Canada Child Benefit comes early in December**, on Friday, December 11, not the 20th.
+
+**3.** No 2027 payment dates for either benefit have been posted yet.
+
+## FSCD: A TIMELINE WORTH KNOWING
+FSCD's internal instructions to its own staff were updated in November. They now tell workers to:
+
+**1. Contact you within 3 working days** of your file being assigned, to set up the assessment of your child's needs.
+
+**2. Finish that assessment within 15 working days** of your file being assigned.
+
+**3. Write down the reason on your file** if there's a delay.
+
+**One important limit: these are the department's instructions to its staff. They aren't a law or a regulation, so they don't give you a right you can enforce.** But if your assessment is taking longer, you can point to this and ask why, and ask them to put the reason in writing.
+
+**The same instructions don't mention the Canada Disability Benefit once.** If your child is getting close to 18, don't wait for FSCD to bring it up. Ask about it yourself.
+
+FSCD rates were checked again tonight, straight from the regulation. **Nothing changed.**
+
+## STILL NOT LAW
+**1. Bill 33 has now been waiting 22 days for Royal Assent.** It's still not law, and the Education Act hasn't changed.
+
+**2. Bill 39 passed second reading.** It changes the Protection for Persons in Care Act. It's not law, and the parts that matter start on a date the government sets later.
+
+## DATES TO KEEP
+**Tuesday, December 1:** school code of conduct deadline
+
+**Friday, December 11:** Canada Child Benefit (early)
+
+**Friday, December 18:** January AISH and ADAP payment
+
+**December 24 to January 3:** government offices closed
+
+**Monday, January 4:** flag rule takes effect
+
+**January 18 to February 5:** winter reading and math screening for Kindergarten to Grade 3
+
+Nothing else changed tonight in what I could read. I couldn't read the federal Orders in Council database or the federal bills site.
+
+If you're on AISH or ADAP, see tonight's main **Where Things Stand**. If you're 65 or older, see **Where Things Stand for Seniors**.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
     date: "2026-11-26",
     stream: "AISH / ADAP / CPP-D",
     title: "Where Things Stand — November 26, 2026",

@@ -1,5 +1,5 @@
 # ADSB Newsletter Manifest — FULL SITE (every git-tracked file, not PDFs only)
-# Generated: 2026-11-21 02:15 UTC | HEAD: 03c8080 | Format: <sha1-12>	<path>
+# Generated: 2026-11-28 02:15 UTC | HEAD: 86959a1 | Format: <sha1-12>	<path>
 # Next run: diff this list, AND run `git diff <last HEAD> HEAD` to catch content added inside js/*.js data files.
 ff42ba4d877f	.gitattributes
 a08450e005b2	.gitignore
@@ -7,6 +7,7 @@ a1ea988b5180	README.md
 908a1b337bd3	accommodation-emails.html
 5727c3a8a739	alertbar.png
 db0b58983c42	assets/adsb-logo.png
+352a9485a289	assets/alberta-disibility-card.png
 e1d3f60e4976	assets/card-front-facebook.png
 245f63f8ac5e	assets/heat-transfer.png
 4858d83e595a	assets/rose-pins.png
@@ -109,17 +110,18 @@ e438e7100435	audio/the-full-plain-language-library/5_Plain_Language_Get_Your_Own
 1c9fbb897398	audio/the-full-plain-language-library/7_Plain_Language_Write_To_Your_MLA_And_MP.mp3
 14e7f8c5cd15	audio/the-full-plain-language-library/8_Plain_Language_What_No_Action_Required_Really_Means.mp3
 a0db6ce003ac	audio/the-full-plain-language-library/9_Plain_Language_What_Your_Doctors_Letter_Needs_To_Say.mp3
+c9cf16cb4e41	cowork-newsletter-manifest.txt
 8b4197593958	css/styles.css
 4dcafd8303d8	cta-card.html
 90095b86efb3	fcssaa-package-section.html
 2082d2df8fa8	fcssaa.html
-d6005896ae48	index.html
+33a109274997	index.html
 051dbb806624	js/app.js
-b9d9a76399db	js/daily-news.js
+044ce4cf1044	js/daily-news.js
 789538019cd6	js/email-letters.js
-1c95e2f12730	js/faq.js
+92fca9343638	js/faq.js
 ccfb7d3e123f	js/field-notes (1).js
-ca83cd3e2dc6	js/field-notes.js
+ebc6d7c593a3	js/field-notes.js
 a4bd59dab381	js/legal-package-sender.js
 a1398ef03296	netlify-catchall-fix.toml
 ff383b5d2421	netlify-redirects-to-add.toml
