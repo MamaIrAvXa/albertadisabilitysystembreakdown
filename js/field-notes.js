@@ -16,6 +16,33 @@ const FIELD_NOTES = [
     blurb: "The longer breakdowns — the reasoning and the receipts behind the headlines. Peer information, not legal advice.",
     items: [
       {
+        title: "An easy way to tell your MLA what ADAP is doing to you (December 3, 2026)",
+        date: "2026-12-03",
+        streams: ["AISH / ADAP / CPP-D"],
+        body: `Cerebral Palsy Alberta's Alberta Ability Network has launched an email tool. You fill in your name and address, and **it sends a letter to your MLA asking them to back 4 changes before the $200 transition benefit ends on December 31, 2027:**
+
+**1. Keep the $200 transition benefit for good**, and give it to new ADAP clients too.
+
+**2. Stop clawing back the Canada Disability Benefit.**
+
+**3. Set benefits based on the real cost of living with a disability.**
+
+**4. Let people moved to ADAP choose their program** without new medical reports.
+
+[Send the letter: tinyurl.com/fixADAP](https://tinyurl.com/fixADAP)
+
+## A FEW THINGS TO KNOW BEFORE YOU CLICK
+**It asks for your name, email, street address and postal code.** Your address is how it finds your MLA.
+
+**Signing up also puts you on Barrier-Free Alberta's email list** for updates about this and other campaigns.
+
+**You can edit the letter before you send it.** Adding a line or two about how ADAP affects you makes it much stronger.
+
+**The numbers in the letter are CP Alberta's. ADSB hasn't checked them**, so if you're not sure of one, feel free to take it out.
+
+Prefer to write your own? Our **Email a Letter** section has ready-made letters you can send to your MLA.`
+      },
+      {
         title: "Civida tenants: about the porch light notices (November 27, 2026)",
         date: "2026-11-27",
         streams: ["General Topics", "AISH / ADAP / CPP-D", "Income Support", "Seniors Benefits CPP/CPPD"],
