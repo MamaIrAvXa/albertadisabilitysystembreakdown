@@ -11,6 +11,186 @@ const DAILY_NEWS = [
   {
     date: "2026-12-03",
     stream: "AISH / ADAP / CPP-D",
+    title: "Where Things Stand — December 3, 2026 (Evening)",
+    body: `A few things happened after this morning's update, so here's a quick evening add-on.
+
+## WHAT CHANGED TODAY
+**1. The legislature's fall sitting is over.** MLAs won't be back in the Legislature until the spring sitting.
+
+**2. A batch of bills got royal assent today, outside of a sitting.** Royal assent is the last step before a bill becomes law. That includes:
+
+**Bill 41**, the big financial bill (now SA 2026 c19)
+
+**Bill 39**, the health bill (SA 2026 c20)
+
+**Bill 44**, the justice and information bill (SA 2026 c21)
+
+**Becoming law doesn't mean every part starts today.** Many parts wait until the government "proclaims" them, which means it picks a start date. None of these parts have been proclaimed yet.
+
+**3. What Bill 41 means for you.** It changes some wording in the Income Support law about the notice people get when they owe certain money back. **That part doesn't start until it's proclaimed, so nothing changes for anyone today.** It also sets up a framework for a possible future Alberta tax credit. There's no amount and no date, so please don't count on it.
+
+**4. None of these bills changes the AISH Act.** Your AISH and ADAP rules are the same tonight.
+
+**5. What the Premier said in the Legislature on December 2.** From Hansard, the official record: she said AISH _"is now $1,940 per month, and it's going to continue to increase with an index rate."_ She also said ADAP lets people _"earn up to $45,000 per year"_ before their benefits are reduced to zero. **These are her words, not new rules.** The government's own ADAP fact sheet puts that limit at $45,240 a year.
+
+## PAYMENT DATES (checked again tonight)
+**1. Canada Disability Benefit:** Thursday, December 17 ($204.20)
+
+**2. AISH and ADAP January payment:** Friday, December 18
+
+**3. Income Support January payment:** Tuesday, December 22
+
+**4. CPP and OAS:** Tuesday, December 22
+
+## NEW ON THE WEBSITE
+If you're a parent with a child on an IPP, I made a new [IPP Meeting Companion](/pdfs/fscd/fillable/IPP%20Meeting%20Companion%20-%20Alberta.pdf) to help you get ready for school meetings. Details are in tonight's kids and families update.
+
+If you're raising a child with a disability, see tonight's **Where Things Stand for Kids and Families**. If you're 65 or older, see **Where Things Stand for Seniors**.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-03",
+    stream: "Seniors Benefits CPP/CPPD",
+    title: "Where Things Stand for Seniors — December 3, 2026 (Evening)",
+    body: `## WHAT CHANGED SINCE THIS MORNING
+This morning I said Bills 39 and 44 had passed their final vote but weren't law yet. **That changed today. Both got royal assent on December 3, along with Bills 33 and 41.** They're law now, but many parts still wait for a start date.
+
+## 1. BILL 39, THE CARE-ABUSE COMPLAINTS BILL (now SA 2026 c20)
+This changes the Protection for Persons in Care Act. **The way the bill is written, the new appeal rules don't wait for a proclamation.**
+
+**If you appeal a decision about abuse in care, you still have 15 days** after you're notified of the decision.
+
+**The appeal panel only looks at the Director's decision and file, and the investigator's report.**
+
+**You can't bring witnesses or new evidence to the appeal.**
+
+**The panel decides whether the decision was "reasonable."** It doesn't hear the whole complaint again from the start.
+
+**Protection against retaliation now also covers people who cooperate** with the Director or a compliance officer.
+
+**What this means for you: get everything in during the investigation, before the Director decides.** Tell the investigator about every witness, and hand over every document, photo and note you have. **You won't get another chance at the appeal.**
+
+One part of Bill 39, a new definition of "service provider," still waits for a proclamation.
+
+## 2. BILL 33 (now SA 2026 c22)
+The new hiring and training rules it adds to the Human Rights Act don't start until the government proclaims them, and that hasn't happened yet. Nothing changes yet for seniors' services. I'll let you know when it does.
+
+## 3. BILLS 41 AND 44 (now SA 2026 c19 and c21)
+The parts that touch the Public Trustee and Alberta health care insurance still wait for a proclamation. **No change yet to Public Trustee or Coverage for Seniors rules from these two.**
+
+## 4. PROCLAMATIONS
+No proclamations have been made since November 27.
+
+## STILL WAITING
+**OAS and GIS go up 0.4% in January. That's confirmed.** Service Canada still hasn't posted the new dollar amounts. I'll post them when they're up.
+
+## DATES TO KEEP
+**Tuesday, December 15:** next Alberta Gazette (this is where proclamations show up)
+
+**Thursday, December 17:** Alberta Seniors Benefit payment
+
+**Tuesday, December 22:** CPP and OAS payment
+
+**December 31:** Social Security Tribunal appeal rules change
+
+**January:** OAS and GIS up 0.4%
+
+If you're on AISH or ADAP, see tonight's main **Where Things Stand**. If you're raising a child with a disability, see **Where Things Stand for Kids and Families**.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-03",
+    stream: "Children / FSCD",
+    title: "Where Things Stand for Kids and Families — December 3, 2026 (Evening)",
+    body: `## NEW: IPP MEETING COMPANION
+I made a new tool for parents going into IPP meetings. An IPP is your child's Individualized Program Plan at school.
+
+**It's 6 pages. Print it and fill it in by hand before the meeting.** It walks you through:
+
+**1. Getting ready:** your child's strengths, what helps, your top 3 concerns, and what to bring
+
+**2.** Strengths, needs and where your child is right now
+
+**3.** Goals and how progress gets measured
+
+**4.** Accommodations and supports to ask about
+
+**5.** Support services and how your child's school day is going
+
+**6. Decisions, signing and next steps**, including what your signature means before you give it
+
+**You don't have to fill in every section. Short notes are enough.**
+
+[Get the IPP Meeting Companion (PDF)](/pdfs/fscd/fillable/IPP%20Meeting%20Companion%20-%20Alberta.pdf)
+
+## WHAT CHANGED SINCE THIS MORNING
+This morning I said 14 Alberta bills were waiting for royal assent and none of them were law. **That changed tonight. All 14 got royal assent on December 3, outside of a sitting.**
+
+**But royal assent isn't the same as starting.** Most of these bills come into force "on various dates" or "on proclamation," which means the government still has to pick a start date. **No proclamation has been made for any of the 14.**
+
+The ones that matter most for families:
+
+**1. Bill 33 (now SA 2026 c22).** Its changes to the Education Act and the new Human Rights Act section still wait for a proclamation. **They're not in force.**
+
+**2. Bill 35, the education and child care bill (now SA 2026 c17).** It comes into force on various dates. The bill was changed before it passed, and the final wording isn't posted yet. I'm checking which parts started today and I'll tell you when I know for sure.
+
+**3. Bill 36, the children and family services bill (now SA 2026 c16).** Every section waits for a proclamation. There's nothing in it about disability, FSCD or PDD.
+
+**4. Bill 43, the accessible parking bill (now SA 2026 c25).** It comes into force on various dates.
+
+The fall sitting is over, so the Legislature is done until spring.
+
+## NEW FEDERAL BENEFIT
+**A new Employment Insurance benefit for parents through adoption or surrogacy starts December 13**, along with a job-protected leave called Leave for Placement of Child. I'll post what it pays and who qualifies once I've read the law itself.
+
+## NO CHANGE
+**1. All 7 FSCD rates are the same:**
+
+**Mileage:** $0.12 per kilometre
+
+**Clothing and footwear:** up to $400 a year
+
+**Respite:** up to 240 hours a year
+
+**Parking:** up to $10 a day
+
+**Hotel:** up to $85 a day
+
+**Dental with no plan:** $250 a year
+
+**Medical cost-share:** above 2% of both parents' combined net income
+
+**2.** The FSCD Regulation runs until June 30, 2029.
+
+**3.** The FSCD policy manual hasn't been updated since February 20, 2026.
+
+**4.** No order made in December touches FSCD, PDD or the Education Act.
+
+## DATES TO KEEP
+**Monday, December 7:** the ID card change. An Alberta photo ID card application for anyone under 18 has to be made by a parent or guardian, and the age a young person can apply on their own moves from 12 to 14.
+
+**Friday, December 11:** Canada Child Benefit (paid early this month)
+
+**Sunday, December 13:** new EI benefit for adoption or surrogacy starts
+
+**Tuesday, December 15:** next Alberta Gazette
+
+**Monday, January 4, 2027:** Education Act section 13 changes start
+
+**Late February 2027:** next Alberta Child and Family Benefit. There's no December payment. November 27 was the last one for 2026.
+
+If you're on AISH or ADAP, see tonight's main **Where Things Stand**. If you're 65 or older, see **Where Things Stand for Seniors**.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-03",
+    stream: "AISH / ADAP / CPP-D",
     title: "Where Things Stand — December 3, 2026",
     body: `This is a catch-up after a few quiet days while I moved. It covers everything from November 30 to today.
 
