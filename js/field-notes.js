@@ -16,6 +16,100 @@ const FIELD_NOTES = [
     blurb: "The longer breakdowns — the reasoning and the receipts behind the headlines. Peer information, not legal advice.",
     items: [
       {
+        title: "Seen this video going around? Here's where those bills stand (December 4, 2026)",
+        date: "2026-12-04",
+        streams: ["General Topics"],
+        body: `There's a video going around saying Canada will become a "police state by Christmas" if Bills C-2, C-8 and C-9 pass. **I looked up all 3 in Parliament's own records. The video is out of date.**
+
+## BILL C-2 (Strong Borders Act)
+**Stuck.** It hasn't moved since September 2025. The government split it up:
+
+**The border and immigration parts became a different bill, C-12**, which became law in March 2026.
+
+**The privacy and police access parts became Bill C-22** (more on that below).
+
+## BILL C-8 (cyber security)
+**Already law.** It got royal assent on June 15, 2026.
+
+## BILL C-9 (Combatting Hate Act)
+**Already law.** It got royal assent on June 18, 2026. It changes the Criminal Code on hate propaganda, hate crimes, and access to religious and cultural places.
+
+## THE ONE TO WATCH: BILL C-22 (Lawful Access Act)
+This is the bill with the privacy concerns, and it's still moving. **The Senate passed it with changes on December 3, so it's back in the House of Commons.**
+
+What it does:
+
+**It makes it easier for police and CSIS to get information about who uses a phone or internet account.**
+
+**It can require phone, internet and app companies to build in ways to help police access information.**
+
+**It can require those companies to keep records of who contacted whom, when and from where** (called metadata) for up to a year.
+
+What people are saying:
+
+**Privacy groups, including the Canadian Civil Liberties Association, say it goes too far**, especially keeping metadata on everyone, not just people suspected of a crime.
+
+**The government says it has safeguards**, including oversight by judges.
+
+## WHY IT MATTERS FOR US
+Many of us use apps, phones and online services for our health, our appointments and our support networks. **If privacy is important to you, C-22 is the bill to read up on and the one to contact your MP about.**
+
+**As always, ADSB doesn't back any party.** I share what the bills say so you can make up your own mind.
+
+## PARLIAMENT'S OWN RECORDS
+[Bill C-22 on LEGISinfo](https://www.parl.ca/LegisInfo/en/bill/45-1/c-22)
+
+[Bill C-8 on LEGISinfo](https://www.parl.ca/LegisInfo/en/bill/45-1/c-8)
+
+[Bill C-9 on LEGISinfo](https://www.parl.ca/LegisInfo/en/bill/45-1/c-9)
+
+[Bill C-12 on LEGISinfo](https://www.parl.ca/LegisInfo/en/bill/45-1/c-12)`
+      },
+      {
+        title: "Good news: Manitoba Children's Special Allowance settlement money won't affect your AISH, ADAP or Income Support (December 4, 2026)",
+        date: "2026-12-04",
+        streams: ["AISH / ADAP / CPP-D", "Income Support", "General Topics"],
+        body: `On December 4, 2026, the government sent out two policy updates, one for AISH and ADAP and one for Income Support. **Both take effect right away.**
+
+## WHAT IS THIS SETTLEMENT?
+The Children's Special Allowance is a federal benefit paid to agencies for children in their care. **Between January 1, 2005 and March 31, 2019, Manitoba kept that money instead of using it for the children.** A class action lawsuit was settled, and people who were in care in Manitoba during those years can now claim money. Payments range from $150 to $86,000 plus interest, depending on how many months you were in care.
+
+## WHAT ALBERTA DECIDED
+**AISH and ADAP:**
+
+**1. Settlement payments are NOT counted as income.**
+
+**2. The money is exempt as an asset. So is anything you buy with it.**
+
+**3.** The Minister made this exemption by Ministerial Order.
+
+**Income Support (Expected to Work and Barriers to Full Employment):**
+
+**1. The payments are exempt as income and as an asset**, including anything you buy with them.
+
+**2.** This was done by Ministerial Order 2026-042.
+
+**Funeral Benefits for Low Income Albertans was updated too**, so the payment doesn't count against survivors or the estate.
+
+**What this means: if you get this money, your benefits stay the same.** Keep the letter or paperwork that shows where the money came from, in case your local AISH or ADAP office asks.
+
+## DO YOU QUALIFY? THE DEADLINE IS JANUARY 5, 2027
+If you were in the care of a Child and Family Services agency in Manitoba at any time between January 1, 2005 and March 31, 2019, you may be able to claim. **That's only about a month away.**
+
+**Website:** [www.csasettlement.com](https://www.csasettlement.com)
+
+**Support line:** 1-844-947-7101 (toll free) or 204-947-7101
+
+**If you were in the care of a Métis agency, there's a separate class action.** Call 1-877-835-4546.
+
+**If you know someone who grew up in care in Manitoba, please share this with them.** Lots of people don't know this money exists.
+
+## THE GOVERNMENT'S NOTICES
+[AISH and ADAP policy update (image)](/pdfs/aish-adap/program-policy-manual-updates/PPMUDIA%2004-12-2026.jpg)
+
+[Income Support policy update (image)](/pdfs/income-support/PMUIS%2004-12-2026.jpg)`
+      },
+      {
         title: "An easy way to tell your MLA what ADAP is doing to you (December 3, 2026)",
         date: "2026-12-03",
         streams: ["AISH / ADAP / CPP-D"],

@@ -144,8 +144,20 @@ The ones that matter most for families:
 
 The fall sitting is over, so the Legislature is done until spring.
 
-## NEW FEDERAL BENEFIT
-**A new Employment Insurance benefit for parents through adoption or surrogacy starts December 13**, along with a job-protected leave called Leave for Placement of Child. I'll post what it pays and who qualifies once I've read the law itself.
+## NEW FEDERAL BENEFIT FOR ADOPTION OR SURROGACY
+**A new Employment Insurance benefit for parents through adoption or surrogacy starts December 13**, along with a job-protected leave called Leave for Placement of Child. I read the law itself tonight. Here's what it says:
+
+**1. Up to 15 weeks of benefits.**
+
+**2. 55% of your average weekly insurable earnings**, up to a maximum of $729 a week in 2026.
+
+**3. You need at least 600 hours of insurable work** in your qualifying period. For most people, that's the 52 weeks before your claim starts.
+
+**4. There's a one-week waiting period.**
+
+**5. If two parents both qualify, they share the 15 weeks.** They don't each get 15.
+
+I'm still checking whether any Alberta payment could reduce it, and I'll post what I find.
 
 ## NO CHANGE
 **1. All 7 FSCD rates are the same:**
