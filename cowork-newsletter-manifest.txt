@@ -1,5 +1,5 @@
 # ADSB Newsletter Manifest — FULL SITE (every git-tracked file, not PDFs only)
-# Generated: 2026-12-05 02:17 UTC | HEAD: 9be92c9 | Format: <sha1-12>	<path>
+# Generated: 2026-12-05 02:40 UTC | HEAD: bad78cc | Format: <sha1-12>	<path>
 # Next run: diff this list, AND run `git diff <last HEAD> HEAD` to catch content added inside js/*.js data files.
 ff42ba4d877f	.gitattributes
 a08450e005b2	.gitignore
@@ -117,7 +117,7 @@ a0db6ce003ac	audio/the-full-plain-language-library/9_Plain_Language_What_Your_Do
 2082d2df8fa8	fcssaa.html
 33a109274997	index.html
 e0f7ef7726b0	js/app.js
-c68548203888	js/daily-news.js
+0889dd61da7d	js/daily-news.js
 789538019cd6	js/email-letters.js
 92fca9343638	js/faq.js
 ccfb7d3e123f	js/field-notes (1).js
