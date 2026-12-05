@@ -9,6 +9,152 @@
    ─────────────────────────────────────────────────────────────── */
 const DAILY_NEWS = [
   {
+    date: "2026-12-04",
+    stream: "AISH / ADAP / CPP-D",
+    title: "Where Things Stand — December 4, 2026",
+    body: `Quiet day from the province. The AISH and ADAP law hasn't changed.
+
+## PAYMENT DATES (checked again tonight)
+**1. Canada Disability Benefit:** Thursday, December 17 ($204.20)
+
+**2. AISH and ADAP January payment:** Friday, December 18
+
+**3. Income Support January payment:** Tuesday, December 22
+
+**4. CPP and OAS:** Tuesday, December 22
+
+**Your January AISH and ADAP money comes early, before Christmas.** That means it's a long stretch until the next payment. If you can, plan for it now so January doesn't sneak up on you.
+
+## WAITING ON A BACK-DATED DISABILITY TAX CREDIT?
+The federal Taxpayers' Ombudsperson (the watchdog for the CRA) says **the CRA is taking up to 29 weeks to process complex tax adjustments right now. Their standard is 20 weeks.** The Ombudsperson says this can hit people who were approved for the disability tax credit for past years.
+
+So if you were approved for back years and your refund or benefit still hasn't shown up, **the delay may not be your fault.** You can complain to the Taxpayers' Ombudsperson if it's dragging on.
+
+## COUPLES BACK PAY
+**The 88% couples rule is gone.** It was repealed by Alberta Regulation 244/2026. But there's still no date or amount in writing for the back pay. **Hang on to every payment statement from August on**, so you can check it when it comes.
+
+## FEDERAL MONEY FOR EMPLOYMENT GROUPS
+The federal government opened applications for its **Opportunities Fund for Persons with Disabilities.** It's money for organizations that help disabled people find and keep work, **not a payment to you.** Organizations have until **February 10, 2027** to apply. If there's a local group you use, let them know.
+
+## STILL THE SAME
+**1. AISH:** $1,940 a month
+
+**2. ADAP:** $1,740 a month
+
+**3. Child benefit:** $300 for the first child, $117 for the second, $88 for the third, $59 for the fourth, and $30 for each child after that
+
+If you're raising a child with a disability, see tonight's **Where Things Stand for Kids and Families**. If you're 65 or older, see **Where Things Stand for Seniors**.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-04",
+    stream: "Seniors Benefits CPP/CPPD",
+    title: "Where Things Stand for Seniors — December 4, 2026",
+    body: `## NOTHING CHANGED TONIGHT
+Seniors Benefit amounts, care charges, and OAS, GIS and CPP payment amounts are all the same tonight.
+
+## A CLEAR-UP ON THE DECEMBER 31 TRIBUNAL CHANGE
+Earlier this week I mentioned that the Social Security Tribunal's appeal rules change on December 31. I've now read the new rules side by side with the current ones. **On the parts I read, the deadlines don't move:**
+
+**1.** If you lose an OAS, GIS or CPP disability decision at the Tribunal's first level, **you still have 90 days** from getting the decision in writing to ask the Appeal Division for permission to appeal.
+
+**2. The outside limit is still 1 year.**
+
+**3.** The reasons the Appeal Division can give permission are the same.
+
+The change is mostly about moving Employment Insurance appeals to a new board. **So if you're in the middle of an OAS, GIS or CPP appeal, keep your deadlines the same.**
+
+## THE FALL BILLS
+Bills 33, 39, 41 and 44 got royal assent on December 3. **Nothing has been proclaimed since.** Bill 44's health insurance part doesn't mention seniors or Coverage for Seniors at all. Nothing to act on yet.
+
+## STILL WAITING
+**OAS and GIS go up 0.4% in January. That's confirmed.** Service Canada still hasn't posted the new dollar amounts. I'll post them when they're up.
+
+**The full provincial fuel tax pause runs until December 31.** The province is projecting partial relief for January to March, but the rate hasn't been set yet.
+
+## DATES TO KEEP
+**1. Tuesday, December 15:** next Alberta Gazette
+
+**2. Thursday, December 17:** Alberta Seniors Benefit payment
+
+**3. Tuesday, December 22:** CPP and OAS payment
+
+**4. December 31:** full provincial fuel tax pause ends (partial relief projected for January to March)
+
+**5. January:** OAS and GIS up 0.4%
+
+**6. Monday, January 25, 2027:** first Alberta Seniors Benefit payment of 2027
+
+**7. Wednesday, January 27, 2027:** first CPP and OAS payment of 2027
+
+If you're on AISH or ADAP, see tonight's main **Where Things Stand**. If you're raising a child with a disability, see **Where Things Stand for Kids and Families**.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-04",
+    stream: "Children / FSCD",
+    title: "Where Things Stand for Kids and Families — December 4, 2026",
+    body: `## NEW: HELP WITH THE COST OF A GUARDIANSHIP REVIEW
+If you're the guardian of an adult child, you may have to go back to court at some point to review your guardianship order. Alberta has a page explaining how, and here's what it says:
+
+**1. A review usually takes about 6 months**, from when your paperwork is ready to go to court until the court decides.
+
+**2. If you miss a court-ordered review deadline, you don't lose your guardianship.** You're still the guardian, but you still have to complete the review.
+
+**3. The court filing fee is up to $100.**
+
+**4. If the costs are a hardship for you and your adult child, you can apply to have some of them covered by the government.** When you mark hardship on your court application, they'll send you a form called the Hardship Application for Costs Against the Crown.
+
+**The one cost the regulation clearly covers is the capacity assessment fee.** It pays up to $500 or $700, depending on what the assessment covers, and only once per adult per calendar year. **It applies to reviews, not just first applications.**
+
+## WAITING ON A BACK-DATED DISABILITY TAX CREDIT?
+The CRA's watchdog, the Taxpayers' Ombudsperson, says **complex tax adjustments are taking up to 29 weeks right now, against a 20-week standard.** The Ombudsperson says this can affect people approved for the disability tax credit for past years. If your child was approved for back years and the money hasn't come yet, this may be why.
+
+## BILL 33
+**Bill 33 is now law (SA 2026 c22), but the parts that affect disabled students still aren't in force.** The suspension and expulsion changes to the Education Act and the new Human Rights Act section both wait for a proclamation, and there hasn't been one.
+
+## NO CHANGE
+**1. All 7 FSCD rates are the same:**
+
+**Mileage:** $0.12 per kilometre
+
+**Clothing and footwear:** up to $400 a year
+
+**Respite:** up to 240 hours a year
+
+**Parking:** up to $10 a day
+
+**Hotel:** up to $85 a day
+
+**Dental with no plan:** $250 a year
+
+**Medical costs:** covered above 2% of both parents' combined net income
+
+**2.** The FSCD policy manual still shows only one update all year, from February 20, 2026.
+
+## DATES TO KEEP
+**1. Monday, December 7:** the ID card change. An Alberta photo ID card application for anyone under 18 has to be made by a parent or guardian, and the age a young person can apply on their own moves from 12 to 14.
+
+**2. Friday, December 11:** Canada Child Benefit (paid early this month)
+
+**3. Sunday, December 13:** new EI benefit for adoption or surrogacy starts
+
+**4. Tuesday, December 15:** next Alberta Gazette
+
+**5. Monday, January 4, 2027:** Education Act section 13 changes start
+
+**6. Late February 2027:** next Alberta Child and Family Benefit. November 27 was the last one for 2026, so that's about 13 weeks with no payment, right across Christmas. Plan for it if you can.
+
+If you're on AISH or ADAP, see tonight's main **Where Things Stand**. If you're 65 or older, see **Where Things Stand for Seniors**.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
     date: "2026-12-03",
     stream: "AISH / ADAP / CPP-D",
     title: "Where Things Stand — December 3, 2026 (Evening)",
