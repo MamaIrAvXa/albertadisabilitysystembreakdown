@@ -16,6 +16,99 @@ const FIELD_NOTES = [
     blurb: "The longer breakdowns — the reasoning and the receipts behind the headlines. Peer information, not legal advice.",
     items: [
       {
+        title: "If you got the employment services letter and it scared you (December 5, 2026)",
+        date: "2026-12-05",
+        streams: ["AISH / ADAP / CPP-D"],
+        body: `A lot of you who were moved from AISH to ADAP are getting letters saying employment services will contact you. One line says that if you refuse to take part, your ADAP eligibility _"may be impacted."_
+
+A member put into words what a lot of you are feeling about that line. **If that line scared you, you're not alone, and your fear makes sense.** You have options. You can take part in a way that protects you, and you can also reapply for AISH. Here's what you can do, and what to expect.
+
+## 1. WHAT THE MINISTER HAS PUT IN WRITING
+In a letter to ADSB on October 29, the Minister wrote:
+
+**If an ADAP client can't get a job, they stay eligible for ADAP financial and health benefits**, as long as they still meet the program rules.
+
+**If someone isn't taking part, the first step is to understand and address their barriers**, before any compliance measures.
+
+**Before any decision, you get the chance to explain your circumstances**, and you're told in writing about the decision and your review or appeal rights.
+
+**The employment companies don't diagnose you, and they don't make decisions about your benefits.**
+
+## 2. WHO WILL CALL YOU
+**AKG Canada** handles Edmonton and the north. **Serco (EmployNext)** handles Calgary and the south. They call it an employment readiness assessment. It ends with an "action plan."
+
+## 3. WHAT THEY ASK
+Members who went through it wrote down every question. The guides are here:
+
+[North (AKG): What They Ask](/pdfs/aish-adap/september-2026-docs/ADSB_What_They_Ask_Alberta_North_Sept2026.pdf)
+
+[South (Serco area): What They Ask](/pdfs/aish-adap/september-2026-docs/ADSB_What_They_Ask_Alberta_South_Sept2026.pdf)
+
+In short, expect questions about:
+
+**who you are:** name, birth date, contact, partner
+
+**your home:** who you live with, rent, how stable it is, transportation, phone and internet
+
+**your support network**
+
+**your days:** your routine, and your good days and bad days. In the north, this came up 3 times.
+
+**education**, reading and writing, digital skills, managing money, budgeting and taxes
+
+**communication**, problem solving and motivation
+
+**past jobs**, why they ended, volunteering
+
+**work goals**, strengths and accommodations
+
+**your health:** the type of condition, medications, who treats you, how it affects your daily life
+
+**in the south:** a consent to share your information in a database called Compass, read out near the end
+
+## 4. WHAT TO KNOW BEFORE YOU GO
+**You don't have to name your diagnosis.** You can say it's medically diagnosed and leave it there, and you can decline to hand over reports. In both accounts, that was accepted. If you're told otherwise, ask for it in writing.
+
+**Answer for your worst days, not your best.** Say how often bad days come and how unpredictable they are.
+
+**You can do it in person, by phone or online, and you can bring someone with you.** If you need to stop, stop. It can be split into more than one session.
+
+**Ask for accommodations in writing before the day:** breaks, a quiet room, a shorter session.
+
+**Read the consent form before you sign.** If you're asked to consent to Compass and you want to know what happens if you say no, ask in writing first.
+
+**Read the action plan they send you.** If it makes you sound more capable than you are, reply in writing and correct it.
+
+**If you're reapplying for AISH, tell them**, and ask them to note it on your file.
+
+## 5. FORMS AND EMAILS THAT PROTECT YOU
+**Barriers to Employment notice**, tells them in writing what stands in your way: [fill on screen](/pdfs/aish-adap/fillable/Fillable_Employment_Barriers_Notice_July2026.pdf) or [print and write](/pdfs/aish-adap/fillable/ADAP_Employment_Barriers_Notice_PrintAndWrite_July2026.pdf)
+
+**Ready-made emails:** send your barriers notice, ask for accommodation at an appointment, ask to be contacted in writing instead of by phone, and follow up when nobody answers: [Accommodation emails](/accommodation-emails.html)
+
+**Ask to record your meeting:** [Recording Accommodation Request, with guide](/pdfs/aish-adap/fillable/september-2026-updates/Fillable_Recording_Accommodation_Request_with_guide.pdf)
+
+**In the [Email a Letter](/#email-letters) section**, you'll find "ADAP employment participation: what is required, in writing," "Confirm what you said on an employment call," and "Disclosure at an employment assessment: raise it with your MLA."
+
+## 6. REAPPLYING FOR AISH IS AN OPTION
+**If your doctor or psychiatrist says you can't work, you can reapply for AISH.** Nobody at these appointments is likely to mention it. It's a separate process you start yourself, and there's no deadline.
+
+**If you were moved from AISH to ADAP, the government covers one medical report for your AISH application.** Ask your local AISH or ADAP office how your doctor gets paid before the report is done.
+
+**The strongest report comes from a doctor who knows you well and explains why you can't reliably work**, not just your diagnosis.
+
+[Application to go back to AISH (DS2444A)](/pdfs/aish-adap/fillable/DS2444A_fillable_Rev2026-10.pdf)
+
+[My video walking through Part A of the application](https://youtu.be/SpHDPt5d1iI)
+
+[Doctor's form, with a guide (DS2444B)](/pdfs/aish-adap/fillable/september-2026-updates/DS2444B_fillable_with_guide_BOUND.pdf)
+
+## 7. NOTHING CAN BE CUT WITHOUT A LETTER
+**If your benefits are ever reduced or stopped, you get it in writing, and you can appeal within 30 days of getting that letter:** [alberta.ca/appeal-aish-decision](https://www.alberta.ca/appeal-aish-decision)
+
+**Keep every letter. Write down every call:** the date, the time, who you spoke to and what was said.`
+      },
+      {
         title: "CMHA Edmonton's plain-language AISH and ADAP guide, and free courses (December 5, 2026)",
         date: "2026-12-05",
         streams: ["AISH / ADAP / CPP-D"],
