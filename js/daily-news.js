@@ -9,6 +9,179 @@
    ─────────────────────────────────────────────────────────────── */
 const DAILY_NEWS = [
   {
+    date: "2026-12-05",
+    stream: "AISH / ADAP / CPP-D",
+    title: "Where Things Stand — December 5, 2026",
+    body: `A quiet day for AISH and ADAP law. Nothing changed in the regulation tonight, and nothing new came from the province or Ottawa. But there's one federal thing worth knowing.
+
+## 1. A FEDERAL BILL WOULD MAKE THE DISABILITY TAX CREDIT EASIER TO GET
+The federal budget bill, **C-43**, would change who can sign the Disability Tax Credit (DTC) form:
+
+**A doctor or nurse practitioner could certify it by confirming a diagnosis from a list of more than 40 conditions.** The list includes legal blindness, severe cerebral palsy, Down syndrome, severe intellectual disability, schizophrenia, paraplegia, quadriplegia, and kidney failure needing lifelong dialysis.
+
+**Physiotherapists, occupational therapists, speech-language pathologists and podiatrists could sign for some impairments.**
+
+**It's at second reading. It is NOT law, and nothing changes until it passes.** If you need the DTC, don't wait on this bill to apply. **The DTC is the door to the Canada Disability Benefit.**
+
+## 2. PAYMENT DATES, CHECKED AGAIN TONIGHT
+**Canada Disability Benefit:** Thursday, December 17
+
+**January AISH and ADAP payment:** Friday, December 18
+
+**January Income Support:** Tuesday, December 22
+
+**CPP and OAS:** Tuesday, December 22
+
+**Your January AISH or ADAP money lands early, so it's a long stretch until February.** If you can, set a little aside now.
+
+## 3. HOW MUCH YOU CAN EARN BEFORE IT AFFECTS YOUR BENEFITS
+The government's ADAP page lists these amounts per month:
+
+**AISH, single or parent:** $350
+
+**ADAP, single:** $700
+
+**ADAP, parent:** $1,100
+
+**Partner of someone on AISH or ADAP:** $1,500
+
+The same page says the $200 monthly transition benefit continues until December 31, 2027. **These are government policy. They aren't written into the regulation.**
+
+## 4. COUPLES BACK PAY: STILL NOTHING IN WRITING
+The 88% couples rule was repealed. You may see a newspaper or a guide say couples will get back pay to August 2026. That's the government's October announcement being repeated. **The regulation says the difference must be paid, but no order, release or letter gives a date or an amount yet.** Keep your payment statements.
+
+## DATES TO KEEP
+**Thursday, December 17:** Canada Disability Benefit
+
+**Friday, December 18:** January AISH and ADAP payment
+
+**Tuesday, December 22:** Income Support, CPP and OAS
+
+**Monday, January 4, 2027:** Alberta Budget 2027 survey closes
+
+If you're raising a child with a disability, see tonight's **Where Things Stand for Kids and Families**. If you're 65 or older, see **Where Things Stand for Seniors**.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-05",
+    stream: "Seniors Benefits CPP/CPPD",
+    title: "Where Things Stand for Seniors — December 5, 2026",
+    body: `Nothing changed tonight in Alberta seniors' benefit amounts, care charges, or OAS, GIS and CPP payment amounts. Here's what's worth knowing.
+
+## 1. A FEDERAL BILL WOULD MAKE THE DISABILITY TAX CREDIT SIMPLER FOR SOME SENIORS
+If the federal budget bill, **C-43**, passes as written, **a doctor or nurse practitioner could certify the Disability Tax Credit just by confirming a diagnosis on a list.** That list includes:
+
+**Alzheimer's disease**
+
+**dementia**
+
+**Parkinson's disease** (advanced or severe)
+
+**a severe stroke with no recovery**
+
+**COPD, stage III or worse**
+
+It would also add a route for people whose affairs are handled by a public guardian or public trustee. It isn't clear yet whether that would cover people with Alberta's Public Trustee.
+
+**It's at second reading. It is NOT law.** If you or someone you care for was turned down for the DTC, keep the paperwork, and I'll keep watching the bill.
+
+## 2. ANOTHER PART OF C-43: CELIAC DISEASE
+If it passes, someone with celiac disease could claim **a flat $1,000 for gluten-free food** on their taxes instead of tracking the extra cost receipt by receipt. Also NOT law yet.
+
+## 3. PAYMENTS
+**Alberta Seniors Benefit:** Thursday, December 17
+
+**CPP and OAS:** Tuesday, December 22
+
+**OAS and GIS go up 0.4% in January.** Service Canada hasn't posted the January dollar amounts yet. **Don't trust a January figure you see online until they do.** I'll post them when they're up.
+
+## 4. IF YOU STILL WORK AFTER 65
+The 2027 CPP contribution rate for employees is **5.75%, down from 5.95% in 2026.** The 2027 maximum pensionable earnings is $76,700. A little less CPP will come off each paycheque in 2027.
+
+## 5. THE ALBERTA ENERGY REBATE
+The government's page says the rebate was non-taxable and won't affect other government benefits. Seniors Benefit recipients who were on the program before July 1 were enrolled automatically. The rebate closed October 31, 2026.
+
+## 6. FUEL TAX
+Alberta's fuel tax is still paused right now. No rate for January to March 2027 has been posted yet.
+
+## DATES TO KEEP
+**Thursday, December 17:** Alberta Seniors Benefit
+
+**Tuesday, December 22:** CPP and OAS
+
+**Monday, January 4, 2027:** Alberta Budget 2027 survey closes
+
+**Monday, January 25, 2027:** first 2027 Seniors Benefit payment
+
+**Wednesday, January 27, 2027:** first 2027 CPP and OAS payment
+
+If you're on AISH or ADAP, see tonight's main **Where Things Stand**. If you're raising a child with a disability, see **Where Things Stand for Kids and Families**.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-05",
+    stream: "Children / FSCD",
+    title: "Where Things Stand for Kids and Families — December 5, 2026",
+    body: `No law changed for FSCD, PDD or school supports tonight. But there's one date some families need to act on before the end of the month.
+
+## 1. AN RDSP FAMILY ROUTE CLOSES DECEMBER 31, 2026
+Sometimes an adult's ability to sign a contract is in doubt and they don't have a legal representative. In that case, **a qualifying family member (a parent, spouse or common-law partner, or a brother or sister who is 18 or older) can open a Registered Disability Savings Plan (RDSP) for them.** The Income Tax Act says this only works if the plan is opened before 2027.
+
+**That makes December 31, 2026 the last day under the law as it reads now.**
+
+**Your bank or RDSP issuer may need the paperwork sooner. Call them this week and ask for their cutoff.**
+
+The federal budget bill, C-43, would make this route permanent. **But it's at second reading and NOT law, so don't count on it. If you need this route, act now.**
+
+## 2. CANADA CHILD BENEFIT COMES EARLY
+The CCB pays **Friday, December 11**, about 9 days earlier than usual.
+
+## 3. NO ALBERTA CHILD AND FAMILY BENEFIT IN DECEMBER
+The last ACFB payment of 2026 was November 27. The next one is late February 2027. **That's about 13 weeks across Christmas, so plan for it.**
+
+## 4. TURNING 18: DON'T WAIT TO BE TOLD ABOUT THE CDB
+Alberta's FSCD procedures say a worker meets with the family 3 to 6 months before a child's 18th birthday. **Those procedures don't mention the Canada Disability Benefit at all.** The federal rules let you apply for the CDB starting 6 months before the 18th birthday. **If your child is close to 18, look into the CDB yourself.**
+
+## 5. THE DISABILITY TAX CREDIT MAY GET EASIER
+C-43 would let speech-language pathologists, physiotherapists, occupational therapists and podiatrists sign for some impairments. It would also add **a list of more than 40 named conditions, many of them childhood-onset**, like autism level 3, Down syndrome, severe cerebral palsy and Rett syndrome. **This is a bill, NOT law.** And a condition on the list wouldn't mean automatic approval. A form would still be needed, and that form doesn't exist yet. **The DTC is what makes a child eligible for the Child Disability Benefit**, so I'm watching this closely.
+
+## 6. BILL 33: LAW, BUT NOT IN FORCE
+Bill 33 got royal assent on December 3. **The parts that matter to disabled students are NOT in force yet.** They start only when the government proclaims them, and it hasn't. The next Alberta Gazette, where that would show up, is December 15.
+
+## 7. FSCD AMOUNTS UNCHANGED
+**Clothing and footwear:** up to $400 a year
+
+**Mileage:** $0.12 a kilometre
+
+**Parking:** $10 a day
+
+**Hotel:** $85 a day
+
+**Respite:** up to 240 hours a year
+
+**Dental with no plan:** $250 a year
+
+## DATES TO KEEP
+**Friday, December 11:** Canada Child Benefit (early)
+
+**Sunday, December 13:** new EI benefit for parents through adoption or surrogacy starts
+
+**Tuesday, December 15:** next Alberta Gazette
+
+**Thursday, December 31:** last day for the RDSP family route under current law
+
+**Late February 2027:** next ACFB payment
+
+If you're on AISH or ADAP, see tonight's main **Where Things Stand**. If you're 65 or older, see **Where Things Stand for Seniors**.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
     date: "2026-12-04",
     stream: "AISH / ADAP / CPP-D",
     title: "Where Things Stand — December 4, 2026",
