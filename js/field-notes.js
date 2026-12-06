@@ -16,6 +16,23 @@ const FIELD_NOTES = [
     blurb: "The longer breakdowns — the reasoning and the receipts behind the headlines. Peer information, not legal advice.",
     items: [
       {
+        title: "CMHA Edmonton's plain-language AISH and ADAP guide, and free courses (December 5, 2026)",
+        date: "2026-12-05",
+        streams: ["AISH / ADAP / CPP-D"],
+        body: `A member shared CMHA Edmonton's guide, **"Understanding AISH & ADAP: A Practical Guide to the AISH & ADAP Guidelines 2026"** (October 2026). It's a great resource, and it's in plain language.
+
+[Read CMHA Edmonton's guide (PDF)](https://edmonton.cmha.ca/wp-content/uploads/2026/10/Oct-AISH-ADAP-Guide.pdf)
+
+## A FEW THINGS TO ADD
+**1. Couples: the 88% rule for couples has been repealed.** The guide says there will be back pay. The government's October 6 release says the same, but **no date or amount has been put in writing yet**, so if you're owed it, keep your payment statements.
+
+**2. If the AISH Medical Review Panel said no:** that decision can't be appealed, but **your letter gives you 12 months to send new information to AISH or ADAP for another look.** Check your letter for the date.
+
+**3. Other appeals: you have 30 days from the day you get your letter.**
+
+**4. CMHA is also running free online Understanding AISH & ADAP courses on Zoom:** Friday, December 11 (1 to 4 PM) and Monday, December 21 (6 to 9 PM). To register, email **recoverycollege@cmha-edmonton.ab.ca**.`
+      },
+      {
         title: "Seen this video going around? Here's where those bills stand (December 4, 2026)",
         date: "2026-12-04",
         streams: ["General Topics"],
