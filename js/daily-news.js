@@ -9,6 +9,155 @@
    ─────────────────────────────────────────────────────────────── */
 const DAILY_NEWS = [
   {
+    date: "2026-12-06",
+    stream: "AISH / ADAP / CPP-D",
+    title: "Where Things Stand — December 6, 2026",
+    body: `It's a quiet Sunday. Nothing new came from the province or Ottawa today, and the AISH and ADAP law hasn't changed. Here's where things stand.
+
+## WHAT I CHECKED TONIGHT
+**1.** No new announcements from Alberta or Ottawa touch AISH, ADAP, Income Support or federal disability benefits.
+
+**2.** The AISH and ADAP regulation is exactly the same as last night. No new orders and no new regulations.
+
+## THE NUMBERS, CHECKED AGAIN TONIGHT
+**1. AISH is $1,940 a month. ADAP is $1,740 a month.**
+
+**2. ADAP clients who were moved from AISH also get a $200 transition benefit until December 31, 2027.** That comes from the government's ADAP page. It's a policy, not something written into the regulation.
+
+**3. The Canada Disability Benefit (CDB) is $204.20 a month.**
+
+**4. The 88% rule for couples is gone.** It was repealed by AR 244/2026.
+
+## COUPLES BACK PAY
+There's still nothing in writing on when it'll be paid or how much. **Keep your payment statements** so you can check it when it comes.
+
+## YOUR DECEMBER MONEY
+**1. CDB:** Thursday, December 17.
+
+**2. Your January AISH and ADAP payment: Friday, December 18.** It comes early, so it's a long stretch until your February payment. Plan for that now if you can.
+
+**3. Your January Income Support payment:** Tuesday, December 22.
+
+**4. CPP and OAS:** Tuesday, December 22.
+
+## THE DISABILITY TAX CREDIT CHANGE
+Bill C-43, the federal budget bill that would make the Disability Tax Credit (DTC) easier to get, **is still at second reading. That means it's still a proposal and not law.** Don't wait on it. If you're thinking about applying for the DTC, apply under the rules we have now.
+
+## DATES TO KEEP
+**Thursday, December 17:** CDB payment
+
+**Friday, December 18:** January AISH and ADAP payment
+
+**Tuesday, December 22:** January Income Support payment, CPP and OAS
+
+**December 31, 2027:** the ADAP $200 transition benefit ends (government policy)
+
+If you're raising a child with a disability, see tonight's **Where Things Stand for Kids and Families**. If you're 65 or older, see **Where Things Stand for Seniors**.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-06",
+    stream: "Seniors Benefits CPP/CPPD",
+    title: "Where Things Stand for Seniors — December 6, 2026",
+    body: `In what I could read tonight, nothing changed in Alberta seniors' benefit amounts, care charges, or OAS, GIS and CPP payment amounts. **Nothing from the fall bills has been proclaimed**, which means none of it has been put into force yet. There's one new report worth knowing about.
+
+## 1. NEW: DECISIONS ON CARE HOMES, HOSPITALS, HOME CARE AND LODGES
+On December 1, Alberta posted its **Protection for Persons in Care decision summaries for April 2025 to March 2026.** Protection for Persons in Care is the office that looks into reports of abuse in publicly funded care. The report is long. It's sorted by type of place and by the name of each place, and it covers care homes, hospitals, home care and seniors' lodges. **If you're choosing a place, or you're worried about one, it's worth a look.** Search open.alberta.ca for "Protection for Persons in Care decision summaries".
+
+## 2. OAS AND GIS IN JANUARY
+**The 0.4% increase for January to March 2027 is confirmed.** Service Canada still hasn't posted the new dollar amounts. **Don't trust a January OAS or GIS figure you see online until they do.** I'll post the amounts when they're up.
+
+## 3. STILL WATCHING C-43, THE FEDERAL BUDGET BILL
+**It's at second reading, so none of it is law yet.** Besides the Disability Tax Credit change I mentioned before, it would:
+
+**Make the RDSP rule permanent.** That rule lets a family member open an RDSP for an adult.
+
+**Let federally regulated workplace pensions send your documents electronically unless you ask for paper.** Federally regulated means workplaces like banks, airlines, railways, and phone and internet companies. You'd get a printed notice at least 30 days ahead. If you're already getting your pension when that part starts, it wouldn't apply to you.
+
+## 4. FUEL TAX
+**The provincial fuel tax pause is still on.** The rate is $0.000 instead of 13 cents a litre. The government reviews the rate for January to March by December 16. No January rate has been set yet.
+
+## 5. ONE THING I COULDN'T CHECK
+I couldn't get into the court decisions database tonight.
+
+## DATES TO KEEP
+**Thursday, December 17:** Alberta Seniors Benefit
+
+**Tuesday, December 22:** CPP and OAS
+
+**Monday, January 25:** first Alberta Seniors Benefit payment of 2027
+
+**Wednesday, January 27:** first CPP and OAS payment of 2027
+
+If you're on AISH or ADAP, see tonight's main **Where Things Stand**. If you're raising a child with a disability, see **Where Things Stand for Kids and Families**.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-06",
+    stream: "Children / FSCD",
+    title: "Where Things Stand for Kids and Families — December 6, 2026",
+    body: `Nothing was filed, ordered or proclaimed in Alberta this week that touches disabled children, their families or young people turning 18. Here's what you need to know.
+
+## 1. THE CANADA CHILD BENEFIT COMES EARLY THIS MONTH
+**The Canada Child Benefit (CCB) comes Friday, December 11.** Every other month this year, it came between the 18th and the 20th. Watch for it a week early.
+
+## 2. THE ALBERTA CHILD AND FAMILY BENEFIT
+The Alberta Child and Family Benefit (ACFB) only paid 4 times in 2026: February 27, May 27, August 27 and November 27. **So November 27 was the last payment this year.** The next one is in late February 2027. The CRA hasn't posted the 2027 dates yet.
+
+## 3. BILL 33 IS LAW, BUT THE PARTS FOR STUDENTS AREN'T IN FORCE YET
+Bill 33 got royal assent on December 3. That makes it law. **But the parts that matter to disabled students only start when the government proclaims them, and it hasn't.**
+
+**The Education Act in force today doesn't include Bill 33's new suspension and expulsion grounds.**
+
+**The Alberta Human Rights Act in force today doesn't include Bill 33's new section 10.2.**
+
+## 4. FSCD RATES ARE THE SAME
+Checked tonight in the FSCD Regulation itself:
+
+**Mileage:** $0.12 a kilometre
+
+**Respite:** 240 hours a year
+
+**Clothing and footwear:** $400 a year
+
+**Parking:** up to $10 a day
+
+**Hotel:** up to $85 a day
+
+**Dental, if you have no dental plan:** $250 a year
+
+**Medical benefits:** FSCD helps with costs above 2% of both parents' combined net income
+
+The regulation runs until June 30, 2029. Regulations have an end date, and the government has to renew them before then.
+
+## 5. IF YOUR CHILD IS 16 OR OLDER
+FSCD's own program standards have transition rules that start at 16. They say your child's file should show that _"the range of adult supports and services was shared with the family"_. They also say the transition plan should give _"a clear and reasonable response to address the transition needs of the youth and family."_ **If nobody has talked to you about adult supports yet, you can ask your FSCD office to.**
+
+## 6. A TIP IF YOU READ THE FSCD POLICY MANUAL
+**Don't rely on the manual's "Latest updates" page.** It still lists only one update, from February 20, 2026. It doesn't show the changes made to the program standards since then. Read the page you need directly.
+
+## 7. THE SCHOOL FLAG RULES
+The Flag Display Regulation for schools still isn't in force. The government's own index ties it to a change to the Education Act that's set to start January 4, 2027.
+
+## DATES TO KEEP
+**Friday, December 11:** Canada Child Benefit (early)
+
+**Tuesday, December 15:** next Alberta Gazette, which is where any Bill 33 proclamation would show up
+
+**Monday, January 4, 2027:** the Education Act change tied to the school flag rules starts
+
+**Late February 2027:** next Alberta Child and Family Benefit payment
+
+If you're on AISH or ADAP, see tonight's main **Where Things Stand**. If you're 65 or older, see **Where Things Stand for Seniors**.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
     date: "2026-12-05",
     stream: "AISH / ADAP / CPP-D",
     title: "Where Things Stand — December 5, 2026",
