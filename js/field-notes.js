@@ -16,6 +16,21 @@ const FIELD_NOTES = [
     blurb: "The longer breakdowns — the reasoning and the receipts behind the headlines. Peer information, not legal advice.",
     items: [
       {
+        title: "Research study: how ADAP is affecting you (December 7, 2026)",
+        date: "2026-12-07",
+        streams: ["AISH / ADAP / CPP-D", "Income Support"],
+        body: `The University of Calgary is running an ethics-approved study on how ADAP and the new employment rules are affecting people on income support in Alberta. **If you're 18 to 64 and live in Alberta, you may be able to take part.** The study page says it's open to people on AISH, ADAP or Income Support, and to people who self-identify as having a disability.
+
+**This is your chance to put your experience on the record with researchers who aren't the government.**
+
+## HOW TO TAKE PART
+[Study page: Evaluation of Income Assistance in Alberta (University of Calgary, ethics ID REB25-1727)](https://research.ucalgary.ca/participate/evaluation-income-assistance-alberta-reb25-1727)
+
+**Questions or to take part:** lindsay.tedds1@ucalgary.ca or gillian.petit@ucalgary.ca
+
+**Please don't share survey links you got by email.** Those are personal. Ask the researchers for your own.`
+      },
+      {
         title: "If you got the employment services letter and it scared you (December 5, 2026)",
         date: "2026-12-05",
         streams: ["AISH / ADAP / CPP-D"],
