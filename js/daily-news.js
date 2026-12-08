@@ -9,6 +9,172 @@
    ─────────────────────────────────────────────────────────────── */
 const DAILY_NEWS = [
   {
+    date: "2026-12-07",
+    stream: "AISH / ADAP / CPP-D",
+    title: "Where Things Stand \u2014 December 7, 2026",
+    body: `It was another quiet day. Nothing new came from the province or Ottawa on AISH, ADAP or the federal benefits, and the AISH and ADAP law hasn't changed.
+
+## WHAT I CHECKED TONIGHT
+**1.** Alberta put out 2 news releases today, and neither one touches AISH, ADAP or Income Support.
+
+**2.** The AISH and ADAP regulation is exactly the same as last night. No new orders and no new regulations.
+
+**3.** The AISH, ADAP and payment dates pages haven't changed by a single character since Saturday, December 5.
+
+## THE NUMBERS, CHECKED AGAIN TONIGHT
+**1. AISH:** $1,940 a month.
+
+**2. ADAP:** $1,740 a month.
+
+**3. The $200 transition benefit:** ADAP clients who were moved over from AISH also get a $200 transition benefit until **Friday, December 31, 2027**. That comes from the government's ADAP page. It's a policy, not something written into the regulation.
+
+**4. The Canada Disability Benefit (CDB):** $204.20 a month.
+
+**5. The 88% rule for couples:** gone. It was repealed (cancelled) by AR 244/2026.
+
+## COUPLES BACK PAY
+There's still nothing in writing on when it'll be paid or how much. Keep your payment statements.
+
+## YOUR DECEMBER MONEY
+**CDB:** Thursday, December 17.
+
+**Your January AISH and ADAP payment:** Friday, December 18. It comes early, so plan for a long stretch until your February payment.
+
+**Your January Income Support payment:** Tuesday, December 22.
+
+**CPP and OAS:** Tuesday, December 22.
+
+## THE DISABILITY TAX CREDIT CHANGE
+Bill C-43, the federal budget bill that would make the Disability Tax Credit (DTC) easier to get, is still at second reading. That means it's still a proposal and not law. Don't wait on it to apply.
+
+## DATES TO KEEP
+**Thursday, December 17:** CDB payment
+
+**Friday, December 18:** January AISH and ADAP payment
+
+**Tuesday, December 22:** January Income Support payment, CPP and OAS
+
+**Friday, December 31, 2027:** the ADAP $200 transition benefit ends (government policy)
+
+Parents, there's good news in tonight's **Where Things Stand for Kids and Families** post. For seniors, see **Where Things Stand for Seniors**.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-07",
+    stream: "Seniors Benefits CPP/CPPD",
+    title: "Where Things Stand for Seniors \u2014 December 7, 2026",
+    body: `In what I could read tonight, nothing changed in Alberta seniors' benefit amounts, care charges, or OAS, GIS and CPP payment amounts. Nothing from the fall bills has been proclaimed (put into force). Here's what's worth knowing.
+
+## 1. IF YOU LIVE IN A SENIORS' LODGE
+Two Alberta regulations start **Friday, January 1**:
+
+**The first:** It changes how the province funds lodge operators. It's about money paid to the lodge, not what you pay.
+
+**The second:** It keeps **$373 a month** as the least a lodge resident has to be left with after paying the lodge rate. Starting in 2027, that amount goes up each year using Alberta's indexing formula (the yearly increase tied to the cost of living). It also says lodges have to start charging a minimum lodge rate, set by the minister, no later than January 2028.
+
+Nothing in your rent changes on January 1 because of these. I'll post the minimum lodge rate once it's published.
+
+## 2. C-43: BANK BRANCH CLOSURES
+More from C-43, the federal budget bill. It's still at second reading, so none of it is law yet. If your bank gives notice that it's closing your branch, it couldn't charge you to close your accounts or move them to another bank. That would last from the notice until a year after the branch closes.
+
+## 3. OAS AND GIS IN JANUARY
+Service Canada still hasn't posted the January OAS (Old Age Security) and GIS (Guaranteed Income Supplement) dollar amounts. The 0.4% increase is confirmed. I'll post the amounts when they're up.
+
+## 4. KEEP PROOF OF WHERE YOU'VE LIVED
+A Social Security Tribunal decision published recently upheld an order for a pensioner to pay back OAS and GIS. The review happened years after his pension started, because his years living in Canada didn't add up to what the law requires. If you've ever lived outside Canada, keep proof of where you lived and when.
+
+## 5. ONE THING I COULDN'T CHECK
+I couldn't get into the court decisions database tonight.
+
+## DATES TO KEEP
+**Thursday, December 17:** Alberta Seniors Benefit
+
+**Tuesday, December 22:** CPP and OAS
+
+**Friday, January 1:** the two lodge regulations start
+
+**Monday, January 25:** first Alberta Seniors Benefit payment of 2027
+
+**Wednesday, January 27:** first CPP and OAS payment of 2027
+
+For AISH, ADAP and federal disability benefits, see tonight's main **Where Things Stand** post. For kids and families, see **Where Things Stand for Kids and Families**.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-07",
+    stream: "Children / FSCD",
+    title: "Where Things Stand for Kids and Families \u2014 December 7, 2026",
+    body: `Tonight there's something you can use this week.
+
+## 1. NEW TODAY: FREE ALBERTA ID CARDS FOR KIDS UNDER 14
+Starting today, **Monday, December 7**, a parent or guardian can get a free Alberta ID card for a child under 14. Before today, you had to be 12 or older to hold one. That age limit is gone.
+
+**Health number:** The card can carry your child's personal health number.
+
+**Citizenship marker:** It can also carry a "CAN" citizenship marker if you show documents confirming your child is a Canadian citizen.
+
+**Photo and signature:** Both are optional for kids under 14.
+
+**Who applies:** A parent or guardian must apply for anyone under 18.
+
+**Where:** Any Alberta registry agent.
+
+**Cost:** The government says there's no charge for kids under 14.
+
+**The paper health card:** If you take the ID card, you hand in your child's paper health card, or sign a form saying it was lost. If you'd rather keep a paper or mobile health card, those are still free.
+
+**It's optional:** You don't have to get one.
+
+For a child who may never get a driver's licence, this is the kind of ID adult programs, banks and others ask for later on.
+
+**Heads up:** Alberta's general ID card page still says the minimum age is 12. It hasn't been updated. If a registry agent or a website tells you your child is too young, point them to the new page: [alberta.ca/identification-cards-for-children-under-14](https://www.alberta.ca/identification-cards-for-children-under-14)
+
+## 2. THE CANADA CHILD BENEFIT COMES EARLY
+The Canada Child Benefit (CCB) comes this **Friday, December 11**. That's about a week earlier than usual.
+
+## 3. NO ALBERTA CHILD AND FAMILY BENEFIT IN DECEMBER
+The Alberta Child and Family Benefit (ACFB) paid 4 times this year. **Friday, November 27** was the last payment of 2026. The next one is in late February 2027.
+
+## 4. IF YOUR CHILD IS 16 OR OLDER AND ON FSCD
+FSCD's own policy says transition planning (getting ready for adult services) starts at 16, with 3 planning meetings: at **16, 17 and 18½**. If one is skipped, the reason has to be written on your child's FSCD file. If your youth will need guardianship or trusteeship (a court order letting someone make personal or money decisions for them), the application can be done at 17, with the court order starting when they turn 18.
+
+One thing to know: the FSCD transition policy doesn't name any federal benefits, like the Canada Disability Benefit, the Disability Tax Credit or an RDSP (Registered Disability Savings Plan). Ask your FSCD team to include them in your planning.
+
+## 5. BILL 33 IS LAW, BUT THE PARTS FOR STUDENTS AREN'T IN FORCE YET
+Bill 33 got royal assent (final approval) on **Thursday, December 3**. The parts that change the Education Act and the Alberta Human Rights Act only start when the government proclaims them (puts them into force), and it hasn't.
+
+## 6. FSCD RATES ARE THE SAME
+Checked again in the regulation tonight:
+
+**Mileage:** $0.12 a kilometre
+
+**Respite:** 240 hours a year
+
+**Clothing and footwear:** $400 a year
+
+**Parking:** up to $10 a day
+
+**Hotel:** up to $85 a day
+
+**Dental:** $250 a year if you have no plan
+
+## DATES TO KEEP
+**Friday, December 11:** Canada Child Benefit (early)
+
+**Tuesday, December 15:** next Alberta Gazette, which is where any Bill 33 proclamation would show up
+
+**Late February 2027:** next Alberta Child and Family Benefit payment
+
+For AISH, ADAP and federal disability benefits, see tonight's main **Where Things Stand** post. For seniors, see **Where Things Stand for Seniors**.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
     date: "2026-12-06",
     stream: "AISH / ADAP / CPP-D",
     title: "Where Things Stand — December 6, 2026",
