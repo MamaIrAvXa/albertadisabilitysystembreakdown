@@ -16,6 +16,30 @@ const FIELD_NOTES = [
     blurb: "The longer breakdowns — the reasoning and the receipts behind the headlines. Peer information, not legal advice.",
     items: [
       {
+        title: "Reminder: grew up in care in Manitoba? Claim by January 5 (December 8, 2026)",
+        date: "2026-12-08",
+        streams: ["AISH / ADAP / CPP-D", "Income Support"],
+        body: `If you were in the care of a Manitoba Child and Family Services agency at any time between **January 1, 2005 and March 31, 2019**, you may be owed money from the Manitoba Children's Special Allowance settlement. Payments range from **$150 to $86,000 plus interest**, depending on how many months you were in care.
+
+## IT WON'T CUT YOUR BENEFITS
+Alberta sent out policy updates on **Friday, December 4** saying these payments don't affect your AISH, ADAP or Income Support. They aren't counted as income, and they're exempt as an asset (they don't count toward the limit on what you can own). Anything you buy with the money is exempt too.
+
+## HOW TO CLAIM
+**Deadline:** Tuesday, January 5, 2027.
+
+**Cost:** Claiming is free.
+
+**What you need to start:** The settlement says you don't need ID, a permanent address, or your exact dates in care to start a claim.
+
+**Claim site:** [www.csasettlement.com](https://www.csasettlement.com)
+
+**Help line:** 1-844-947-7101 (toll free)
+
+Keep the letter or paperwork showing where the money came from, in case your local AISH, ADAP or Income Support office asks.
+
+**Please share this.** Someone you know may not know they're owed this money.`
+      },
+      {
         title: "Free Alberta ID cards for kids under 14 (December 7, 2026)",
         date: "2026-12-07",
         streams: ["Children / FSCD"],
