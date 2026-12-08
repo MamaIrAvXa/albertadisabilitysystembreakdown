@@ -19,7 +19,9 @@ const FIELD_NOTES = [
         title: "Free Alberta ID cards for kids under 14 (December 7, 2026)",
         date: "2026-12-07",
         streams: ["Children / FSCD"],
-        body: `Starting today, **Monday, December 7**, a parent or guardian can get a free Alberta ID card for a child under 14. Before today, you had to be at least 12 to hold one. That age limit is gone.
+        body: `**Update, Tuesday, December 8:** A member was turned away at a registry this morning. Some registries may not be caught up on the change yet. If that happens to you, show them the new page ([alberta.ca/identification-cards-for-children-under-14](https://www.alberta.ca/identification-cards-for-children-under-14)) and ask them to check with Service Alberta. If they still say no, write down the registry, the date and the reason they gave, and let me know.
+
+Starting today, **Monday, December 7**, a parent or guardian can get a free Alberta ID card for a child under 14. Before today, you had to be at least 12 to hold one. That age limit is gone.
 
 ## WHAT IT IS
 It's the Alberta photo ID card you get at a registry agent. It looks like a driver's licence, but it's for people who don't drive. It isn't the same as your child's health card.

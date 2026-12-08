@@ -111,6 +111,8 @@ Call or text **988** any time. You don't have to wait for me. The **Alberta Ment
     body: `Tonight there's something you can use this week.
 
 ## 1. NEW TODAY: FREE ALBERTA ID CARDS FOR KIDS UNDER 14
+**Update, Tuesday, December 8:** A member was turned away at a registry this morning. Some registries may not be caught up on the change yet. If that happens to you, show them the new page ([alberta.ca/identification-cards-for-children-under-14](https://www.alberta.ca/identification-cards-for-children-under-14)) and ask them to check with Service Alberta. If they still say no, write down the registry, the date and the reason they gave, and let me know.
+
 Starting today, **Monday, December 7**, a parent or guardian can get a free Alberta ID card for a child under 14. Before today, you had to be 12 or older to hold one. That age limit is gone.
 
 **Health number:** The card can carry your child's personal health number.
