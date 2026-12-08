@@ -16,6 +16,41 @@ const FIELD_NOTES = [
     blurb: "The longer breakdowns — the reasoning and the receipts behind the headlines. Peer information, not legal advice.",
     items: [
       {
+        title: "Free Alberta ID cards for kids under 14 (December 7, 2026)",
+        date: "2026-12-07",
+        streams: ["Children / FSCD"],
+        body: `Starting today, **Monday, December 7**, a parent or guardian can get a free Alberta ID card for a child under 14. Before today, you had to be at least 12 to hold one. That age limit is gone.
+
+## WHAT IT IS
+It's the Alberta photo ID card you get at a registry agent. It looks like a driver's licence, but it's for people who don't drive. It isn't the same as your child's health card.
+
+## WHAT'S NEW FOR KIDS UNDER 14
+**1. Cost:** The government says there's no charge.
+
+**2. Photo and signature:** Both are optional. If you want the card to work as photo ID later, choose to include the photo.
+
+**3. Health number:** The card can carry your child's personal health number.
+
+**4. Citizenship marker:** It can also carry a "CAN" citizenship marker if you show documents confirming your child is a Canadian citizen.
+
+**5. Where:** You can get it at any Alberta registry agent.
+
+## GOOD TO KNOW
+**Who applies:** A parent or guardian has to make the application for anyone under 18.
+
+**It's optional:** You don't have to get one.
+
+**The paper health card:** If you take the ID card, you hand in your child's paper health card, or sign a form saying it was lost. If you'd rather keep a paper or mobile health card, those are still free.
+
+## WHY IT MATTERS FOR OUR KIDS
+For a child who may never get a driver's licence, this is the kind of photo ID that banks, adult programs and others ask for later on. Now you can start early, for free.
+
+## HEADS UP
+Alberta's general ID card page hasn't been updated yet. It still says the minimum age is 12. If a registry agent or a website tells you your child is too young, show them the new page: [alberta.ca/identification-cards-for-children-under-14](https://www.alberta.ca/identification-cards-for-children-under-14)
+
+**The rule change:** Ministerial Order SA:049/2026, the Identification Card Amendment Regulation, in force (legally in effect) Monday, December 7, 2026.`
+      },
+      {
         title: "Research study: how ADAP is affecting you (December 7, 2026)",
         date: "2026-12-07",
         streams: ["AISH / ADAP / CPP-D", "Income Support"],
