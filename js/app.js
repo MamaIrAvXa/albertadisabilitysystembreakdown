@@ -741,6 +741,45 @@ function formatReleaseDate(dateStr) {
 
 const TESTIMONIALS = [
   {
+    title: "\u201CAll my focus is on surviving.\u201D",
+    by: "Sarah-Jane",
+    location: "Calgary",
+    streams: ["AISH / ADAP / CPP-D"],
+    body: `**Moved from AISH to ADAP**
+
+## WHO I AM
+I'm Sarah-Jane. I'm 39, 40 in July, and I live in Calgary with my husband.
+
+## WHAT A NORMAL DAY LOOKS LIKE
+I have many physical and mental disabilities. On a flare day I spend all day in bed resting and just trying to eat, hydrate, and do what I can for my pain. If it's not a flare day I spend some time talking to friends if I feel social. I rest even on good days a lot because the mental fallout from a flare day brings me down.
+
+When I feel up to it, I like playing video games.
+
+Without my husband doing what he can to care for me, I do not know if my psyche could handle my life. It is not a life anyone should have to live.
+
+## WHAT HAPPENED
+It started with hearing on social media about people who already got the letter and what it said, and the announcement from Danielle Smith about the change to ADAP.
+
+Then I got my own letter. This is what it said:
+
+_"If you refuse to participate in employment services your eligibility for continued ADAP financial assistance may be impacted."_
+
+I lost $200 from not being on Canadian disability. I'm also having difficulties getting eye and dental care because coverage changed. The CPAP assessment used to be free. Now I can't get reassessed for my sleep apnea because I can't afford $75 for it, and though I need it, I can't afford to get a CPAP unless ADAP deems it necessary.
+
+My first call from EmployNext was on August 19. I got an email first to schedule the call. I felt sick to my stomach leading up to, during, and after the call. I got a migraine from the stress, anxiety, and uncertainty of what they wanted from me.
+
+I got a migraine from the stress almost every call. The frequency of the migraines I already deal with increased. I got more flare-ups, all because I was so stressed every day about call day with EmployNext. I hate trying to think fast on a call.
+
+## WHAT I WANT PEOPLE TO UNDERSTAND
+That I'm disabled, and as much as I would love to have a job, a sense of purpose, and doing something constructive, I know that is a fantasy world that I can never obtain. Disabled almost ALWAYS means they CAN'T work. Plus, they are taking away things that force companies to hire disabled people, and companies never want to deal with an employee that needs many accommodations. That's true for ALL the disabled people on ADAP. How do they expect us to work when we mentally and/or physically can't work and nobody will want to hire them? Many non-disabled people are even struggling to get a job.
+
+## WHAT I WANT
+I want them to stop pushing me into this EmployNext program because I am not capable of doing what they want. I just want to strive for what little happiness I can find in this awful body I'm stuck in. All my focus is on surviving. Making sure I eat, drink, and take care of myself. I do not have the capacity to also deal with thinking about getting a job. My stress can't handle all this new stress being added to me and other disabled people.
+
+_Shared with permission, December 2026._`,
+    released: "2026-12-09"
+  },
+  {
     title: "A Personal Story",
     by: "A member of our community",
     // body: "paste the story text here to show it inline as a quote (optional)",
