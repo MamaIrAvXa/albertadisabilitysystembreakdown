@@ -401,6 +401,36 @@
 /* Event pop-up */
 </style>
 <style>
+/* Story submission forms (3 tabs), inline so it needs no styles.css change */
+.story-submit { margin-top: 3rem; padding-top: 2.5rem; border-top: 1px solid var(--line,rgba(255,255,255,0.12)); }
+.story-submit h3 { font-family: var(--font-display,Georgia,serif); font-size: clamp(1.4rem,2.6vw,1.85rem); color: var(--cream-50,#faf6f0); margin: 0 0 .6rem; }
+.story-submit .section-intro { color: var(--ink-soft,#c8c2b3); max-width: 65ch; line-height: 1.6; }
+.sf-tabs { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.4rem 0 0; }
+.sf-tab { font: inherit; font-weight: 700; font-size: .95rem; padding: .65rem 1.1rem; border-radius: 999px; cursor: pointer; background: transparent; color: var(--ink-soft,#c8c2b3); border: 1px solid var(--line-strong,rgba(255,255,255,0.24)); }
+.sf-tab:hover { color: var(--ink,#f5f1e8); border-color: var(--gold-500,#d4a017); }
+.sf-tab[aria-selected="true"] { background: var(--gold-400,#f5b942); color: var(--navy-900,#081a36); border-color: var(--gold-400,#f5b942); }
+.sf-panel[hidden] { display: none; }
+.story-form { max-width: 760px; margin-top: 1.4rem; display: flex; flex-direction: column; gap: 1.1rem; }
+.story-form fieldset { border: 1px solid var(--line,rgba(255,255,255,0.12)); border-radius: 14px; padding: 1.2rem 1.3rem 1.3rem; margin: 0; background: var(--navy-900,#081a36); min-width: 0; }
+.story-form legend { font-family: var(--font-mono,ui-monospace,monospace); font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-400,#f5b942); padding: 0 .4rem; }
+.story-form .sf-help { color: var(--ink-soft,#c8c2b3); font-size: .93rem; margin: .2rem 0 .9rem; line-height: 1.55; }
+.story-form .sf-field { display: flex; flex-direction: column; gap: .35rem; margin-bottom: .9rem; }
+.story-form .sf-field:last-child { margin-bottom: 0; }
+.story-form .sf-field > span { font-weight: 700; color: var(--ink,#f5f1e8); }
+.story-form .sf-field small { font-weight: 400; color: var(--ink-mute,#8a8478); }
+.story-form input[type=text], .story-form input[type=email], .story-form textarea { width: 100%; box-sizing: border-box; font: inherit; font-size: 1rem; color: var(--ink,#f5f1e8); background: var(--navy-950,#050d1c); border: 1px solid var(--line-strong,rgba(255,255,255,0.24)); border-radius: 10px; padding: .7rem .85rem; }
+.story-form textarea { min-height: 9rem; resize: vertical; line-height: 1.55; }
+.story-form input:focus, .story-form textarea:focus { outline: 2px solid var(--gold-400,#f5b942); outline-offset: 1px; border-color: var(--gold-400,#f5b942); }
+.story-form .sf-row { display: grid; grid-template-columns: 1fr 1fr; gap: .9rem; }
+@media (max-width: 640px) { .story-form .sf-row { grid-template-columns: 1fr; } .story-form fieldset { padding: 1rem .9rem 1.1rem; } }
+.story-form .sf-checks { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: .45rem .9rem; }
+.story-form .sf-check { display: flex; align-items: flex-start; gap: .55rem; color: var(--ink,#f5f1e8); line-height: 1.4; cursor: pointer; }
+.story-form .sf-check input { margin-top: .2rem; width: 1.1rem; height: 1.1rem; flex-shrink: 0; accent-color: var(--gold-400,#f5b942); }
+.story-form .sf-stack { display: flex; flex-direction: column; gap: .6rem; }
+.story-form .sf-warn { border-left: 3px solid var(--gold-400,#f5b942); background: rgba(245,185,66,0.06); border-radius: 10px; padding: .8rem 1rem; color: var(--ink-soft,#c8c2b3); font-size: .93rem; line-height: 1.55; margin: 0; }
+.story-form .sf-warn strong { color: var(--gold-300,#fbd370); }
+.story-form .sf-privacy { color: var(--ink-mute,#8a8478); font-size: .88rem; margin: 0; line-height: 1.5; }
+.story-form .btn { align-self: flex-start; }
 /* Personal Testimonials */
 .testimonials { padding: 4rem 0; }
 .testimonials .section-intro { color: var(--ink-soft,#c7d3e4); max-width:62ch; margin-top:.5rem; line-height:1.6; }
@@ -1022,11 +1052,334 @@
       <div class="tm-header-text">
         <p class="eyebrow">In their own words</p>
         <h2>Personal Testimonials</h2>
-        <p class="section-intro">The numbers tell part of this story. These are the people living it — Albertans sharing, in their own words, what the AISH&nbsp;&rarr;&nbsp;ADAP transition means for their lives. To add yours, reach us at albertadisabilitybreakdown@outlook.com.</p>
+        <p class="section-intro">The numbers tell part of this story. These are the people living it — Albertans sharing, in their own words, what the AISH&nbsp;&rarr;&nbsp;ADAP transition means for their lives. To add yours, use the <a href="#share-your-story">story forms below</a>, or write to albertadisabilitybreakdown@outlook.com.</p>
         <p class="tm-notice">Some of these stories are hard to read. If you are struggling, you can call or text <strong>9-8-8</strong> any time, day or night, for support.</p>
       </div>
     </div>
     <div id="testimonials-feed" class="tm-feed"></div>
+
+    <!-- Story submission forms: 3 Netlify forms, one per stream (same setup as the rose pin form) -->
+    <div id="share-your-story" class="story-submit">
+      <p class="eyebrow">Your story matters</p>
+      <h3>Share your story</h3>
+      <p class="section-intro">Tell us what the changes have meant for your life, in your own words. Pick the form that fits you. Every question is optional except the permission questions at the end. There's no wrong way to do it. Nothing goes up on the site until Chantal reads it, and it only goes up the way you say it can.</p>
+      <div class="sf-tabs" role="tablist" aria-label="Choose a story form">
+        <button type="button" class="sf-tab" role="tab" id="sf-tab-aish" aria-controls="sf-panel-aish" aria-selected="true">AISH / ADAP</button>
+        <button type="button" class="sf-tab" role="tab" id="sf-tab-seniors" aria-controls="sf-panel-seniors" aria-selected="false">Seniors</button>
+        <button type="button" class="sf-tab" role="tab" id="sf-tab-families" aria-controls="sf-panel-families" aria-selected="false">Kids and Families</button>
+      </div>
+      <div class="sf-panel" id="sf-panel-aish" role="tabpanel" aria-labelledby="sf-tab-aish">
+      <form id="story-form-aish" name="story-aish-adap" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/story-thank-you.html" class="story-form">
+        <input type="hidden" name="form-name" value="story-aish-adap">
+        <p style="display:none;" aria-hidden="true"><label>Don't fill this out if you're human: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+        <p class="sf-help" style="margin:0">For anyone on AISH, ADAP, Income Support, CPP Disability or the Canada Disability Benefit, and the people who care for them.</p>
+        <p class="sf-warn"><strong>Please don't include:</strong> your Social Insurance Number, health card number, file or client numbers, your full street address, or other people's full names. We don't need them, and it keeps you safe.</p>
+
+        <fieldset>
+          <legend>About you</legend>
+          <p class="sf-help">All optional. Leave your name blank to stay anonymous.</p>
+          <div class="sf-row">
+            <label class="sf-field"><span>Your first name <small>(optional)</small></span><input type="text" name="first-name" autocomplete="given-name"></label>
+            <label class="sf-field"><span>City or town <small>(optional)</small></span><input type="text" name="city" autocomplete="address-level2"></label>
+          </div>
+          <label class="sf-field"><span>Email <small>(optional, only if you want us to be able to reach you)</small></span><input type="email" name="email" autocomplete="email"></label>
+          <label class="sf-field"><span>A short line about you <small>(optional, like "Moved from AISH to ADAP")</small></span><input type="text" name="about-line"></label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your connection</legend>
+          <p class="sf-help">Check all that apply.</p>
+          <div class="sf-checks">
+            <label class="sf-check"><input type="checkbox" name="involvement" value="On AISH"> On AISH</label>
+            <label class="sf-check"><input type="checkbox" name="involvement" value="Moved from AISH to ADAP"> Moved from AISH to ADAP</label>
+            <label class="sf-check"><input type="checkbox" name="involvement" value="On ADAP (never on AISH)"> On ADAP (never on AISH)</label>
+            <label class="sf-check"><input type="checkbox" name="involvement" value="Waiting on an AISH or ADAP decision"> Waiting on an AISH or ADAP decision</label>
+            <label class="sf-check"><input type="checkbox" name="involvement" value="Income Support"> Income Support</label>
+            <label class="sf-check"><input type="checkbox" name="involvement" value="Canada Disability Benefit"> Canada Disability Benefit</label>
+            <label class="sf-check"><input type="checkbox" name="involvement" value="CPP Disability"> CPP Disability</label>
+            <label class="sf-check"><input type="checkbox" name="involvement" value="PDD"> PDD</label>
+            <label class="sf-check"><input type="checkbox" name="involvement" value="Caregiver or family member"> Caregiver or family member</label>
+            <label class="sf-check"><input type="checkbox" name="involvement" value="Advocate or support worker"> Advocate or support worker</label>
+          </div>
+          <label class="sf-field" style="margin-top:.9rem"><span>Something else? <small>(optional)</small></span><input type="text" name="involvement-other"></label>
+        </fieldset>
+
+        <fieldset>
+          <legend>What it's affected</legend>
+          <p class="sf-help">Check all that apply.</p>
+          <div class="sf-checks">
+            <label class="sf-check"><input type="checkbox" name="affected" value="Housing"> Housing</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Food"> Food</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Medication or medical care"> Medication or medical care</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Dental or eye care"> Dental or eye care</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Mental health"> Mental health</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Physical health"> Physical health</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Employment services or work"> Employment services or work</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Family or relationships"> Family or relationships</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Caregiving"> Caregiving</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Getting around"> Getting around</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Feeling alone"> Feeling alone</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Money"> Money</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your story</legend>
+          <p class="sf-help">Answer the ones you want and skip the rest. There's no length limit.</p>
+          <label class="sf-field"><span>Who are you?</span><textarea name="who-i-am" rows="4"></textarea></label>
+          <label class="sf-field"><span>What does a normal day look like for you?</span><textarea name="normal-day" rows="5"></textarea></label>
+          <label class="sf-field"><span>What happened? What changed for you?</span><textarea name="what-happened" rows="7"></textarea></label>
+          <label class="sf-field"><span>What do you want people to understand?</span><textarea name="understand" rows="5"></textarea></label>
+          <label class="sf-field"><span>What do you want? From the government, the media, or the public.</span><textarea name="what-i-want" rows="5"></textarea></label>
+          <label class="sf-field"><span>Anything else you want to add?</span><textarea name="anything-else" rows="4"></textarea></label>
+          <label class="sf-field"><span>A line from your story you'd like as the title <small>(optional)</small></span><input type="text" name="title-line"></label>
+        </fieldset>
+
+        <fieldset>
+          <legend>How can we use your story?</legend>
+          <p class="sf-help">Pick one. Your choice controls everything, and we'll follow it.</p>
+          <div class="sf-stack">
+            <label class="sf-check"><input type="radio" name="consent" value="Share publicly with first name and city" required> Share it on the website and in the Facebook group, with my first name and city</label>
+            <label class="sf-check"><input type="radio" name="consent" value="Share publicly, anonymously"> Share it, but anonymously. Take out my name and anything that could identify me.</label>
+            <label class="sf-check"><input type="radio" name="consent" value="Formal submissions only, anonymously"> Don't post it. Only use it, anonymously, in formal submissions (to the government, the Ombudsman, or the UN).</label>
+            <label class="sf-check"><input type="radio" name="consent" value="Do not share. Record only"> Don't share it at all. Keep it for the record only.</label>
+          </div>
+          <label class="sf-check" style="margin-top:1rem"><input type="checkbox" name="also-formal-submissions" value="Yes"> You can also use my story in formal submissions to the government, the Ombudsman or the UN, the same way I picked above.</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Before you send</legend>
+          <div class="sf-stack">
+            <label class="sf-check"><input type="checkbox" name="confirm-true" value="Yes" required> This is my own experience, or I'm sharing it with the permission of the person it happened to.</label>
+            <label class="sf-check"><input type="checkbox" name="confirm-edits" value="Yes" required> I understand Chantal may add headings and fix formatting, but won't change what I said.</label>
+          </div>
+        </fieldset>
+
+        <p class="sf-warn">Writing this can bring up a lot. If you're struggling, call or text <strong>988</strong> any time, day or night.</p>
+        <button type="submit" class="btn btn-primary">Send my story</button>
+        <p class="sf-privacy">Your story goes privately to Chantal. We don't share or sell anything you send, and we never post your email.</p>
+      </form>
+      </div>
+      <div class="sf-panel" id="sf-panel-seniors" hidden role="tabpanel" aria-labelledby="sf-tab-seniors">
+      <form id="story-form-seniors" name="story-seniors" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/story-thank-you.html" class="story-form">
+        <input type="hidden" name="form-name" value="story-seniors">
+        <p style="display:none;" aria-hidden="true"><label>Don't fill this out if you're human: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+        <p class="sf-help" style="margin:0">For seniors, people who moved off AISH or ADAP at 65, lodge residents, and the people who care for them.</p>
+        <p class="sf-warn"><strong>Please don't include:</strong> your Social Insurance Number, health card number, file or client numbers, your full street address, or other people's full names. We don't need them, and it keeps you safe.</p>
+
+        <fieldset>
+          <legend>About you</legend>
+          <p class="sf-help">All optional. Leave your name blank to stay anonymous.</p>
+          <div class="sf-row">
+            <label class="sf-field"><span>Your first name <small>(optional)</small></span><input type="text" name="first-name" autocomplete="given-name"></label>
+            <label class="sf-field"><span>City or town <small>(optional)</small></span><input type="text" name="city" autocomplete="address-level2"></label>
+          </div>
+          <label class="sf-field"><span>Email <small>(optional, only if you want us to be able to reach you)</small></span><input type="email" name="email" autocomplete="email"></label>
+          <label class="sf-field"><span>A short line about you <small>(optional, like "Moved from AISH to OAS at 65")</small></span><input type="text" name="about-line"></label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your connection</legend>
+          <p class="sf-help">Check all that apply.</p>
+          <div class="sf-checks">
+            <label class="sf-check"><input type="checkbox" name="involvement" value="Old Age Security (OAS)"> Old Age Security (OAS)</label>
+            <label class="sf-check"><input type="checkbox" name="involvement" value="Guaranteed Income Supplement (GIS)"> Guaranteed Income Supplement (GIS)</label>
+            <label class="sf-check"><input type="checkbox" name="involvement" value="Alberta Seniors Benefit"> Alberta Seniors Benefit</label>
+            <label class="sf-check"><input type="checkbox" name="involvement" value="CPP retirement pension"> CPP retirement pension</label>
+            <label class="sf-check"><input type="checkbox" name="involvement" value="CPP Disability"> CPP Disability</label>
+            <label class="sf-check"><input type="checkbox" name="involvement" value="Moved off AISH or ADAP at 65"> Moved off AISH or ADAP at 65</label>
+            <label class="sf-check"><input type="checkbox" name="involvement" value="Live in a seniors' lodge"> Live in a seniors' lodge</label>
+            <label class="sf-check"><input type="checkbox" name="involvement" value="Home care or continuing care"> Home care or continuing care</label>
+            <label class="sf-check"><input type="checkbox" name="involvement" value="Caregiver of a senior"> Caregiver of a senior</label>
+            <label class="sf-check"><input type="checkbox" name="involvement" value="Advocate or support worker"> Advocate or support worker</label>
+          </div>
+          <label class="sf-field" style="margin-top:.9rem"><span>Something else? <small>(optional)</small></span><input type="text" name="involvement-other"></label>
+        </fieldset>
+
+        <fieldset>
+          <legend>What it's affected</legend>
+          <p class="sf-help">Check all that apply.</p>
+          <div class="sf-checks">
+            <label class="sf-check"><input type="checkbox" name="affected" value="Housing or lodge costs"> Housing or lodge costs</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Food"> Food</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Medication or medical care"> Medication or medical care</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Dental, eye or hearing care"> Dental, eye or hearing care</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Home care"> Home care</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Mental health"> Mental health</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Physical health"> Physical health</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Banking or getting services"> Banking or getting services</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Getting around"> Getting around</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Feeling alone"> Feeling alone</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Family"> Family</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Money"> Money</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your story</legend>
+          <p class="sf-help">Answer the ones you want and skip the rest. There's no length limit.</p>
+          <label class="sf-field"><span>Who are you?</span><textarea name="who-i-am" rows="4"></textarea></label>
+          <label class="sf-field"><span>What does a normal day look like for you?</span><textarea name="normal-day" rows="5"></textarea></label>
+          <label class="sf-field"><span>What happened? What changed for you, like turning 65, your pension, or your lodge or care?</span><textarea name="what-happened" rows="7"></textarea></label>
+          <label class="sf-field"><span>What do you want people to understand?</span><textarea name="understand" rows="5"></textarea></label>
+          <label class="sf-field"><span>What do you want? From the government, the media, or the public.</span><textarea name="what-i-want" rows="5"></textarea></label>
+          <label class="sf-field"><span>Anything else you want to add?</span><textarea name="anything-else" rows="4"></textarea></label>
+          <label class="sf-field"><span>A line from your story you'd like as the title <small>(optional)</small></span><input type="text" name="title-line"></label>
+        </fieldset>
+
+        <fieldset>
+          <legend>How can we use your story?</legend>
+          <p class="sf-help">Pick one. Your choice controls everything, and we'll follow it.</p>
+          <div class="sf-stack">
+            <label class="sf-check"><input type="radio" name="consent" value="Share publicly with first name and city" required> Share it on the website and in the Facebook group, with my first name and city</label>
+            <label class="sf-check"><input type="radio" name="consent" value="Share publicly, anonymously"> Share it, but anonymously. Take out my name and anything that could identify me.</label>
+            <label class="sf-check"><input type="radio" name="consent" value="Formal submissions only, anonymously"> Don't post it. Only use it, anonymously, in formal submissions (to the government, the Ombudsman, or the UN).</label>
+            <label class="sf-check"><input type="radio" name="consent" value="Do not share. Record only"> Don't share it at all. Keep it for the record only.</label>
+          </div>
+          <label class="sf-check" style="margin-top:1rem"><input type="checkbox" name="also-formal-submissions" value="Yes"> You can also use my story in formal submissions to the government, the Ombudsman or the UN, the same way I picked above.</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Before you send</legend>
+          <div class="sf-stack">
+            <label class="sf-check"><input type="checkbox" name="confirm-true" value="Yes" required> This is my own experience, or I'm sharing it with the permission of the person it happened to.</label>
+            <label class="sf-check"><input type="checkbox" name="confirm-edits" value="Yes" required> I understand Chantal may add headings and fix formatting, but won't change what I said.</label>
+          </div>
+        </fieldset>
+
+        <p class="sf-warn">Writing this can bring up a lot. If you're struggling, call or text <strong>988</strong> any time, day or night.</p>
+        <button type="submit" class="btn btn-primary">Send my story</button>
+        <p class="sf-privacy">Your story goes privately to Chantal. We don't share or sell anything you send, and we never post your email.</p>
+      </form>
+      </div>
+      <div class="sf-panel" id="sf-panel-families" hidden role="tabpanel" aria-labelledby="sf-tab-families">
+      <form id="story-form-families" name="story-families" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/story-thank-you.html" class="story-form">
+        <input type="hidden" name="form-name" value="story-families">
+        <p style="display:none;" aria-hidden="true"><label>Don't fill this out if you're human: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+        <p class="sf-help" style="margin:0">For parents, guardians and families of children and youth with disabilities, including families on FSCD and youth heading into adult services.</p>
+        <p class="sf-warn"><strong>Please don't include:</strong> your child's full name, school name, photos, health card or file numbers, your full street address, or other people's full names. Use a first initial or "my son" or "my daughter" instead. It keeps your child safe.</p>
+
+        <fieldset>
+          <legend>About you</legend>
+          <p class="sf-help">All optional. Leave your name blank to stay anonymous.</p>
+          <div class="sf-row">
+            <label class="sf-field"><span>Your first name <small>(optional)</small></span><input type="text" name="first-name" autocomplete="given-name"></label>
+            <label class="sf-field"><span>City or town <small>(optional)</small></span><input type="text" name="city" autocomplete="address-level2"></label>
+          </div>
+          <label class="sf-field"><span>Your child's age, or ages <small>(optional, no names please)</small></span><input type="text" name="child-age"></label>
+          <label class="sf-field"><span>Email <small>(optional, only if you want us to be able to reach you)</small></span><input type="email" name="email" autocomplete="email"></label>
+          <label class="sf-field"><span>A short line about you <small>(optional, like "Mom of a 9-year-old on FSCD")</small></span><input type="text" name="about-line"></label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your connection</legend>
+          <p class="sf-help">Check all that apply.</p>
+          <div class="sf-checks">
+            <label class="sf-check"><input type="checkbox" name="involvement" value="FSCD"> FSCD</label>
+            <label class="sf-check"><input type="checkbox" name="involvement" value="Waiting on FSCD"> Waiting on FSCD</label>
+            <label class="sf-check"><input type="checkbox" name="involvement" value="PDD (youth 16 and up)"> PDD (youth 16 and up)</label>
+            <label class="sf-check"><input type="checkbox" name="involvement" value="Child Disability Benefit or Disability Tax Credit"> Child Disability Benefit or Disability Tax Credit</label>
+            <label class="sf-check"><input type="checkbox" name="involvement" value="Inclusive education or an IPP at school"> Inclusive education or an IPP at school</label>
+            <label class="sf-check"><input type="checkbox" name="involvement" value="Respite"> Respite</label>
+            <label class="sf-check"><input type="checkbox" name="involvement" value="Parent on AISH or ADAP"> Parent on AISH or ADAP</label>
+            <label class="sf-check"><input type="checkbox" name="involvement" value="Foster or kinship care"> Foster or kinship care</label>
+            <label class="sf-check"><input type="checkbox" name="involvement" value="Youth turning 18"> Youth turning 18</label>
+            <label class="sf-check"><input type="checkbox" name="involvement" value="Advocate or support worker"> Advocate or support worker</label>
+          </div>
+          <label class="sf-field" style="margin-top:.9rem"><span>Something else? <small>(optional)</small></span><input type="text" name="involvement-other"></label>
+        </fieldset>
+
+        <fieldset>
+          <legend>What it's affected</legend>
+          <p class="sf-help">Check all that apply.</p>
+          <div class="sf-checks">
+            <label class="sf-check"><input type="checkbox" name="affected" value="School"> School</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Therapy or services"> Therapy or services</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Respite"> Respite</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Money"> Money</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Housing"> Housing</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Parent's health"> Parent's health</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Siblings"> Siblings</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Work and caregiving"> Work and caregiving</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Getting around"> Getting around</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Feeling alone"> Feeling alone</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Moving to adult services"> Moving to adult services</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Medical or equipment costs"> Medical or equipment costs</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your story</legend>
+          <p class="sf-help">Answer the ones you want and skip the rest. There's no length limit.</p>
+          <label class="sf-field"><span>Tell us about your family.</span><textarea name="who-we-are" rows="4"></textarea></label>
+          <label class="sf-field"><span>What does a normal day look like for your family?</span><textarea name="normal-day" rows="5"></textarea></label>
+          <label class="sf-field"><span>What happened? What changed for your child or your family?</span><textarea name="what-happened" rows="7"></textarea></label>
+          <label class="sf-field"><span>What do you want people to understand?</span><textarea name="understand" rows="5"></textarea></label>
+          <label class="sf-field"><span>What do you want? From the government, the school, the media, or the public.</span><textarea name="what-i-want" rows="5"></textarea></label>
+          <label class="sf-field"><span>Anything else you want to add?</span><textarea name="anything-else" rows="4"></textarea></label>
+          <label class="sf-field"><span>A line from your story you'd like as the title <small>(optional)</small></span><input type="text" name="title-line"></label>
+        </fieldset>
+
+        <fieldset>
+          <legend>How can we use your story?</legend>
+          <p class="sf-help">Pick one. Your choice controls everything, and we'll follow it.</p>
+          <div class="sf-stack">
+            <label class="sf-check"><input type="radio" name="consent" value="Share publicly with first name and city" required> Share it on the website and in the Facebook group, with my first name and city (never my child's name)</label>
+            <label class="sf-check"><input type="radio" name="consent" value="Share publicly, anonymously"> Share it, but anonymously. Take out my name and anything that could identify me.</label>
+            <label class="sf-check"><input type="radio" name="consent" value="Formal submissions only, anonymously"> Don't post it. Only use it, anonymously, in formal submissions (to the government, the Ombudsman, or the UN).</label>
+            <label class="sf-check"><input type="radio" name="consent" value="Do not share. Record only"> Don't share it at all. Keep it for the record only.</label>
+          </div>
+          <label class="sf-check" style="margin-top:1rem"><input type="checkbox" name="also-formal-submissions" value="Yes"> You can also use my story in formal submissions to the government, the Ombudsman or the UN, the same way I picked above.</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Before you send</legend>
+          <div class="sf-stack">
+            <label class="sf-check"><input type="checkbox" name="confirm-true" value="Yes" required> This is my own experience, or I'm sharing it with the permission of the person it happened to.</label>
+            <label class="sf-check"><input type="checkbox" name="confirm-edits" value="Yes" required> I understand Chantal may add headings and fix formatting, but won't change what I said.</label>
+          </div>
+        </fieldset>
+
+        <p class="sf-warn">Writing this can bring up a lot. If you're struggling, call or text <strong>988</strong> any time, day or night.</p>
+        <button type="submit" class="btn btn-primary">Send my story</button>
+        <p class="sf-privacy">Your story goes privately to Chantal. We don't share or sell anything you send, and we never post your email.</p>
+      </form>
+      </div>
+      <script>
+        (function () {
+          var keys = ['aish', 'seniors', 'families'];
+          function show(k) {
+            keys.forEach(function (x) {
+              var t = document.getElementById('sf-tab-' + x), p = document.getElementById('sf-panel-' + x);
+              if (!t || !p) return;
+              var on = x === k;
+              t.setAttribute('aria-selected', on ? 'true' : 'false');
+              p.hidden = !on;
+            });
+          }
+          keys.forEach(function (k) {
+            var t = document.getElementById('sf-tab-' + k);
+            if (t) t.addEventListener('click', function () { show(k); });
+            var f = document.getElementById('story-form-' + k);
+            if (!f) return;
+            f.addEventListener('submit', function (e) {
+              var boxes = f.querySelectorAll('textarea'), any = false;
+              for (var i = 0; i < boxes.length; i++) { if (boxes[i].value.trim()) { any = true; break; } }
+              if (!any) {
+                e.preventDefault();
+                boxes[0].setCustomValidity('Please write at least a few words in one of the story boxes.');
+                boxes[0].reportValidity();
+                boxes[0].addEventListener('input', function () { boxes[0].setCustomValidity(''); }, { once: true });
+              }
+            });
+          });
+          // Links like #share-seniors or #share-families open that tab
+          var h = (location.hash || '').replace('#share-', '');
+          show(keys.indexOf(h) > -1 ? h : 'aish');
+          if (keys.indexOf(h) > -1) { var s = document.getElementById('share-your-story'); if (s) s.scrollIntoView(); }
+        })();
+      </script>
+    </div>
   </div>
 </section>
 
