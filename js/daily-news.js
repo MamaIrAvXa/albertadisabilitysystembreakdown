@@ -9,6 +9,171 @@
    ─────────────────────────────────────────────────────────────── */
 const DAILY_NEWS = [
   {
+    date: "2026-12-08",
+    stream: "AISH / ADAP / CPP-D",
+    title: "Where Things Stand \u2014 December 8, 2026",
+    body: `It was a quiet day on the provincial side. The AISH and ADAP law hasn't changed, and there's nothing new from the department on our benefits. One update from Ottawa.
+
+## 1. CORRECTION AND UPDATE: THE DISABILITY TAX CREDIT BILL MOVED
+Last night I said Bill C-43, the federal budget bill with the Disability Tax Credit (DTC) change, was still at second reading. **It passed second reading on Monday, December 7, and has gone to the House of Commons Finance Committee.** It still isn't law. Committee is where parts of a bill can be changed, so I'm watching it. Don't wait on it. If you might qualify for the DTC, apply under the rules we have now.
+
+## 2. NEW FOR 2027: THE DISABILITY AMOUNT GOES UP
+The CRA has posted its 2027 numbers. **The federal disability amount (the amount the DTC is based on) goes up to $10,610 for the 2027 tax year, from $10,341.** This doesn't change the Canada Disability Benefit (CDB), which changes each July.
+
+## THE NUMBERS, CHECKED AGAIN TONIGHT
+**1. AISH:** $1,940 a month.
+
+**2. ADAP:** $1,740 a month.
+
+**3. The $200 transition benefit:** ADAP clients who were moved over from AISH also get a $200 transition benefit until **Friday, December 31, 2027**. That comes from the government's ADAP page. It's a policy, not something written into the regulation.
+
+**4. The CDB:** $204.20 a month.
+
+**5. The 88% rule for couples:** gone. It was repealed (cancelled) by AR 244/2026.
+
+## COUPLES BACK PAY
+There's still nothing in writing on when it'll be paid or how much. Keep your payment statements.
+
+## YOUR DECEMBER MONEY
+**CDB:** Thursday, December 17.
+
+**Your January AISH and ADAP payment:** Friday, December 18. It comes early, so plan for a long stretch until your February payment.
+
+**Your January Income Support payment:** Tuesday, December 22.
+
+**CPP and OAS:** Tuesday, December 22.
+
+## DATES TO KEEP
+**Thursday, December 17:** CDB payment
+
+**Friday, December 18:** January AISH and ADAP payment
+
+**Tuesday, December 22:** January Income Support payment, CPP and OAS
+
+**Friday, January 1, 2027:** the new federal disability amount ($10,610) starts for the 2027 tax year
+
+**Friday, December 31, 2027:** the ADAP $200 transition benefit ends (government policy)
+
+For seniors and for kids and families, see tonight's **Where Things Stand for Seniors** and **Where Things Stand for Kids and Families** posts.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-08",
+    stream: "Seniors Benefits CPP/CPPD",
+    title: "Where Things Stand for Seniors \u2014 December 8, 2026",
+    body: `In what I could read tonight, nothing changed in Alberta seniors' benefit amounts, care charges, or OAS, GIS and CPP payment amounts. Nothing from the fall bills has been proclaimed (put into force).
+
+## 1. FOLLOW-UP: THE MINIMUM LODGE RATE
+Last night I promised to post the minimum lodge rate. It turns out it isn't a set dollar amount. **It's a formula, set by a ministerial order that starts Friday, January 1:**
+
+**Step 1:** Take the top OAS pension (age 65 to 74) plus the top GIS payment from October to December of the year before.
+
+**Step 2:** Subtract the amount the province says a lodge resident has to keep each month.
+
+**Step 3:** Round down to the nearest $100.
+
+**Small rooms:** If your room is under 300 square feet, the lodge can take up to $100 off.
+
+The same formula applies to lodge residents on AISH. Lodges have until January 2028 to start charging it. I'll post the dollar figure once the province publishes the 2027 amount residents keep.
+
+## 2. NEW: HELP AT HOME FOR SENIORS
+Alberta announced nearly $50 million today for "social prescribing" (when a doctor or other health care provider refers you to community help instead of, or as well as, medicine) and non-medical help at home, like rides, housework and home maintenance, and for getting connected with local groups. The province says this runs through local organizations and referrals from health care providers in more than 90 communities. **There's no application to the province.** If you need this kind of help, ask your doctor or your local seniors' organization about social prescribing. I'll share more once there's a program page.
+
+## 3. CORRECTION AND UPDATE: C-43
+Last night I said C-43, the federal budget bill, was still at second reading. **It passed second reading on Monday and is now at the House of Commons Finance Committee.** None of it is law yet. I'm watching for changes to the parts that touch seniors, like the bank branch closure fees and the grocery benefit.
+
+## 4. OAS AND GIS IN JANUARY
+Service Canada still hasn't posted the January OAS and GIS dollar amounts. The 0.4% increase is confirmed. I'll post the amounts when they're up.
+
+## 5. ONE THING I COULDN'T CHECK
+I couldn't get into the court decisions database tonight.
+
+## DATES TO KEEP
+**Thursday, December 17:** Alberta Seniors Benefit
+
+**Tuesday, December 22:** CPP and OAS
+
+**Friday, January 1:** the new lodge rate formula starts
+
+**Monday, January 25:** first Alberta Seniors Benefit payment of 2027
+
+**Wednesday, January 27:** first CPP and OAS payment of 2027
+
+**Saturday, January 1, 2028:** the latest date lodges must start charging the minimum lodge rate
+
+For AISH, ADAP and federal disability benefits, see tonight's main **Where Things Stand** post. For kids and families, see **Where Things Stand for Kids and Families**.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-08",
+    stream: "Children / FSCD",
+    title: "Where Things Stand for Kids and Families \u2014 December 8, 2026",
+    body: `Nothing moved in Alberta law tonight, but here are a few things families should know this week.
+
+## 1. THE CANADA CHILD BENEFIT COMES THIS FRIDAY
+The Canada Child Benefit (CCB) comes **Friday, December 11**, about a week earlier than usual. Two CRA pages confirm it.
+
+**Good to know:** if your total CCB for the year comes to less than $240, you don't get monthly payments. You get one lump sum with the July payment instead.
+
+## 2. NO ALBERTA CHILD AND FAMILY BENEFIT IN DECEMBER
+The Alberta Child and Family Benefit (ACFB) paid 4 times this year. **Friday, November 27** was the last one of 2026. The next payment is in late February 2027.
+
+## 3. KIDS' ID CARDS: AN UPDATE
+Since the free ID cards for kids under 14 started on **Monday, December 7**, a few things have come up:
+
+**The general page is out of date:** Alberta's general ID card page still says the minimum age is 12. It hasn't been updated. The right page is [alberta.ca/identification-cards-for-children-under-14](https://www.alberta.ca/identification-cards-for-children-under-14)
+
+**The regulation isn't updated online yet:** The published version of the ID card regulation hasn't been updated yet either.
+
+**Turned away:** At least one registry turned a parent away this week.
+
+**Possible charge:** Alberta's page says there's no charge for kids under 14. But registry agents can normally add their own service charge, and I haven't found the rule that waives it for kids.
+
+**Before you go, call the registry and ask:** _"Are you issuing the free ID cards for kids under 14, and will there be any charge?"_ If you're charged or turned away, get a receipt or write down the registry, the date and the reason, and let me know.
+
+## 4. THE DISABILITY TAX CREDIT BILL MOVED
+Bill C-43, the federal budget bill that would make the Disability Tax Credit (DTC) easier to get, passed second reading on **Monday, December 7** and is now at the House of Commons Finance Committee. The DTC is the key to the Child Disability Benefit: your child has to be approved for the DTC to get it. It still isn't law, so don't wait on it to apply for your child.
+
+## 5. NEW EI BENEFIT FOR ADOPTIVE AND SURROGACY PARENTS
+Starting this **Sunday, December 13**, there's a new EI (Employment Insurance) benefit for parents through adoption or surrogacy, along with a new job-protected leave when a child is placed with you.
+
+## 6. BILL 33 IS LAW, BUT THE PARTS FOR STUDENTS AREN'T IN FORCE YET
+The changes to the Education Act and the Alberta Human Rights Act only start when the government proclaims them (puts them into force), and it hasn't.
+
+## 7. FSCD RATES ARE THE SAME
+Checked again in the regulation tonight:
+
+**Mileage:** $0.12 a kilometre
+
+**Respite:** 240 hours a year
+
+**Clothing and footwear:** $400 a year
+
+**Parking:** up to $10 a day
+
+**Hotel:** up to $85 a day
+
+**Dental:** $250 a year if you have no plan
+
+## DATES TO KEEP
+**Friday, December 11:** Canada Child Benefit (early)
+
+**Sunday, December 13:** new EI benefit for adoptive and surrogacy parents starts
+
+**Tuesday, December 15:** next Alberta Gazette, which is where any Bill 33 proclamation would show up
+
+**Late February 2027:** next Alberta Child and Family Benefit payment
+
+For AISH, ADAP and federal disability benefits, see tonight's main **Where Things Stand** post. For seniors, see **Where Things Stand for Seniors**.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
     date: "2026-12-07",
     stream: "AISH / ADAP / CPP-D",
     title: "Where Things Stand \u2014 December 7, 2026",
@@ -45,7 +210,7 @@ There's still nothing in writing on when it'll be paid or how much. Keep your pa
 **CPP and OAS:** Tuesday, December 22.
 
 ## THE DISABILITY TAX CREDIT CHANGE
-Bill C-43, the federal budget bill that would make the Disability Tax Credit (DTC) easier to get, is still at second reading. That means it's still a proposal and not law. Don't wait on it to apply.
+Bill C-43, the federal budget bill that would make the Disability Tax Credit (DTC) easier to get, is still at second reading. That means it's still a proposal and not law. Don't wait on it to apply. **Correction, Tuesday, December 8:** C-43 passed second reading on Monday, December 7, and is now at the House of Commons Finance Committee. It still isn't law.
 
 ## DATES TO KEEP
 **Thursday, December 17:** CDB payment
@@ -77,7 +242,7 @@ Two Alberta regulations start **Friday, January 1**:
 Nothing in your rent changes on January 1 because of these. I'll post the minimum lodge rate once it's published.
 
 ## 2. C-43: BANK BRANCH CLOSURES
-More from C-43, the federal budget bill. It's still at second reading, so none of it is law yet. If your bank gives notice that it's closing your branch, it couldn't charge you to close your accounts or move them to another bank. That would last from the notice until a year after the branch closes.
+More from C-43, the federal budget bill. It's still at second reading, so none of it is law yet. If your bank gives notice that it's closing your branch, it couldn't charge you to close your accounts or move them to another bank. That would last from the notice until a year after the branch closes. **Correction, Tuesday, December 8:** C-43 passed second reading on Monday, December 7, and is now at the House of Commons Finance Committee. It still isn't law.
 
 ## 3. OAS AND GIS IN JANUARY
 Service Canada still hasn't posted the January OAS (Old Age Security) and GIS (Guaranteed Income Supplement) dollar amounts. The 0.4% increase is confirmed. I'll post the amounts when they're up.
