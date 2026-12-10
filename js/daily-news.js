@@ -9,6 +9,220 @@
    ─────────────────────────────────────────────────────────────── */
 const DAILY_NEWS = [
   {
+    date: "2026-12-09",
+    stream: "AISH / ADAP / CPP-D",
+    title: "Where Things Stand \u2014 December 9, 2026",
+    body: `## A SMALL FIX FROM ME FIRST
+On Monday and Tuesday I said there was nothing in writing about the couples back pay. There is. **The department put out a policy memo in October saying couples who were paid the reduced rate can get the difference.** It still doesn't say when or how it will be paid, so keep your statements.
+
+## PAYMENT DATES (CHECKED AGAIN TONIGHT)
+**1. Canada Disability Benefit:** Thursday, December 17.
+
+**2. Your January AISH and ADAP payment:** Friday, December 18.
+
+**3. Income Support, CPP and OAS:** Tuesday, December 22.
+
+Your January money comes early, so it has to stretch all the way to February. Plan for that now if you can.
+
+## APPEALS: WHAT YOU CAN AND CAN'T APPEAL
+**1. If ADAP turns you down on medical grounds:** you have 30 days to appeal. That's in the AISH Act, section 10.1.
+
+**2. If the Medical Review Panel says no to AISH:** that decision can't be appealed. But you have 12 months to send in new medical information and ask them to look again.
+
+If you filed an appeal before July 1 about being moved from AISH to ADAP and never got a decision, see my post from earlier today in **Field Notes**. It has the questions to send the Appeals Secretariat.
+
+## MANITOBA CHILDREN-IN-CARE SETTLEMENT
+If you got money from the Manitoba Children's Special Allowance settlement, the department says it doesn't count as income on AISH or ADAP. That's from a department policy memo dated **Friday, December 4**.
+
+## STILL THE SAME
+**1. AISH and ADAP:** AISH is $1,940 a month and ADAP is $1,740 a month. Checked against the law tonight.
+
+**2. The $200 transition benefit:** for people moved from AISH to ADAP, it runs until **Friday, December 31, 2027**. That date comes from the government's ADAP page. It's policy, not law.
+
+**3. The 88% rule for couples:** repealed (cancelled) in October.
+
+**4. Child benefits:** $300 for the first child, $117 for the second, $88 for the third, $59 for the fourth, and $30 for each one after that.
+
+**5. Bill C-43, the federal budget bill:** still at the House finance committee. It's a proposal, not law.
+
+## DATES TO KEEP
+**Thursday, December 17:** Canada Disability Benefit
+
+**Friday, December 18:** January AISH and ADAP payment
+
+**Tuesday, December 22:** Income Support, CPP and OAS
+
+Also posted tonight: **Where Things Stand for Seniors**, and **Where Things Stand for Kids and Families**.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-09",
+    stream: "Seniors Benefits CPP/CPPD",
+    title: "Where Things Stand for Seniors \u2014 December 9, 2026",
+    body: `## PAYMENT DATES
+**1. Alberta Seniors Benefit:** Thursday, December 17.
+
+**2. CPP and OAS:** Tuesday, December 22.
+
+## HEADS UP: SERVICE CANADA'S FORMS SITE
+Service Canada's online forms site is showing a cyber threats notice tonight, and some government services may be down for a bit. If you're trying to get a GIS or OAS form and it won't load, it's not you. Try again in a day or so.
+
+If you need the Guaranteed Income Supplement (GIS) application in the meantime, we have a fillable copy with a plain-language guide on our website: [GIS application with a plain-language guide (ISP-3025)](https://albertadisabilitysystembreakdown.netlify.app/pdfs/seniors/fillable/Fillable_GIS_Application_ISP-3025_ADSB_Edition_Dec2026.pdf)
+
+It's our copy, not an official Service Canada form. If Service Canada asks for their own version, use theirs.
+
+## OAS AND GIS IN JANUARY
+OAS and GIS go up 0.4% in January. Service Canada hasn't posted the new dollar amounts yet. **Don't trust a January figure you see online until they do.**
+
+## STILL WAITING ON
+**1. Alberta's 2027 minimum lodge rate:** It depends on how much the province says lodge residents get to keep each month, and the 2027 number isn't out yet. I'll keep checking.
+
+**2. How to get the province's new home-supports money for seniors:** There's still no government page explaining it. If you need help with things like rides or housework, ask your doctor or your local seniors' centre about social prescribing (a referral to community help) in your area.
+
+**3. Bill C-43, the federal budget bill:** It's sitting at the House finance committee and they haven't started on it yet. None of it is law. I'll let you know when that changes.
+
+Nothing changed tonight in Alberta seniors' benefit amounts, care charges, or OAS, GIS and CPP payment amounts, in what I could read. Nothing from the fall bills has been proclaimed (put into force).
+
+## DATES TO KEEP
+**Thursday, December 17:** Alberta Seniors Benefit
+
+**Tuesday, December 22:** CPP and OAS
+
+Also posted tonight: **Where Things Stand**, and **Where Things Stand for Kids and Families**.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-09",
+    stream: "Children / FSCD",
+    title: "Where Things Stand for Kids and Families \u2014 December 9, 2026",
+    body: `## KIDS' ID CARDS: THE LAW IS NOW IN PLAIN SIGHT
+The updated Identification Card Regulation is now posted, current as of **Monday, December 7**. Here's how a child's ID card is free:
+
+**1. The fee doesn't apply:** Section 3(8) now says the ID card fee doesn't apply if the applicant is under 14. The fee wasn't set to zero. Kids under 14 just don't have to pay it.
+
+**2. Everyone else:** the fee is the same as before: $10 for each year of the card, up to $50, with a $10 minimum.
+
+**3. The registry's own service charge:** it's set by a separate regulation, and that one hasn't been changed. It says nothing about children.
+
+## A WRONG GOVERNMENT PAGE, 3 DAYS RUNNING
+The government's general ID card page, [alberta.ca/get-id-card](https://www.alberta.ca/get-id-card), still says the minimum age to hold an ID card is 12. That's out of date. Since December 7, the law has no minimum age and covers kids under 14. If a registry tells you your child is too young, ask them to check the updated **Identification Card Regulation, section 3(8)**.
+
+## BENEFIT DATES FOR FAMILIES
+**1. The Canada Child Benefit:** comes this **Friday, December 11**. That's 9 days earlier than usual.
+
+**2. The Alberta Child and Family Benefit:** no December payment. The last one this year was **Friday, November 27**, and the next one is in late February 2027. That's about 13 weeks, over Christmas, so plan ahead if you can.
+
+## BILL 33
+Bill 33 is now law (royal assent, its final approval, on **Thursday, December 3**), but the parts that touch schools and human rights are still not in force. They haven't been proclaimed (put into force), so nothing changes in schools yet.
+
+## FSCD RATES: ALL THE SAME
+**1. Mileage:** $0.12 a kilometre
+
+**2. Clothing and footwear:** $400 a year
+
+**3. Respite:** 240 hours a year
+
+**4. Hotel:** up to $85 a day
+
+**5. Parking:** up to $10 a day
+
+**6. Dental:** $250 a year if you have no dental plan
+
+**7. Medical costs:** FSCD helps with medical costs above 2% of both parents' combined net income
+
+## DATES TO KEEP
+**Friday, December 11:** Canada Child Benefit (early)
+
+**Late February 2027:** next Alberta Child and Family Benefit
+
+Also posted tonight: **Where Things Stand**, and **Where Things Stand for Seniors**.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-09",
+    stream: "Veterans",
+    title: "Where Things Stand for Veterans \u2014 December 9, 2026",
+    body: `This is our very first Veterans update. Tonight was the first night of the new Veterans audit (my nightly check of the government's own pages), so it's a short one. Everything below was checked tonight on the government's own pages.
+
+## 1. HEALTH-RELATED TRAVEL: CHANGES REVERSED
+Veterans Affairs Canada (VAC) changed what it would pay back for travel to medical appointments. On **Thursday, December 3**, the Minister announced that changes to 3 kinds of travel expenses have been reversed, effective right away.
+
+**What that means for you:**
+
+**Claims since November 1:** If you claimed travel to medical appointments since November 1, 2026, VAC says those claims will be looked at again under the corrected rules and paid back.
+
+**Not sure you got the right amount?** Call VAC at **1-866-522-2122**.
+
+## 2. VAC PAYMENT DATES
+The last VAC disability benefit payment of 2026 is **Wednesday, December 23**.
+
+VAC has also posted its 2027 dates:
+
+**Thursday, January 28**
+
+**Thursday, February 25**
+
+**Tuesday, March 30**
+
+**Thursday, April 29**
+
+**Friday, May 28**
+
+**Tuesday, June 29**
+
+**Thursday, July 29**
+
+**Monday, August 30**
+
+**Tuesday, September 28**
+
+**Thursday, October 28**
+
+**Monday, November 29**
+
+**Thursday, December 23**
+
+You can check them yourself on [VAC's disability benefits page](https://www.veterans.gc.ca/eng/services/after-injury/disability-benefits/disability-award).
+
+## 3. ONLINE ACCOUNT BREACH: CLAIM DEADLINE
+This one isn't only for Veterans. If you got a notice about the 2020 breach of Government of Canada online accounts (the class action, a lawsuit brought on behalf of a whole group of people, is Federal Court file T-982-20), **the deadline to make a claim is Wednesday, February 3, 2027.**
+
+**Where to claim:** [www.breachsettlementcanada.kpmg.ca](https://www.breachsettlementcanada.kpmg.ca). The site lets you check whether you're eligible. It's mainly people whose CRA My Account, My Service Canada Account or GCKey account was broken into between June 26 and August 18, 2020.
+
+## WHAT I'M STILL CHECKING
+These aren't ready to share yet, because I won't post anything I haven't confirmed:
+
+**1. How Alberta counts each VAC benefit on AISH and ADAP.** This is the big one for Veterans on both programs.
+
+**2. VAC's rates for 2027,** which usually come out around January 1.
+
+As soon as those are confirmed, you'll see them here.
+
+## DATES TO KEEP
+**Wednesday, December 23, 2026:** last VAC payment of 2026
+
+**Thursday, January 28, 2027:** first VAC payment of 2027
+
+**Wednesday, February 3, 2027:** claim deadline, online account breach class action
+
+**Thursday, February 25, 2027:** VAC payment
+
+Veterans now have their own section on this website too. Look for the red **✪ Veterans** button in the menu.
+
+For AISH, ADAP, seniors and kids and families, check tonight's other **Where Things Stand** posts.
+
+## IF TONIGHT IS A HARD ONE
+If you're a Veteran or a family member, **VAC's Assistance Service is free and open 24/7 at 1-800-268-7708**.
+
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
     date: "2026-12-08",
     stream: "AISH / ADAP / CPP-D",
     title: "Where Things Stand \u2014 December 8, 2026",
@@ -33,6 +247,8 @@ The CRA has posted its 2027 numbers. **The federal disability amount (the amount
 
 ## COUPLES BACK PAY
 There's still nothing in writing on when it'll be paid or how much. Keep your payment statements.
+
+**Correction, Wednesday, December 9:** There is something in writing. A department policy memo from October says couples who were paid the reduced rate can get the difference. It still doesn't say when or how it will be paid.
 
 ## YOUR DECEMBER MONEY
 **CDB:** Thursday, December 17.
@@ -199,6 +415,8 @@ Call or text **988** any time. You don't have to wait for me. The **Alberta Ment
 
 ## COUPLES BACK PAY
 There's still nothing in writing on when it'll be paid or how much. Keep your payment statements.
+
+**Correction, Wednesday, December 9:** There is something in writing. A department policy memo from October says couples who were paid the reduced rate can get the difference. It still doesn't say when or how it will be paid.
 
 ## YOUR DECEMBER MONEY
 **CDB:** Thursday, December 17.
