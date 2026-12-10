@@ -16,6 +16,63 @@ const FIELD_NOTES = [
     blurb: "The longer breakdowns — the reasoning and the receipts behind the headlines. Peer information, not legal advice.",
     items: [
       {
+        title: "Filed an AISH appeal before July 1 and never got a decision? (December 9, 2026)",
+        date: "2026-12-09",
+        streams: ["AISH / ADAP / CPP-D"],
+        body: `You're not alone, and it's time we asked for answers.
+
+Many of us filed a Notice of Appeal about being moved from AISH to ADAP before July 1, 2026. Most of us got either nothing back, or a short email saying we "cannot appeal". That email didn't name a law, didn't give reasons, and wasn't a formal decision.
+
+That's what happened to me. I filed my appeal on **Friday, May 29, 2026**. On **Friday, June 19**, I got that same short email. I never got a written decision.
+
+## WHY THIS MATTERS
+The rule that says people moved to ADAP have "no right of appeal" is in the new law. But it only came into force (became legally in effect) on **July 2, 2026**.
+
+Our appeals were filed BEFORE that. Alberta's Interpretation Act (the law that sets out how all other Alberta laws are read) says that when a law is repealed or replaced, a proceeding that was already started isn't cancelled (sections 35 and 36). So a rule that wasn't in force yet shouldn't be able to cancel an appeal that was already filed.
+
+Each of us is owed a real answer, in writing, with reasons.
+
+_This is our reading of the law, not legal advice._
+
+## WHAT YOU CAN DO
+**Email the Appeals Secretariat:** ALSS.Appeals@gov.ab.ca
+
+**You can copy and paste this:**
+
+I filed a Notice of Appeal about my transition from AISH to ADAP on [date you filed], before July 1, 2026. I have never received a written decision on it.
+
+Please tell me in writing:
+
+**1.** Was my appeal ever sent to an appeal panel? If so, when, and what was the outcome?
+
+**2.** If not, who decided not to send it, on what date, and under what law?
+
+**3.** Which law, in force on the day I filed, stopped my appeal?
+
+**4.** If my appeal was closed, please send me that decision in writing, with the reasons and the date.
+
+Please confirm you received this email. I ask for a written response within 14 days.
+
+**At the bottom:** add your full name, file number and phone number. Keep a copy of everything, including the date you sent it.
+
+## IF THEY DON'T ANSWER
+If you don't get a written answer within 14 days, the next step is a complaint to the Alberta Ombudsman (the independent office that looks into unfair treatment by provincial government departments). I sent my email on **Monday, December 7**, so my 14 days are up on **Monday, December 21**. I'll let you all know what happens.
+
+## AT THE SAME TIME: THE WAY BACK TO AISH
+Asking about your appeal doesn't stop you from applying to go back to AISH, and applying doesn't cancel your appeal question. You can do both.
+
+If you were moved from AISH to ADAP, there's a shorter application, and there's no deadline. The government pays for one medical report if you ask for payment approval before the report is completed.
+
+**The application:** [DS2444A fillable application (October 2026)](https://albertadisabilitysystembreakdown.netlify.app/pdfs/aish-adap/fillable/DS2444A_fillable_Rev2026-10.pdf)
+
+**Video walkthrough:** [How to fill out the application (YouTube)](https://youtu.be/SpHDPt5d1iI)
+
+## HELP US COUNT
+If you filed an appeal before July 1 and never got a decision, comment "I filed too" in the Facebook group. Please DON'T post your file number or personal details in the group. If you want help, message me privately.
+
+The more of us who ask, the harder it is to ignore. Let's see what shakes loose.`
+      },
+      {
         title: "Reminder: grew up in care in Manitoba? Claim by January 5 (December 8, 2026)",
         date: "2026-12-08",
         streams: ["AISH / ADAP / CPP-D", "Income Support"],

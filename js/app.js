@@ -598,7 +598,7 @@ const JUST_DROPPED_DAYS = 14;
    a straddling item appears once, carrying both badges, rather than being
    duplicated. Search, the stream filters and the stream pages all read
    these two fields, so an item is tagged in one place only.            */
-const STREAMS = ["Children / FSCD", "PDD", "AISH / ADAP / CPP-D", "Continuing Care / Home Care", "Seniors Benefits CPP/CPPD", "Income Support", "General Topics"];
+const STREAMS = ["Children / FSCD", "PDD", "AISH / ADAP / CPP-D", "Continuing Care / Home Care", "Seniors Benefits CPP/CPPD", "Veterans", "Income Support", "General Topics"];
 const DEFAULT_STREAM = "AISH / ADAP / CPP-D";
 
 // Turns **bold** in a description into real bold, and leaves everything else as written.
@@ -1899,6 +1899,7 @@ const STREAM_CLASS = {
   "PDD": "s-kids",
   "Seniors Benefits CPP/CPPD": "s-seniors",
   "Continuing Care / Home Care": "s-care",
+  "Veterans": "s-vets",
   "Income Support": "s-income",
   "General Topics": "s-general"
 };
@@ -1915,6 +1916,7 @@ const STREAM_MARK = {
   "PDD": ["\u2605", "PDD"],
   "Continuing Care / Home Care": ["\u25C6", "Care & Home Care"],
   "Seniors Benefits CPP/CPPD": ["\u25A0", "Seniors"],
+  "Veterans": ["\u272A", "Veterans"],
   "Income Support": ["\u25BC", "Income Support"],
   "General Topics": ["\u25CB", "General"]
 };

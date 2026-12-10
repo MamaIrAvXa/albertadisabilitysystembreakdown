@@ -57,6 +57,15 @@
   .jd-card.s-care .jd-pill { background: #7cc8c8; }
   .jd-card.s-care .card-num { color: #7cc8c8; }
 
+  /* Veterans: poppy red, medal shape (U+272A). Text colour #f08a80 is 7.1:1 on navy. */
+  .card.s-vets, .action-card.s-vets { border-color: #8e2f2a; border-left: 4px solid #c2413a; }
+  .card.s-vets:hover, .action-card.s-vets:hover { border-color: #f08a80; }
+  .jd-card.s-vets { background: linear-gradient(155deg, #3a1414 0%, #050d1c 65%); }
+  .jd-card.s-vets .jd-pill { background: #f08a80; }
+  .jd-card.s-vets .card-num, .card.s-vets .card-num { color: #f08a80; }
+  .stream-tag.s-vets, .sl.s-vets { color: #f08a80; }
+  .nav-group.ng-vets { --sc: #c2413a; --sc-hi: #f08a80; --sc-wash: rgba(194,65,58,.16); }
+  .nav-group.ng-vets .nav-group-btn::before { content: "\272A"; content: "\272A" / ""; }
   /* Menu buttons: ring in the side's colour, with its shape in front (option A) */
   .nav-group.ng-aish    { --sc: #d4a017; --sc-hi: #f5c542; --sc-wash: rgba(212,160,23,.14); }
   .nav-group.ng-kids, .nav-group.ng-pdd { --sc: #3f8f5e; --sc-hi: #7cc3a0; --sc-wash: rgba(63,143,94,.16); }
@@ -615,6 +624,18 @@
           <a href="#take-action" data-stream="Seniors Benefits CPP/CPPD" data-scroll-to="#take-action">Take Action</a>
         </div>
       </div>
+      <div class="nav-group ng-vets">
+        <button type="button" class="nav-group-btn" aria-haspopup="true">Veterans <span class="caret" aria-hidden="true">&#9662;</span></button>
+        <div class="nav-menu">
+          <p class="nav-menu-title">Veterans with Disabilities</p>
+          <a href="#documents" data-stream="Veterans" data-scroll-to="#documents">Documents</a>
+          <a href="#reference" data-stream="Veterans" data-scroll-to="#reference">Reference Library</a>
+          <a href="#field-notes" data-stream="Veterans" data-scroll-to="#field-notes">Field Notes</a>
+          <a href="#faq" data-stream="Veterans" data-scroll-to="#faq">FAQ</a>
+          <a href="#take-action" data-stream="Veterans" data-scroll-to="#take-action">Take Action</a>
+          <a href="#share-veterans">Share Your Story</a>
+        </div>
+      </div>
       <span class="nav-divider" aria-hidden="true"></span>
       <a href="#rose-pin">Rose Pins</a>
       <a href="#heat-transfers">Heat Transfers</a>
@@ -630,6 +651,7 @@
   <span class="sl s-kids"><span aria-hidden="true">&#9733;</span> PDD</span>
   <span class="sl s-care"><span aria-hidden="true">&#9670;</span> Care &amp; Home Care</span>
   <span class="sl s-seniors"><span aria-hidden="true">&#9632;</span> Seniors &amp; CPP</span>
+  <span class="sl s-vets"><span aria-hidden="true">&#10026;</span> Veterans</span>
   <span class="sl s-income"><span aria-hidden="true">&#9660;</span> Income Support</span>
   <span class="sl s-general"><span aria-hidden="true">&#9675;</span> General</span>
 </div>
@@ -1067,6 +1089,7 @@
         <button type="button" class="sf-tab" role="tab" id="sf-tab-aish" aria-controls="sf-panel-aish" aria-selected="true">AISH / ADAP</button>
         <button type="button" class="sf-tab" role="tab" id="sf-tab-seniors" aria-controls="sf-panel-seniors" aria-selected="false">Seniors</button>
         <button type="button" class="sf-tab" role="tab" id="sf-tab-families" aria-controls="sf-panel-families" aria-selected="false">Kids and Families</button>
+        <button type="button" class="sf-tab" role="tab" id="sf-tab-veterans" aria-controls="sf-panel-veterans" aria-selected="false">Veterans</button>
       </div>
       <div class="sf-panel" id="sf-panel-aish" role="tabpanel" aria-labelledby="sf-tab-aish">
       <form id="story-form-aish" name="story-aish-adap" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/story-thank-you.html" class="story-form">
@@ -1345,9 +1368,101 @@
         <p class="sf-privacy">Your story goes privately to Chantal. We don't share or sell anything you send, and we never post your email.</p>
       </form>
       </div>
+      <div class="sf-panel" id="sf-panel-veterans" hidden role="tabpanel" aria-labelledby="sf-tab-veterans">
+      <form id="story-form-veterans" name="story-veterans" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/story-thank-you.html" class="story-form">
+        <input type="hidden" name="form-name" value="story-veterans">
+        <p style="display:none;" aria-hidden="true"><label>Don't fill this out if you're human: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+        <p class="sf-help" style="margin:0">For veterans of the Canadian Armed Forces or RCMP who live with a disability, and the families who care for them.</p>
+        <p class="sf-warn"><strong>Please don't include:</strong> your service number, Veterans Affairs file number, Social Insurance Number, health card number, your full street address, or other people's full names. We don't need them, and it keeps you safe.</p>
+
+        <fieldset>
+          <legend>About you</legend>
+          <p class="sf-help">All optional. Leave your name blank to stay anonymous.</p>
+          <div class="sf-row">
+            <label class="sf-field"><span>Your first name <small>(optional)</small></span><input type="text" name="first-name" autocomplete="given-name"></label>
+            <label class="sf-field"><span>City or town <small>(optional)</small></span><input type="text" name="city" autocomplete="address-level2"></label>
+          </div>
+          <label class="sf-field"><span>Email <small>(optional, only if you want us to be able to reach you)</small></span><input type="email" name="email" autocomplete="email"></label>
+          <label class="sf-field"><span>A short line about you <small>(optional, like "Army veteran on ADAP")</small></span><input type="text" name="about-line"></label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your connection</legend>
+          <p class="sf-help">Check all that apply.</p>
+          <div class="sf-checks">
+            <label class="sf-check"><input type="checkbox" name="involvement" value="Veterans Affairs disability benefits"> Veterans Affairs disability benefits</label>
+            <label class="sf-check"><input type="checkbox" name="involvement" value="Income Replacement Benefit"> Income Replacement Benefit</label>
+            <label class="sf-check"><input type="checkbox" name="involvement" value="Canadian Forces or RCMP pension"> Canadian Forces or RCMP pension</label>
+            <label class="sf-check"><input type="checkbox" name="involvement" value="On AISH or ADAP"> On AISH or ADAP</label>
+            <label class="sf-check"><input type="checkbox" name="involvement" value="CPP Disability"> CPP Disability</label>
+            <label class="sf-check"><input type="checkbox" name="involvement" value="Senior (OAS, GIS)"> Senior (OAS, GIS)</label>
+            <label class="sf-check"><input type="checkbox" name="involvement" value="Waiting on a Veterans Affairs decision"> Waiting on a Veterans Affairs decision</label>
+            <label class="sf-check"><input type="checkbox" name="involvement" value="Appealing a Veterans Affairs decision"> Appealing a Veterans Affairs decision</label>
+            <label class="sf-check"><input type="checkbox" name="involvement" value="Family member or caregiver of a veteran"> Family member or caregiver of a veteran</label>
+            <label class="sf-check"><input type="checkbox" name="involvement" value="Advocate or support worker"> Advocate or support worker</label>
+          </div>
+          <label class="sf-field" style="margin-top:.9rem"><span>Something else? <small>(optional)</small></span><input type="text" name="involvement-other"></label>
+        </fieldset>
+
+        <fieldset>
+          <legend>What it's affected</legend>
+          <p class="sf-help">Check all that apply.</p>
+          <div class="sf-checks">
+            <label class="sf-check"><input type="checkbox" name="affected" value="Housing"> Housing</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Food"> Food</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Medication or medical care"> Medication or medical care</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Mental health"> Mental health</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Physical health"> Physical health</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Treatment or rehab"> Treatment or rehab</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Family or relationships"> Family or relationships</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Work"> Work</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Getting around"> Getting around</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Feeling alone"> Feeling alone</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Money"> Money</label>
+            <label class="sf-check"><input type="checkbox" name="affected" value="Dealing with two systems at once"> Dealing with two systems at once</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your story</legend>
+          <p class="sf-help">Answer the ones you want and skip the rest. There's no length limit.</p>
+          <label class="sf-field"><span>Who are you? Tell us about your service if you want to.</span><textarea name="who-i-am" rows="4"></textarea></label>
+          <label class="sf-field"><span>What does a normal day look like for you?</span><textarea name="normal-day" rows="5"></textarea></label>
+          <label class="sf-field"><span>What happened? What changed for you, with Veterans Affairs, AISH or ADAP, or both?</span><textarea name="what-happened" rows="7"></textarea></label>
+          <label class="sf-field"><span>What do you want people to understand?</span><textarea name="understand" rows="5"></textarea></label>
+          <label class="sf-field"><span>What do you want? From the government, the media, or the public.</span><textarea name="what-i-want" rows="5"></textarea></label>
+          <label class="sf-field"><span>Anything else you want to add?</span><textarea name="anything-else" rows="4"></textarea></label>
+          <label class="sf-field"><span>A line from your story you'd like as the title <small>(optional)</small></span><input type="text" name="title-line"></label>
+        </fieldset>
+
+        <fieldset>
+          <legend>How can we use your story?</legend>
+          <p class="sf-help">Pick one. Your choice controls everything, and we'll follow it.</p>
+          <div class="sf-stack">
+            <label class="sf-check"><input type="radio" name="consent" value="Share publicly with first name and city" required> Share it on the website and in the Facebook group, with my first name and city</label>
+            <label class="sf-check"><input type="radio" name="consent" value="Share publicly, anonymously"> Share it, but anonymously. Take out my name and anything that could identify me.</label>
+            <label class="sf-check"><input type="radio" name="consent" value="Formal submissions only, anonymously"> Don't post it. Only use it, anonymously, in formal submissions (to the government, the Ombudsman, or the UN).</label>
+            <label class="sf-check"><input type="radio" name="consent" value="Do not share. Record only"> Don't share it at all. Keep it for the record only.</label>
+          </div>
+          <label class="sf-check" style="margin-top:1rem"><input type="checkbox" name="also-formal-submissions" value="Yes"> You can also use my story in formal submissions to the government, the Ombudsman or the UN, the same way I picked above.</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Before you send</legend>
+          <div class="sf-stack">
+            <label class="sf-check"><input type="checkbox" name="confirm-true" value="Yes" required> This is my own experience, or I'm sharing it with the permission of the person it happened to.</label>
+            <label class="sf-check"><input type="checkbox" name="confirm-edits" value="Yes" required> I understand Chantal may add headings and fix formatting, but won't change what I said.</label>
+          </div>
+        </fieldset>
+
+        <p class="sf-warn">Writing this can bring up a lot. If you're struggling, call or text <strong>988</strong> any time, day or night.</p>
+        <button type="submit" class="btn btn-primary">Send my story</button>
+        <p class="sf-privacy">Your story goes privately to Chantal. We don't share or sell anything you send, and we never post your email.</p>
+      </form>
+      </div>
       <script>
         (function () {
-          var keys = ['aish', 'seniors', 'families'];
+          var keys = ['aish', 'seniors', 'families', 'veterans'];
           function show(k) {
             keys.forEach(function (x) {
               var t = document.getElementById('sf-tab-' + x), p = document.getElementById('sf-panel-' + x);
