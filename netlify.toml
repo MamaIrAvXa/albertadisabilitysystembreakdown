@@ -3,11 +3,11 @@
 [build]
   publish = "."
 
-# Cache PDFs aggressively (immutable file names)
+# PDFs, revalidated on every request
 [[headers]]
   for = "/pdfs/*"
   [headers.values]
-    Cache-Control = "public, max-age=31536000, immutable"
+    Cache-Control = "public, max-age=0, must-revalidate"
     X-Content-Type-Options = "nosniff"
 
 # Cache assets aggressively
@@ -60,6 +60,12 @@
   from = "/veterans"
   to = "/veterans.html"
   status = 200
+
+# ATIA No Response Edition moved on 4 December 2026. Old newsletter links still work.
+[[redirects]]
+  from = "/pdfs/aish-adap/fillable/september-2026-updates/Fillable_ATIA_Request_for_Review_No_Response_Edition.pdf"
+  to = "/pdfs/aish-adap/fillable/Fillable_ATIA_Request_for_Review_No_Response_Edition.pdf"
+  status = 301
 
 # 404 fallback to home
 [[redirects]]
