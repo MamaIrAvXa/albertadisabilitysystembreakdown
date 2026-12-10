@@ -747,5 +747,97 @@ We are not saying the four years is invented — it may come from a later source
 Use the staged numbers instead: 7 and a half months to an eligibility decision, roughly 21 months to full services, from a named survey of 746 families with page numbers attached. Those cannot be argued with. _(the discrepancy confirmed by comparing the campaign page against Inclusion Alberta's "Too Little, Too Late," January 2025, p. 7, and its media release of 20 January 2025)_`
       }
     ]
+  },
+  {
+    cat: "Veterans — VAC money, AISH and ADAP, and where to get help",
+    stream: "Veterans",
+    items: [
+      {
+        q: `I'm a veteran on AISH. Does my Veterans Affairs money come off my cheque?`,
+        a: `Some of it does and some of it does not, and the difference is not where most people expect it.
+
+**Left alone completely:** Pain and Suffering Compensation, Additional Pain and Suffering Compensation, War Veterans Allowance, Civilian War Pension and Merchant Navy Veteran's Compensation. All fully exempt as income.
+
+**The Disability Pension** (the older Pension Act benefit) isn't named in Alberta's table. It's tax free, and it almost certainly falls in the fully exempt row for "compensation due to disability or death due to war service", but the manual doesn't say so. Ask in writing if you're on it.
+
+**Taken off your cheque dollar for dollar:** anything Alberta files under "Veteran's Affairs: Financial Benefits." Once it is counted as income, section 11(1)(b) of AR 96/2026 deducts it from your living allowance.
+
+Here is the problem with that second bucket. The policy manual names it as "Earnings Loss Benefit, Permanent Impairment Allowance and Supplementary Retirement Benefit." **None of those exists any more.** They were replaced on 1 April 2019 by the Income Replacement Benefit and the Additional Pain and Suffering Compensation. So the benefit most disabled veterans are on today is not named anywhere in Alberta's table.
+
+If you are on the Income Replacement Benefit, ask your local AISH or ADAP office **in writing** how they are counting it, and keep the answer. It is taxable and monthly, so on any sensible reading it belongs in that bucket, but Alberta has not said so and we are not going to say it for them. _(income treatment per the DIA Policy Manual income exemption table; the deduction per AR 96/2026 s.11(1)(b); the 2019 benefit change per Veterans Affairs Canada)_`
+      },
+      {
+        q: `There's a VAC payment that doesn't reduce my cheque but can still cost me AISH. What is it?`,
+        a: `**Additional Pain and Suffering Compensation.** APSC. And almost nobody knows this.
+
+It is a monthly payment for life, for a severe and permanent impairment. At the top grade it is **$1,851.93 a month**, tax free.
+
+Alberta does **not** count it as income, so it does not reduce your cheque. But the policy manual says, word for word:
+
+"Veterans Affairs Canada Additional Pain and Suffering Compensation payments received from the Government of Canada are non-exempt assets."
+
+So every dollar of it sitting in your bank account counts toward the **$100,000 asset limit** in section 4(1)(c)(i) of the regulation.
+
+Now compare that with Pain and Suffering Compensation, where the manual says the opposite: "These payments are exempt as assets, including any assets purchased with these payments."
+
+**Two veterans, same bank, same balance.** The one saving PSC money is invisible to Alberta. The one saving APSC money is walking toward the asset limit. The difference is one line, in a note, in a table, in a manual that is not the law.
+
+If you receive APSC, ask in writing how your local AISH or ADAP office is counting it, and keep the answer. _(both quotes from the DIA Policy Manual, income exemption table and exempt asset list; asset limit per AR 96/2026 s.4(1)(c)(i))_`
+      },
+      {
+        q: `Why did AISH refuse to cover a medication that Veterans Affairs also covers?`,
+        a: `Because the regulation tells them to refuse it. This one is not a mistake and it is not a worker being difficult.
+
+AR 96/2026, Schedule 3, section 13(2), word for word:
+
+"A health benefit must not be provided to a person who is eligible to receive the same or similar benefit, equal to a health benefit that may be provided under subsection (1)(a), from another program or source."
+
+**Must not.** Not "may decline." If you hold a VAC health care card and VAC covers the drug, the dental work, the glasses, the hearing aids or the supplies, Alberta is not allowed to cover them too.
+
+There is a top-up rule at section 13(3): where VAC's coverage is smaller than Alberta's would have been, a director **may** provide the difference, as "the payor of last resort." Note the *may*.
+
+What to do with that: work out which card pays first for every regular cost you have, before you are standing at a counter with a prescription. And if you are refused, ask for the refusal in writing with the section number on it. The same rule removes the AISH funeral benefit where the Last Post Fund covers a veteran's funeral. _(AR 96/2026 Schedule 3 s.13(2) and 13(3); Last Post Fund per the DIA Policy Manual, funeral benefits)_`
+      },
+      {
+        q: `Is there anything in the AISH law about veterans at all?`,
+        a: `No. We checked, and we want to be precise about what we checked.
+
+We searched the Assured Income for the Severely Handicapped General Regulation, AR 96/2026, the King's Printer consolidation current as of 1 October 2026, for the words **veteran**, **war pension**, **Pension Act** and **Canadian Forces**.
+
+**Zero matches.**
+
+Every rule about how a veteran's federal money is treated for AISH and ADAP lives in the policy manual. The manual is guidance. It can be rewritten without notice, without debate and without anyone being told.
+
+That matters here more than usual, because the two rules that decide the most, the APSC asset rule and the "Financial Benefits" deduction, are both manual-only, and one of them names three benefits that have not existed since 2019. _(searched against AR 96/2026, office consolidation current as of 1 October 2026, held in our research library)_`
+      },
+      {
+        q: `I'm a veteran and I need help now. Where do I go in Alberta?`,
+        a: `Start with a **Legion service officer**. Free, and you do **not** have to be a Legion member. They do VAC applications and appeals for a living, and they are the most useful door in this province and the least used one. **1-877-534-4666.**
+
+The Legion's **Poppy Fund** can pay for food, heating, clothing, prescription medication, medical equipment, essential home repairs and emergency shelter. If you are homeless or at risk, it can cover first and last month's rent, rental arrears and furnishings. The form is the Benevolent Fund Application and you get it at a branch.
+
+**If you need to talk to someone tonight:** the VAC Assistance Service is free, 24 hours a day, on **1-800-268-7708**. No application, no VAC file needed. Their own page says "You do not need to be receiving other services from Veterans Affairs Canada." Open to veterans, former RCMP, their families and caregivers.
+
+**Veterans Association Food Bank**, Edmonton: more than food. Help with rent, utilities and medical bills, help with My VAC accounts and claims, free tax preparation, a thrift store, and peer support dinners. Crisis line **1-833-422-8387**, 24/7.
+
+**Valour Place**, Edmonton: free accommodation if you live outside the Edmonton area and need treatment in the city. 11109 111 Ave NW, **(780) 455-7707**.
+
+**Homes for Heroes**: tiny-home villages with on-site case workers, in Calgary and Edmonton. **(403) 452-0888**.
+
+And help at home that Alberta does not offer at all: the **Veterans Independence Program** funds snow removal, lawn mowing, cleaning, laundry, meal preparation and errands. Because AISH and ADAP have no equivalent, there is nothing for Alberta to offset against. _(Legion and VAC contact details and program descriptions per their own pages, December 2026; we could not confirm the Alberta-NWT Command's direct number, or Homes for Heroes rent and application process)_`
+      },
+      {
+        q: `Does the Government of Alberta do anything for veterans?`,
+        a: `Almost nothing, and we would rather say that than pad the list.
+
+What we found on alberta.ca: a **Support our Troops or Veterans licence plate**, applied for when you register a vehicle. The **Alex Decoteau Award of Honour**, $5,000 toward post-secondary study for CAF members, veterans and families. **Military Family Resource Centres** at Calgary, Cold Lake, Edmonton, Suffield and Wainwright. A Military Liaison to the CAF, reachable by email.
+
+**No property tax concession. No registry concession. No provincial veterans benefit.** Nothing that puts money in a veteran's hand.
+
+One loose end, and we are flagging it rather than quietly leaving it out. A 2018 Government of Alberta document describes a **$3 million Veterans Service Centre** pilot at 12325 97 Street in Edmonton, with transitional housing for stays of up to six months, run with VETS Canada and the Legion. We could not confirm whether it still exists. The alberta.ca page that should describe it would not load, and the current military family page does not mention it. If you know, tell us.
+
+Everything else a veteran gets in this province is federal, or it comes from the Legion and the charities. _(alberta.ca military family resources page, published 13 November 2026; Veterans Housing and Service Centre document, published November 2018)_`
+      }
+    ]
   }
 ];
