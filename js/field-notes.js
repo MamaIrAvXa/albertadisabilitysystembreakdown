@@ -16,6 +16,79 @@ const FIELD_NOTES = [
     blurb: "The longer breakdowns — the reasoning and the receipts behind the headlines. Peer information, not legal advice.",
     items: [
       {
+        title: "Call to action: Civida tenants, this one's for you (December 10, 2026)",
+        date: "2026-12-10",
+        streams: ["General Topics", "AISH / ADAP / CPP-D", "Income Support", "Seniors Benefits CPP/CPPD"],
+        body: `Civida has started replacing tenants' front and back porch lights with "dusk-to-dawn" lights. They turn on by themselves when it gets dark and stay on all night, with no switch. **Where they run on YOUR electricity, YOU pay to keep them on.**
+
+Nobody was asked. Tenants got a notice saying Civida would come in to do the work, and that was it.
+
+On top of that, people are worried about the Canada Disability Benefit (CDB) being counted when rent is set. If you're on AISH or ADAP, the CDB is already taken off your cheque dollar for dollar. **It is NOT extra money, and it should never be treated as new income for rent.**
+
+So we're doing something about it.
+
+## THE PETITIONS ARE LIVE
+**1. Petition to Civida and the Minister.** This one asks for 4 things:
+
+**Opt out:** let tenants opt out of the lights, or get a switch, shield, dimmer or motion sensor
+
+**Off our bills:** take the lights off tenants' power bills
+
+**No CDB in rent:** never count the CDB in rent
+
+**Ask first:** talk to tenants BEFORE making changes to our bills, our health or our homes
+
+[Print the petition to Civida (PDF)](https://albertadisabilitysystembreakdown.netlify.app/pdfs/shared/civida_low_income_housing/Petition_Civida_Lights_and_CDB_Rent_Dec2026.pdf)
+
+**2. Petition to the Legislative Assembly of Alberta.** This one asks the government to put these protections into law for everyone in social housing.
+
+[Print the petition to the Legislative Assembly (PDF)](https://albertadisabilitysystembreakdown.netlify.app/pdfs/shared/civida_low_income_housing/Petition_Legislative_Assembly_Social_Housing_Dec2026.pdf)
+
+The Legislature has strict rules for this one:
+
+**Print it single-sided.**
+
+**Alberta residents only.**
+
+**Original signatures only,** with no photocopied or digital signatures.
+
+**Never photocopy a page after people have signed it.**
+
+**Names can become public:** the names and addresses on this one may be made public once it's presented in the Legislature. The Civida petition is different: those names go only to Civida and the Minister's office.
+
+**3. The research behind it:** what the law says, what the sleep research says, and what you can do right now.
+
+[Read the research brief (PDF)](https://albertadisabilitysystembreakdown.netlify.app/pdfs/shared/civida_low_income_housing/ADSB_Civida_Lights_and_CDB_Rent_Research_Brief_Dec2026.pdf)
+
+## HOW YOU CAN HELP
+**1.** Print the petitions and take them around your complex. Knock on doors. Talk to your neighbours.
+
+**2.** You don't have to live in Civida housing to sign the Civida petition. Supporters can sign too. Just write "supporter" where it asks for an address.
+
+**3.** Mail the signed pages to: **The Alberta Disability System Breakdown, P.O. Box 65102, Mission Hill Plaza, St. Albert, AB T8N 5Y3**
+
+**4.** Share this post with every Civida tenant you know.
+
+**5.** Email your MLA. There's a ready-made letter in **Email a Letter** on this site: "Civida porch lights and the CDB in rent: ask your MLA to act."
+
+## IF THE LIGHTS ARE AFFECTING YOU RIGHT NOW
+**Take photos:** of the light fixture, and of the wattage label if you can see it.
+
+**Keep your power bills:** from before and after the light went in.
+
+**Write to Civida:** ask whether the light is on your meter, and ask for a switch, a shield, a dimmer or a motion sensor. Civida is at 10232 112 Street, Edmonton, AB T5K 1M4, phone 780-420-6161.
+
+**If it's because of a disability:** if the light affects you because of a disability (autism, a vision condition, migraines, sleep problems), say so in writing. You don't have to name a diagnosis. The Alberta Human Rights Act covers rental housing, and landlords have a duty to accommodate (make reasonable changes for a disability).
+
+**Keep copies:** of everything you send and everything you get back.
+
+**Don't post Civida's notice as it is.** It shows your name, address and tenant code. Cover those up first.
+
+Light at night is linked to poorer sleep, and some of us feel it far more than others. A cost added to your bill without your agreement is still a cost, every month, for as long as you live there.
+
+**Our homes. Our power bills. Our sleep. Let's be heard.**`
+      },
+      {
         title: "Filed an AISH appeal before July 1 and never got a decision? (December 9, 2026)",
         date: "2026-12-09",
         streams: ["AISH / ADAP / CPP-D"],

@@ -14,6 +14,49 @@
    ─────────────────────────────────────────────────────────────── */
 const EMAIL_LETTERS = [
   {
+    id: "civida-lights-cdb-rent-mla",
+    title: "NEW \u2014 Civida porch lights and the CDB in rent: ask your MLA to act",
+    blurb: "For Civida tenants and anyone who stands with them. It asks your own MLA to get the Minister to confirm in writing that the Canada Disability Benefit won't be counted in social housing rent, including under the new rule that starts January 1, 2027, to back tenants on the dusk-to-dawn lights and their power bills, and to present our petition to the Legislative Assembly when it next sits.",
+    to: "",
+    toHint: 'Send it to <b>your own MLA</b>, the one for where you live. Find yours by putting your address in at <b>elections.ab.ca</b>, under "Find my electoral division," or <a href="https://www.assembly.ab.ca/members/members-of-the-legislative-assembly" target="_blank" rel="noopener">see the list of every MLA \u2192</a>. Each MLA\u2019s email is on their page.',
+    cc: "alss.minister@gov.ab.ca",
+    ccHint: "Already filled in: the Minister of Assisted Living and Social Services, who is responsible for social housing, AISH and ADAP. You can also copy St.Albert@assembly.ab.ca (Marie Renaud, Opposition critic for disability programs).",
+    subject: "Civida porch lights and the Canada Disability Benefit in rent: a constituent asking for your help",
+    note: "Fill in everything in [brackets] and pick the line that fits you (tenant or supporter). Your address matters: MLAs give the most weight to people who live in their constituency. Leave out your tenant code, file numbers and medical details. Don't attach Civida's notice as is, because it shows your name and address. Keep a copy of what you send, with the date, and if you get an answer, send it to us. The research behind this letter, with sources, is the Civida research brief in Documents.",
+    released: "2026-12-10",
+    body:
+`Dear [MLA's name],
+
+I live in your constituency, in [your town or neighbourhood]. [I am a Civida tenant. / I support Civida tenants.] I am writing about two things that are costing social housing tenants money and sleep, and I am asking for your help with both.
+
+1. Dusk-to-dawn porch lights
+
+In late 2026, Civida began replacing tenants' porch lights with dusk-to-dawn lights that switch on at dark and stay on until daylight. Where a light runs on the tenant's own electricity, the tenant pays to run it all night, every night. Tenants were given notice that Civida would enter to do the work. They were not asked, and they were not given a choice.
+
+Alberta's own guidance says a tenancy can only be changed if both the landlord and the tenant agree, and a landlord can't start billing a month-to-month tenant separately for utilities without the tenant's consent. A light installed on the tenant's meter shifts a cost onto the tenant the same way. Light at night is also linked to shorter, poorer sleep, and some tenants, including autistic people and people with eye conditions or migraine, are hit much harder than others.
+
+2. The Canada Disability Benefit (CDB) and rent
+
+For tenants on AISH and ADAP, the CDB is taken off their AISH or ADAP payment dollar for dollar. It is not extra money. Starting January 1, 2027, a change to the Social Housing Accommodation Regulation (AR 180/2026) lets the Minister count income that isn't on line 15000 of a tax return when setting rent. The CDB is exactly that kind of income. It should never be treated as new income for rent.
+
+I am asking you to:
+
+1. Ask the Minister of Assisted Living and Social Services, in writing, to confirm that the CDB will not be counted when social housing rent is set, including under the new rule that starts January 1, 2027.
+2. Ask the Minister and Civida to let tenants opt out of the dusk-to-dawn lights, or fit them with a switch, shield, dimmer or motion sensor, and to take the lights off tenants' power bills.
+3. Support requiring social housing providers to get a tenant's written consent before installing anything that runs on electricity the tenant pays for, and to consult tenants before changes to their utility costs.
+4. Agree to present our petition to the Legislative Assembly on these issues when the Assembly next sits, and help us confirm its wording with Parliamentary Counsel before we collect signatures.
+
+[Optional: one or two sentences about how this affects you or someone you know. Delete this line if you would rather not say.]
+
+Please reply in writing and tell me where you stand on each of the four points.
+
+Thank you,
+
+[Your name]
+[Your address, so your office knows you live in the constituency]
+[Your email or phone]`
+  },
+  {
     id: "where-do-you-stand",
     featured: true,
     title: "NEW \u2014 Where do you stand? Ask every party and candidate about AISH and ADAP",
