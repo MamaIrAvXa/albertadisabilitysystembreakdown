@@ -17175,7 +17175,9 @@ We will keep telling you the truth, plainly, and checking it before we say it. C
 {
   date: "2026-06-29",
   title: "Where Things Stand — June 29, 2026",
-  body: `This is a big one, because we are right at the edge of the change now. Here it is, plain and simple, so you know what matters in the next few days.
+  body: `**Update (December 11, 2026):** since this was posted, the Appeals Secretariat's email is alss.appeals@gov.ab.ca only.
+
+This is a big one, because we are right at the edge of the change now. Here it is, plain and simple, so you know what matters in the next few days.
 
 ## THE APPEAL DEADLINE IS TOMORROW
 If you are going to appeal, the window closes June 30. That is tomorrow. After that, the old appeal door is locked.
