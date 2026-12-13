@@ -9,6 +9,140 @@
    ─────────────────────────────────────────────────────────────── */
 const DAILY_NEWS = [
   {
+    date: "2026-12-12",
+    stream: "AISH / ADAP / CPP-D",
+    title: "Where Things Stand \u2014 December 12, 2026",
+    body: `A quiet night on the rules, and the payment dates are holding.
+
+**1. The law didn't change tonight.** The AISH and ADAP rules read the same as last night.
+
+**2. The couples change is fully on the books.** The regulation that took away the 88% couples rate (AR 244/2026) was printed in the Alberta Gazette on **Saturday, October 31**. The Gazette is the government's official record of new laws. It doesn't change anything for you, but it means the change is official. The government's written memo still doesn't give a date for the couples back pay or say how it'll be paid, so **keep your deposit statements from August on.**
+
+**3. Going back to AISH from ADAP?** The government covers the cost of 1 medical report. The memo and the ADAP fact sheet both say to **get approval BEFORE your doctor or nurse practitioner fills it out.** Email your local AISH or ADAP office first and keep their answer. If you were moved from AISH to ADAP, you can also use the shorter application.
+
+**4. The referendum results:** You may have seen the referendum results on who can use provincial programs. They're now in the official record. They're vote results, not a law. **Nothing about AISH, ADAP or Income Support eligibility has changed.** If a bill comes, I'll tell you.
+
+**5. Ottawa's budget bill, C-43,** is still at the Finance committee, and they haven't started on it. None of it is law yet.
+
+**6. Alberta's Heritage Fund** (the province's savings fund) stood at $32.0 billion on March 31, 2026. It earned 8.0% last year, and the $2.4 billion it earned was kept in the fund.
+
+## DATES TO KEEP
+**Thursday, December 17:** Canada Disability Benefit. On AISH or ADAP it's counted as income, so it doesn't add to your monthly total.
+
+**Friday, December 18:** your January AISH and ADAP payment. It has to last until your February payment, which usually comes about 4 business days before the end of January.
+
+**Tuesday, December 22:** Income Support, CPP and OAS.
+
+**Friday, January 1:** the yearly AISH and ADAP adjustment (the January 1 rate update) starts. The new amounts aren't posted yet.
+
+Seniors, Kids and Families, and Veterans each have their own **Where Things Stand** post tonight.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-12",
+    stream: "Seniors Benefits CPP/CPPD",
+    title: "Where Things Stand for Seniors \u2014 December 12, 2026",
+    body: `**1. Payment reminder:** the Alberta Seniors Benefit goes out **Thursday, December 17**. CPP and OAS go out **Tuesday, December 22**.
+
+**2. OAS and GIS go up 0.4% in January.** Service Canada hasn't posted the new dollar amounts yet, so don't trust a January figure you see online until they do. Last year they posted them around December 30.
+
+**3. The care-complaint changes in the fall health bill still aren't in force.** "In force" means officially switched on. Only the Public Health Act part starts **Monday, December 21**. I'll tell you when the rest is switched on.
+
+**4. CPP disability and work:** Service Canada uses an earnings line to decide whether you can work "substantially gainfully", meaning steadily enough and for enough pay that you'd no longer count as disabled. A new tribunal decision found there are 2 ways to work out that line from the law, and it went with the higher one, which is better for people on CPP disability. **If your earnings are close to the line, get advice before you rely on any single number.**
+
+**5. The 2027 minimum lodge rate:** still no dollar figure. It depends on how much lodge residents get to keep each month, and the 2027 number isn't out yet. I'll keep checking.
+
+**6. The province's new home-supports money for seniors:** there's still no government page on how to get it. If you need help with rides or housework, ask your doctor or your local seniors' centre about social prescribing (a referral to community help) in your area.
+
+**7. Continuing care:** the program that funds new continuing care spaces is taking applications until **Sunday, January 31, 2027**. It's for operators building spaces, not for residents, so there's nothing for families to do. It does confirm that operators of funded spaces can't charge residents more than the government's maximum accommodation charge.
+
+**8. Alberta's 13-cent fuel tax is still paused.** The rate for January to March hasn't been set yet.
+
+**9. Ottawa's budget bill, C-43,** is still at the Finance committee, and they haven't started on it. None of it is law yet.
+
+In what I could read tonight, nothing changed in Alberta seniors' benefit amounts, care charges, or OAS, GIS and CPP payment amounts. I couldn't search the court decisions database tonight.
+
+## DATES TO KEEP
+**Thursday, December 17:** Alberta Seniors Benefit
+
+**Tuesday, December 22:** CPP and OAS
+
+**Monday, January 25:** first Seniors Benefit payment of 2027
+
+**Wednesday, January 27:** first CPP and OAS payment of 2027
+
+The main update, Kids and Families, and Veterans each have their own post tonight.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-12",
+    stream: "Children / FSCD",
+    title: "Where Things Stand for Kids and Families \u2014 December 12, 2026",
+    body: `**1. Starting tomorrow, Sunday, December 13:** Ottawa's new EI benefit for parents welcoming a child through adoption or surrogacy starts, with up to 15 more weeks of benefits. EI is Employment Insurance, the federal program that pays you while you're off work. The matching job-protected leave starts the same day for people who work for federally regulated employers, like banks, airlines and the federal government. If this is you, check with Service Canada about applying.
+
+**2. The RDSP family route closes December 31, 19 days from now.** An RDSP is a Registered Disability Savings Plan, a savings account for people approved for the Disability Tax Credit, and it doesn't count against AISH or ADAP. If an adult can't sign the paperwork themselves and doesn't have a legal guardian or trustee, a parent, a brother or sister who is 18 or older, or a spouse or common-law partner can open the plan for them, **but only until December 31.** There's a second piece too: if the family member who holds the plan dies before the end of the year, another qualifying family member can take it over. Ottawa's budget bill, C-43, would change this rule, but it's still at committee and isn't law. Don't count on it. **If this is your family, get it open before December 31.**
+
+**3. Evan's Law.** This one is hard to read about, so I'll keep it short. A federal bill called Evan's Law (C-222) has passed every vote and is waiting for royal assent, the final sign-off that makes it law. If it becomes law, a parent's EI parental benefits wouldn't stop when their child dies. They'd keep getting at least 5 more weeks after the week of the death. It would start about 6 months after it becomes law, unless Ottawa picks an earlier date. It doesn't change the EI family caregiver benefit for children. **It is not law yet.** I'll tell you when it is.
+
+**4. Bill 33:** Alberta's Bill 33 is now law, but the human rights and school parts we've been watching aren't switched on yet. The government's own page about it still says it was "introduced" and will take effect "if passed", 9 days after it became law.
+
+**5. Every FSCD rate in the regulation is unchanged.** FSCD is Family Support for Children with Disabilities.
+
+**Mileage:** $0.12 a kilometre
+
+**Clothing and footwear:** up to $400 a year
+
+**Respite:** up to 240 hours a year
+
+**Parking:** up to $10 a day
+
+**Hotel:** up to $85 a day
+
+**Dental:** $250 a year if you don't have dental insurance
+
+**Medical costs:** FSCD helps with medical costs above 2% of the parents' combined net income
+
+## DATES TO KEEP
+**Sunday, December 13:** the new EI adoption and surrogacy benefit starts
+
+**Thursday, December 31:** last day for a family member to open an RDSP for an adult under the family route
+
+The main update, Seniors, and Veterans each have their own post tonight.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-12",
+    stream: "Veterans",
+    title: "Where Things Stand for Veterans \u2014 December 12, 2026",
+    body: `A quiet night for Veterans.
+
+**1. Payments:** the last VAC (Veterans Affairs Canada) disability payment of 2026 lands **Wednesday, December 23**. VAC's 2027 payments start **Thursday, January 28**. You can check the dates on [VAC's disability benefits page](https://www.veterans.gc.ca/eng/services/after-injury/disability-benefits/disability-award).
+
+**2. If you're on AISH or ADAP** and get VAC Pain and Suffering Compensation, Alberta's AISH and ADAP policy manual still lists it as fully exempt, so it doesn't lower your AISH or ADAP payment. Additional Pain and Suffering Compensation is also exempt as income, but **money you save from it can count toward the asset limit** (the most you can own and still qualify). If something on your statement doesn't match, ask your local AISH or ADAP office to show you the rule they used. The full breakdown is in **Veterans in Alberta: The Guide**, in the Veterans menu.
+
+**3. VAC's 2027 rates** aren't on their Rates page yet. I'll share the amounts once they're posted.
+
+Nothing changed in what I could read tonight. I couldn't read the Alberta Gazette or the federal orders list tonight.
+
+## DATES TO KEEP
+**Wednesday, December 23:** last VAC payment of 2026
+
+**Thursday, January 28:** first VAC payment of 2027
+
+The main update, Seniors, and Kids and Families each have their own post tonight.
+
+## IF TONIGHT IS A HARD ONE
+If you're a Veteran or a family member, **VAC's Assistance Service is free and open 24/7 at 1-800-268-7708**.
+
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
     date: "2026-12-11",
     stream: "AISH / ADAP / CPP-D",
     title: "Where Things Stand \u2014 December 11, 2026",
