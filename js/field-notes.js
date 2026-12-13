@@ -16,6 +16,116 @@ const FIELD_NOTES = [
     blurb: "The longer breakdowns — the reasoning and the receipts behind the headlines. Peer information, not legal advice.",
     items: [
       {
+        title: "AI, your files, and who's responsible (December 13, 2026)",
+        date: "2026-12-13",
+        streams: ["General Topics", "AISH / ADAP / CPP-D"],
+        body: `This isn't a post about whether AI is good or bad. It's about the people using it.
+
+AI is already in a lot of places that touch our lives. Some clinics use AI "scribes" that listen to your appointment and write the notes. Businesses use computer systems to screen applications. And Alberta law now allows government offices and health providers to put your personal information into automated systems.
+
+**A computer can't be held responsible for a mistake in your file. A person can.** So every time AI touches your information, there are 3 things to ask.
+
+## 1. PRIVACY: WHERE DOES MY INFORMATION GO?
+Who sees it? Where is it stored? When is it deleted? If an office can't answer that, they haven't thought it through.
+
+## 2. CONTINUITY: WILL MY RECORD STAY ACCURATE?
+Summaries lose detail. Here's a real-world example of how it happens. On some medical tests, a HIGH score means MORE trouble. A report might put someone in the 99th percentile on a scale like that. A summary that turns it into "99th percentile" for a skill makes them sound excellent at it, when the report meant the opposite. Now picture that summary being summarized again, and again, every time the file gets passed along. One flattened line can end up saying something your doctor never meant. **And once a mistake is in your file, every decision built on it carries it forward.**
+
+## 3. ACCOUNTABILITY: WHICH PERSON ANSWERS FOR IT?
+If a program wrote it and nobody checked it, who signs for it? Who do you call? **There should always be a name or a title.**
+
+And here's the part that worries me most. When you use AI yourself, you can explain what you need and steer it. When an office runs YOUR file through a system, you don't get to write the instructions. You don't know what it was told to look for, or what it was told to skip. The people with the least energy, the least tech experience or a cognitive disability are the least able to catch what it missed. **That's why the checking has to be done by the person running the system, not the person being assessed.**
+
+## THE PART NOBODY'S SAYING OUT LOUD
+When a doctor uses an AI scribe, the only safeguard is the doctor reading the note before it goes in your chart.
+
+So what happens if they don't?
+
+Think about why we go to the doctor. Not to chat. We go because something's wrong. We're sick, in pain, scared, foggy or exhausted. We trust the person across from us because they're trained and we're not.
+
+Then the visit ends. Alberta guidance says the recording should be deleted once the doctor signs off on the note. Nobody calls you to confirm the note says what you said. Most visit notes aren't automatically shared with you. If the note is wrong, the only proof of what was said is already gone.
+
+So when do most people find out? Months later. When a specialist says "your file says..." and it doesn't match. When a form for AISH, ADAP, CPP-D or insurance quotes something you never said. When a medication list is wrong. By then the error has been copied into every summary and referral since.
+
+And even then, a correction can't erase the original entry. It only adds a note beside it.
+
+That's the issue. The system puts the job of catching the mistake on the patient, the one person in the room who's sick, stressed and was taught to trust the professional. **Expecting a patient to double-check a trained doctor, after the fact, without ever being shown the note, isn't a safeguard. It's passing the buck.**
+
+If an office uses AI to write your chart, the safeguards belong on THEIR side:
+
+**Tell you every time,** and mark the note as AI-drafted in your chart.
+
+**Show you the note** without you having to ask.
+
+**Keep the recording** long enough that an error can be checked.
+
+**Have someone check** that the checking is happening.
+
+## WHAT THE LAW SAYS RIGHT NOW
+**Government offices:** Under the Protection of Privacy Act, provincial public bodies have to tell you when they plan to put your personal information into an automated system to write content or make decisions, recommendations or predictions. That includes AISH, ADAP and Income Support.
+
+**Health records:** Changes to the Health Information Act came into force (took legal effect) in June 2026. They let health providers use your health information in automated systems, including AI. When that bill was being debated in December 2025, Alberta's Privacy Commissioner warned it gave patients no matching privacy rights.
+
+**Doctors:** Alberta's College of Physicians & Surgeons (the body that licenses doctors) says your doctor has to ask for your consent before AI records your appointment or writes your notes, and you can say no or change your mind later.
+
+**Businesses:** Alberta's business privacy law (PIPA, the Personal Information Protection Act) doesn't spell out your rights around AI decisions yet. It's been under review since early 2026.
+
+**A recommended AI law:** In August 2025, the Privacy Commissioner recommended Alberta pass its own AI law, including human oversight when AI is used for high-risk decisions about people.
+
+## WHAT YOU CAN DO
+**Print the card** and keep it in your wallet or your appointment folder: [AI and Your Information: Questions to Ask (printable PDF)](/pdfs/shared/guides/ADSB_AI_Questions_Card_Dec2026_PRINT.pdf).
+
+**Ask if AI is being used before the visit starts.** You can say no.
+
+**After any appointment that matters, ask for a copy of the visit note.** Don't wait until something doesn't match.
+
+**Get answers in writing.** If it was only said out loud, there's no record of it.
+
+**Ask for corrections in writing** when something's wrong, and keep a copy.
+
+**Send the email to your MLA.** It's in **Email a Letter** on this site: "AI and automated systems: ask your MLA who checks the result."
+
+## AND IT GOES BOTH WAYS
+If you use AI to help with your own paperwork, the same rules apply to you. Check every line against the real documents. A summary never replaces the reports themselves. And never hide text in anything you submit. Clear headings and a strong closing sentence for each section help every reader, whether that's a person or a program.
+
+**If your name is on it, you checked it.** That's all we're asking of them too.
+
+**We're not afraid of the tool. We're asking for the person.**`
+      },
+      {
+        title: "PDD and AISH: what keeps you on AISH, and why your paper trail still matters (December 12, 2026)",
+        date: "2026-12-12",
+        streams: ["PDD", "AISH / ADAP / CPP-D"],
+        body: `PDD is Persons with Developmental Disabilities, the Alberta program that supports adults with a developmental disability. If you're on PDD, or you know someone who is, this one's for you.
+
+## 1. PDD KEEPS YOU ON AISH
+When the government moved people from AISH to ADAP, some people were kept on AISH automatically. One of those groups is people with a developmental disability who:
+
+**Receive PDD,** OR
+
+**Qualify for PDD.**
+
+**It's OR, not AND.** You don't have to already be on PDD. If you qualify for it, you fit the category.
+
+You don't have to file anything extra to stay on AISH because of PDD. Being in the category is what keeps you there.
+
+## 2. IF YOU WERE MOVED TO ADAP ANYWAY
+If you're on PDD, or you qualify for it, and you got moved to ADAP, **that's a mistake that can be corrected.** There's a form for it on the website: the Exemption Category Correction Request. It's a correction request, not an appeal, so there's no 30-day clock on it. You can send it any time.
+
+[Exemption Category Correction Request (PDF)](/pdfs/aish-adap/fillable/ADSB_Exemption_Category_Correction_Request.pdf)
+
+**Where to send it:** your local AISH or ADAP office. Copy (CC) your MLA so it doesn't get lost.
+
+## 3. YOUR PAPER TRAIL STILL MATTERS
+A member shared that at a PDD contract renewal meeting, they were told they have to file a report with PDD any time there's a significant event, like a hospital stay. **If your PDD contract asks you to report things like that, do it, and keep a copy of every report you send in.**
+
+Every report is a dated record of what happened and what support was needed. That's useful for your PDD file, your AISH file, and anything you might ever need to appeal or correct.
+
+And the same rule we always say: **if you're told something on the phone, follow it up in writing the same day.** What you told them, who you spoke to, and what they said. The paper trail is what counts.
+
+Questions? Ask in the Facebook group or message me.`
+      },
+      {
         title: "Call to action: Civida tenants, this one's for you (December 10, 2026)",
         date: "2026-12-10",
         streams: ["General Topics", "AISH / ADAP / CPP-D", "Income Support", "Seniors Benefits CPP/CPPD"],

@@ -14,6 +14,61 @@
    ─────────────────────────────────────────────────────────────── */
 const EMAIL_LETTERS = [
   {
+    id: "ai-automated-systems-mla",
+    title: "NEW \u2014 AI and automated systems: ask your MLA who checks the result",
+    blurb: "Government offices and doctors are starting to use AI and automated systems with our personal information: summarizing medical reports, writing visit notes, screening files. This letter asks your MLA to find out whether AI is used on AISH, ADAP and Income Support files, to push for a named person to check anything AI produces before it affects your benefits, health record, housing or job, and to back the standalone AI law Alberta's Information and Privacy Commissioner recommended.",
+    to: "",
+    toHint: 'Send it to <b>your own MLA</b>, the one for where you live. Find yours by putting your address in at <b>elections.ab.ca</b>, under "Find my electoral division," or <a href="https://www.assembly.ab.ca/members/members-of-the-legislative-assembly" target="_blank" rel="noopener">see the list of every MLA \u2192</a>. Each MLA\u2019s email is on their page.',
+    cc: "",
+    ccHint: "Optional: copy the Minister of Assisted Living and Social Services at alss.minister@gov.ab.ca, since point 1 is about AISH, ADAP and Income Support files.",
+    subject: "AI and automated systems in Alberta: who checks the result?",
+    note: "Fill in everything in [brackets]. Your address matters: MLAs give the most weight to people who live in their constituency. If AI or an automated system has affected your own file or chart, you can add one or two sentences about it after point 6, but leave out file numbers and medical details. Keep a copy of what you send, with the date, and if you get an answer, send it to us.",
+    released: "2026-12-13",
+    body:
+`Dear [MLA's name],
+
+I'm a constituent in [your riding], and I'm writing about how artificial intelligence and automated systems are being used with Albertans' personal information.
+
+My concern isn't the technology itself. It's whether a person is checking what these systems produce before it affects someone's benefits, health record, housing or job.
+
+Here's why that matters:
+
+1. Summaries lose meaning. Automated summaries can flatten or reverse what a report says. On some medical tests, a high score means more impairment, but a summary can make it read like strength. A decision based on that summary would be wrong, and the person affected may never see the summary to catch it.
+
+2. Errors carry forward. Once a mistake is in a file, every later summary and decision built on that file repeats it. Without a person checking, there's no point where it gets caught.
+
+3. Someone has to be responsible. A program can't be held accountable. A person can. Albertans deserve to know which person reviewed the result.
+
+4. People can't fix what they can't see. If we aren't told a system was used, we can't ask for a copy, question it or request a correction.
+
+5. The people affected can't steer it. When an office puts someone's file through an automated system, that person doesn't see the instructions it was given or what it was told to prioritize. Those least able to catch an error, including people with cognitive disabilities, are the ones most affected by it. The duty to check has to sit with the office using the system.
+
+6. In health care, the burden has landed on the patient. When an AI scribe writes a visit note, the only safeguard is the physician reviewing it. Guidance in Alberta says the recording should be deleted once the note is validated. Patients aren't routinely shown the note, and a correction can only be added beside the original entry, not replace it. In practice, a patient finds an error only when it surfaces later, in a referral, a benefits decision or a medication list. Patients see a doctor because they're sick, stressed or in pain, and they're taught to trust the professional. Expecting them to request and audit their own chart after the fact isn't a safeguard.
+
+Here's where the law stands today, as far as I can see:
+
+- The Protection of Privacy Act requires provincial public bodies to notify people when their personal information will be put into an automated system to generate content or make decisions, recommendations or predictions.
+- The Health Information Act amendments that came into force in June 2026 allow health custodians to use health information in automated systems. When the bill was debated in December 2025, the Information and Privacy Commissioner said it gave individuals no corresponding privacy rights.
+- Alberta's Personal Information Protection Act, which covers businesses, has been under review since early 2026 and doesn't yet address automated decisions.
+- In August 2025, the Information and Privacy Commissioner recommended a standalone AI law for Alberta, including human oversight of high-risk AI decisions.
+
+I'm asking you to:
+
+1. Ask the Ministry of Assisted Living and Social Services, in writing, whether automated systems or AI are used to summarize, screen or decide anything on AISH, ADAP or Income Support files, including medical reports and employment assessments. If they are, ask where the notices required by the Protection of Privacy Act are published.
+2. Find out whether the June 2026 Health Information Act changes gave patients any rights when automated systems are used in their care, and push for those rights if they're missing.
+3. Push for patient-side safeguards when AI writes health records: notes clearly marked as AI-drafted, the note shared with the patient automatically, the recording kept long enough for errors to be checked, and regular audits confirming that physician review is happening.
+4. Support a rule that a named, accountable person must review any AI-generated content before it affects someone's benefits, health record, housing or employment, and that people can ask for a human review of any automated decision.
+5. Support the standalone AI law the Information and Privacy Commissioner recommended.
+6. Make sure the update to the Personal Information Protection Act requires businesses to tell people when automated systems are used to make decisions about them, and to offer a human review.
+
+I'd appreciate a written reply telling me which of these steps you'll take.
+
+Sincerely,
+[Your name]
+[Your address and postal code]
+[Phone or email, optional]`
+  },
+  {
     id: "civida-lights-cdb-rent-mla",
     title: "NEW \u2014 Civida porch lights and the CDB in rent: ask your MLA to act",
     blurb: "For Civida tenants and anyone who stands with them. It asks your own MLA to get the Minister to confirm in writing that the Canada Disability Benefit won't be counted in social housing rent, including under the new rule that starts January 1, 2027, to back tenants on the dusk-to-dawn lights and their power bills, and to present our petition to the Legislative Assembly when it next sits.",
