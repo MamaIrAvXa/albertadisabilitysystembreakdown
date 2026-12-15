@@ -16,6 +16,42 @@ const FIELD_NOTES = [
     blurb: "The longer breakdowns — the reasoning and the receipts behind the headlines. Peer information, not legal advice.",
     items: [
       {
+        title: "Bill 33 in plain language: what it means for schools (December 14, 2026)",
+        date: "2026-12-14",
+        streams: ["Children / FSCD", "General Topics"],
+        body: `A member asked me to break this one down, and I figured more of you are wondering too.
+
+Bill 33 became law on **Thursday, December 3**. **But the parts that touch schools are NOT in force yet.** They only start when the government "proclaims" them (officially switches them on), and that hasn't happened. I'm checking every night.
+
+It touches schools in 2 ways.
+
+## PART 1: STUDENTS AND SUSPENSIONS
+This is about intimate images, now called "intimate content". That covers photos, videos, audio, live streams, and fake or AI-made images too.
+
+**1.** Sharing, or THREATENING to share, someone's intimate content without their consent will count as bullying under the Education Act.
+
+**2.** Principals can already suspend or recommend expulsion for sharing an intimate image. Bill 33 changes it so threatening to share counts too, and it covers all kinds of intimate content, not just pictures.
+
+**So once this is in force, a student who threatens to share a classmate's private picture could be suspended, even if they never send it.**
+
+## PART 2: SCHOOL STAFF (HIRING AND TRAINING)
+This part changes the Alberta Human Rights Act. It applies to "provincial bodies", and school boards are on that list, along with municipalities, health bodies and others.
+
+**1.** They can't use diversity, equity and inclusion (DEI) programs when deciding who to hire or promote, except in cases the government sets out later in regulations (the detailed rules that go with a law).
+
+**2.** They can't make staff take mandatory training on diversity, equity and inclusion, unconscious bias or cultural competency.
+
+**3. The exception:** training that's "reasonably necessary" for an employee to do their job is still allowed.
+
+## WHAT WE DON'T KNOW YET
+The details, like exactly which training is still allowed, will be set in regulations that haven't been written yet. So nobody can say for sure how this will play out in classrooms. That includes what it means for students with disabilities. **I'm not going to guess, and you shouldn't trust anyone who does until the regulations are out.**
+
+## WHEN?
+No date yet. I'll post as soon as the school parts are proclaimed.
+
+Questions? Ask in the Facebook group.`
+      },
+      {
         title: "AI, your files, and who's responsible (December 13, 2026)",
         date: "2026-12-13",
         streams: ["General Topics", "AISH / ADAP / CPP-D"],
