@@ -9,6 +9,158 @@
    ─────────────────────────────────────────────────────────────── */
 const DAILY_NEWS = [
   {
+    date: "2026-12-15",
+    stream: "AISH / ADAP / CPP-D",
+    title: "Where Things Stand \u2014 December 15, 2026",
+    body: `A quiet one tonight, and the dates are holding. I re-read every one of them on the government's own pages tonight.
+
+## THIS WEEK'S MONEY
+**Thursday, December 17:** Canada Disability Benefit (CDB)
+
+**Friday, December 18:** your January AISH and ADAP payment
+
+**Tuesday, December 22:** January Income Support, plus CPP and OAS
+
+A lot of you were told the 22nd for AISH and ADAP by the phone line or your local office. **The government's payment dates page still says Friday the 18th tonight.** Plan your bills as if it could be the 22nd, just to be safe. If it hasn't landed by the end of the day Friday, call your local AISH or ADAP office.
+
+That January money comes early, so it has to stretch all the way to February. Plan for the long gap.
+
+Child tax (the Canada Child Benefit) came **Friday, December 11**. The CRA hasn't posted its 2027 dates yet. I'll tell you the January date as soon as it's up.
+
+## FUEL TAX
+It's still $0 at the pump. The province hasn't set the January rate yet, and the window it uses to set it closed today. The rules say it can't go up more than 9 cents a litre at a time. I'll tell you as soon as the new rate is posted.
+
+## TODAY'S ALBERTA GAZETTE
+The new Alberta Gazette (the government's official record of new laws) came out today. I read both parts. There's nothing in it about AISH, ADAP or Income Support.
+
+## COUPLES
+The government's printed AISH/ADAP rate sheet still shows the old, lower 88% couples rate. The law changed, and the policy manual now says each partner gets the full amount. **So don't go by the rate sheet.** There's still no date for the back pay. Keep your deposit statements.
+
+## BUDGET 2027 SURVEY
+The province's Budget 2027 survey closes **Monday, January 4, 2027**. If you want your say on what gets funded, now's the time.
+
+Seniors, Kids and Families, and Veterans each have their own **Where Things Stand** post tonight.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-15",
+    stream: "Seniors Benefits CPP/CPPD",
+    title: "Where Things Stand for Seniors \u2014 December 15, 2026",
+    body: `## PAYMENT DATES
+**Thursday, December 17:** Alberta Seniors Benefit
+
+**Tuesday, December 22:** CPP and OAS
+
+## FEDERAL DENTAL PLAN: DON'T LEAVE IT TO WEDNESDAY NIGHT
+If you're applying for the Canadian Dental Care Plan online, the system is down from 10 p.m. Eastern on Wednesday, December 16 to 8 a.m. Eastern on Thursday, December 17. **That's 9 p.m. Wednesday to 7 a.m. Thursday our time.** Finish before 9 p.m. Wednesday, or wait until Thursday morning.
+
+## OAS IN JANUARY
+OAS goes up 0.4% in January. Service Canada hasn't posted the new dollar amounts yet, so if you see a January figure online before they do, treat it as a guess.
+
+## FUEL TAX
+The fuel-tax pause is confirmed through **Thursday, December 31**. The province hasn't posted the January rate yet. I'll tell you as soon as it's up.
+
+## CARE COMPLAINT CHANGES
+The care-complaint changes in the fall health bill still aren't in force, and nothing in today's Alberta Gazette changes that. Only the Public Health Act part starts **Monday, December 21**. I'll tell you when the rest comes into force.
+
+## LODGES AND HOME SUPPORTS
+There's still no dollar figure for Alberta's 2027 minimum lodge rate, and still no government page explaining how to get the new home supports money for seniors. I'm checking every night.
+
+## A GOOD REMINDER ON FINANCIAL ABUSE
+The province reissued its checklist on financial abuse of seniors in October. The wording didn't change, and it's still a good list of warning signs:
+
+**Unusual bank withdrawals.**
+
+**Sudden changes to wills or powers of attorney** (a power of attorney is a paper that lets someone handle your money for you).
+
+**Someone new who suddenly gets close** and gets involved in the money.
+
+If something feels off, it's worth a call.
+
+In what I could read tonight, nothing changed in Alberta seniors' benefit amounts, care charges, or OAS, GIS and CPP payment amounts, and today's Alberta Gazette had nothing for seniors. I couldn't search court decisions tonight, and the government's open data site was having trouble.
+
+The main update, Kids and Families, and Veterans each have their own post tonight.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-15",
+    stream: "Children / FSCD",
+    title: "Where Things Stand for Kids and Families \u2014 December 15, 2026",
+    body: `## TODAY'S ALBERTA GAZETTE
+The Alberta Gazette (the government's official record of new laws) published today for the first time since **Monday, November 30**. I read both parts. Nothing in it changes anything for a family with a disabled child: no new rules under the FSCD Act, the PDD Act, the Education Act or the Alberta Human Rights Act.
+
+## PLAN FOR THE GAP
+**Canada Child Benefit:** Child tax (the Canada Child Benefit) came **Friday, December 11**. The CRA hasn't posted any 2027 payment dates yet.
+
+**Alberta Child and Family Benefit:** **Friday, November 27** was the last one of 2026. The next one is in late February 2027, and its date isn't posted yet. That's about 13 weeks with nothing from that benefit, right across Christmas.
+
+## BILL 33
+Bill 33 got royal assent (final approval) on **Thursday, December 3**, but the parts we're watching (the school bullying and discipline changes, and the new human rights section) still aren't in force. The Education Act and the Alberta Human Rights Act online haven't changed. The government's own Bill 33 page still says "if passed," 12 days after it passed.
+
+## FSCD RATES: NO CHANGE
+All 7 FSCD rates in the regulation are the same:
+
+**Mileage:** $0.12 for each kilometre
+
+**Clothing and footwear:** up to $400 a year
+
+**Respite:** up to 240 hours a year
+
+**Parking:** up to $10 a day
+
+**Hotel:** up to $85 a day
+
+**Dental, if you have no dental insurance:** FSCD covers costs over $250 a year
+
+**Medical benefits:** FSCD covers costs over 2% of the parents' combined net income
+
+## WHAT FSCD STAFF ARE TOLD
+I've been reading FSCD's 176-page operational procedures, the document that tells staff what to do. Two things worth knowing:
+
+**1. It never mentions the Canada Disability Benefit. Not once.** Your teen can apply up to 6 months before turning 18, but they need the Disability Tax Credit approved first. No FSCD procedure tells anyone to tell you that, so I'm telling you.
+
+**2. Waiting on a diagnosis:** while you're waiting on a diagnosis, family support services can run for up to 2 years, but services focused on your child can't start until there's a diagnosis. That 2-year limit comes from an FSCD program standard, not from the FSCD Act or its regulation.
+
+This is staff procedure, not law. It shows what workers are told. It doesn't settle what your family is entitled to.
+
+The main update, Seniors, and Veterans each have their own post tonight.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-15",
+    stream: "Veterans",
+    title: "Where Things Stand for Veterans \u2014 December 15, 2026",
+    body: `## PAYMENT DATES
+**Wednesday, December 23:** the last VAC disability payment of 2026
+
+**Tuesday, December 29:** CAF pension deposit
+
+**Wednesday, January 27, 2027:** the next CAF pension deposit
+
+If you need to change your address, direct deposit or tax deductions for the January CAF pension cheque, **the cut-off is Wednesday, January 13.** PSPC (Public Services and Procurement Canada, which pays CAF pensions) also says CAF pensions go up 2.6% for 2027.
+
+## ON AISH, ADAP OR INCOME SUPPORT?
+If you get VAC Pain and Suffering Compensation or Additional Pain and Suffering Compensation, Alberta's policy manuals list both as fully exempt income, so they don't lower your monthly payment. **Money you've saved from Additional Pain and Suffering Compensation can still count toward the AISH or ADAP asset limit** (the most you can own and still qualify). If your statement doesn't match, ask your local AISH or ADAP office, or your Income Support office, to show you the rule they used. The full breakdown is in **Veterans in Alberta: The Guide**, in the Veterans menu.
+
+## CLASS ACTION DEADLINE
+If you're part of the Sweet privacy class action, **the claim deadline is Wednesday, February 3, 2027.** Claims go through [www.breachsettlementcanada.kpmg.ca](https://www.breachsettlementcanada.kpmg.ca).
+
+Nothing changed in what I could read tonight. One caveat: I couldn't read today's Alberta Gazette word for word for this stream, and court decisions weren't checked.
+
+The main update, Seniors, and Kids and Families each have their own post tonight.
+
+## IF TONIGHT IS A HARD ONE
+If you're a Veteran or a family member, **VAC's Assistance Service is free and open 24/7 at 1-800-268-7708**.
+
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
     date: "2026-12-14",
     stream: "AISH / ADAP / CPP-D",
     title: "Where Things Stand \u2014 December 14, 2026",
@@ -109,7 +261,7 @@ Nothing has changed yet. All FSCD rates are the same tonight:
 
 **Hotel:** up to $85 a day, plus $10 a day for the child's meals and $15 for an adult with them
 
-**Dental, with no insurance:** $250 a year
+**Dental, with no insurance:** FSCD covers costs above $250 a year _(Corrected December 15, 2026: this rule is a threshold, not an amount FSCD pays. If you have no dental plan, the first $250 a year is yours to pay, and FSCD covers what's above that.)_
 
 **Medical costs:** FSCD helps with medical costs above 2% of the parents' combined net income
 
@@ -271,7 +423,7 @@ Every FSCD rate was checked against the regulation tonight:
 
 **Hotel:** up to $85 a day
 
-**Dental:** $250 a year if you don't have dental insurance
+**Dental:** FSCD covers costs above $250 a year if you don't have dental insurance _(Corrected December 15, 2026: this rule is a threshold, not an amount FSCD pays. If you have no dental plan, the first $250 a year is yours to pay, and FSCD covers what's above that.)_
 
 **Medical costs:** FSCD helps with medical costs above 2% of both parents' combined net income
 
@@ -405,7 +557,7 @@ Call or text **988** any time. You don't have to wait for me. The **Alberta Ment
 
 **Hotel:** up to $85 a day
 
-**Dental:** $250 a year if you don't have dental insurance
+**Dental:** FSCD covers costs above $250 a year if you don't have dental insurance _(Corrected December 15, 2026: this rule is a threshold, not an amount FSCD pays. If you have no dental plan, the first $250 a year is yours to pay, and FSCD covers what's above that.)_
 
 **Medical costs:** FSCD helps with medical costs above 2% of the parents' combined net income
 
@@ -582,7 +734,7 @@ Call or text **988** any time. You don't have to wait for me. The **Alberta Ment
 
 **Hotel:** up to $85 a day
 
-**Dental:** up to $250 a year if you have no dental plan
+**Dental:** FSCD covers costs above $250 a year if you have no dental plan _(Corrected December 15, 2026: this rule is a threshold, not an amount FSCD pays. If you have no dental plan, the first $250 a year is yours to pay, and FSCD covers what's above that.)_
 
 **2.** The FSCD policy manual's list of updates still shows only one entry, from February 20, 2026.
 
@@ -770,7 +922,7 @@ Bill 33 became law on **Thursday, December 3**, but the parts that touch schools
 
 **Parking:** up to $10 a day
 
-**Dental:** $250 a year if you have no dental plan
+**Dental:** FSCD covers costs above $250 a year if you have no dental plan _(Corrected December 15, 2026: this rule is a threshold, not an amount FSCD pays. If you have no dental plan, the first $250 a year is yours to pay, and FSCD covers what's above that.)_
 
 **Medical costs:** FSCD helps with medical costs above 2% of both parents' combined net income
 
@@ -961,7 +1113,7 @@ Bill 33 is now law (royal assent, its final approval, on **Thursday, December 3*
 
 **5. Parking:** up to $10 a day
 
-**6. Dental:** $250 a year if you have no dental plan
+**6. Dental:** FSCD covers costs above $250 a year if you have no dental plan _(Corrected December 15, 2026: this rule is a threshold, not an amount FSCD pays. If you have no dental plan, the first $250 a year is yours to pay, and FSCD covers what's above that.)_
 
 **7. Medical costs:** FSCD helps with medical costs above 2% of both parents' combined net income
 
@@ -1204,7 +1356,7 @@ Checked again in the regulation tonight:
 
 **Hotel:** up to $85 a day
 
-**Dental:** $250 a year if you have no plan
+**Dental:** FSCD covers costs above $250 a year if you have no plan _(Corrected December 15, 2026: this rule is a threshold, not an amount FSCD pays. If you have no dental plan, the first $250 a year is yours to pay, and FSCD covers what's above that.)_
 
 ## DATES TO KEEP
 **Friday, December 11:** Canada Child Benefit (early)
