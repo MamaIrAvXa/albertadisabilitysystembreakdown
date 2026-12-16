@@ -16,6 +16,40 @@ const FIELD_NOTES = [
     blurb: "The longer breakdowns — the reasoning and the receipts behind the headlines. Peer information, not legal advice.",
     items: [
       {
+        title: "Today I watched my 12-year-old cross a gym to receive his very first award (December 15, 2026)",
+        date: "2026-12-15",
+        streams: ["Children / FSCD", "General Topics"],
+        body: `His certificate says:
+
+_"[He] has worked hard with reading this year. He frequently practices home reading, and has been 'levelling up' with his letter keys. He demonstrates great reading strategies when decoding words."_
+
+For most kids, that's a nice certificate. For mine, it's a mountain.
+
+He spent his whole school life struggling to read after falling through the cracks when COVID closed the schools. He missed the foundational skills, and everything built on top of them started to crumble.
+
+**That's where my advocacy started.**
+
+Since 2020 I've walked into hundreds of meetings. I begged. I raged. I pleaded with our school district to just TEACH him what he missed. I did the identifying work for them, and I was stonewalled for years. I kept pushing. When it comes to my kids, I'm a dragon.
+
+Last year, they finally broke. This year he's repeating grade 6 in a program built for kids with a mix of disabilities, and he has found his community there. **My son has never had a friend before. Now he has 3 kids he can relate to, talk to and connect with.**
+
+I'm such a happy mama. But this achievement is 100% his. He did the work. And he'll be reminded, over and over, that the road doesn't stop here. He can keep growing by putting in the work, respecting his own autonomy, knowing his needs and saying them out loud when Mommy isn't there to say them for him.
+
+He's a very quiet young man. It took him YEARS to get to the point where he'll stand up and say what he needs when he's being overlooked.
+
+**THAT is the future we need to start building for our kids.**
+
+So many of us have spent our lives in the shadows, afraid to make waves, afraid of being pushed past our limits, afraid of what happens if we speak up. We need to come out of the dark and plant our feet.
+
+**We will remain quiet observers NO MORE.**
+
+We demand fairness, autonomy and support for all of us. We are worthy. We matter. And we are no longer going to be invisible just because someone else said we should be.
+
+And what I tell my son goes for every single person in this community too. I believe in every single one of you. You have more skills than you know you have. And if no one has ever told you this...
+
+**I believe in you.**`
+      },
+      {
         title: "Bill 33 in plain language: what it means for schools (December 14, 2026)",
         date: "2026-12-14",
         streams: ["Children / FSCD", "General Topics"],
