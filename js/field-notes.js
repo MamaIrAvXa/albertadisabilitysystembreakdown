@@ -16,6 +16,62 @@ const FIELD_NOTES = [
     blurb: "The longer breakdowns — the reasoning and the receipts behind the headlines. Peer information, not legal advice.",
     items: [
       {
+        title: "Update on the payment holds: what the government email actually says (December 17, 2026)",
+        date: "2026-12-17",
+        streams: ["AISH / ADAP / CPP-D", "Income Support"],
+        body: `I've now read the government document behind today's news, and **it's better news for AISH and ADAP than the headlines.**
+
+The Alberta NDP shared an internal government email dated **Wednesday, November 25, 2026**, called "Hold Approach for January 2027." Here's what it says:
+
+**1. Holds for missing information are lifted for the December payment.** If AISH, ADAP or Income Support is waiting on information from you, like a medical report, your SIN or your tax Notice of Assessment, that hold is LIFTED for the payment going out in December. That's tomorrow's AISH and ADAP payment, **Friday, December 18**, and Income Support on **Tuesday, December 22**. The email says the goal is to reduce emergencies over the holiday closure.
+
+**2. Those holds come back for the February payment** if the information is still missing. The February payment goes out in late January, so **get your information in well before then.** Still send it in as soon as you can.
+
+**3. Holds still apply to people who've been found no longer eligible for benefits.**
+
+**4. The group that WILL have January payments held is clients in what the email calls the "ETW Project."** ETW means Expected to Work, an Income Support category. The email doesn't say exactly who is in the project. If you're on Income Support, Expected to Work, and you've been asked to complete steps by a deadline, **call Alberta Supports at 1-877-644-9992 today or tomorrow and ask if your payment is on hold.**
+
+## WHAT TO DO IF A PAYMENT DOESN'T COME
+**1. Call Alberta Supports at 1-877-644-9992 that same day.** They're open 7:30 a.m. to 8 p.m., Monday to Friday, closed statutory holidays.
+
+**2. Over the holiday closure, evenings and weekends,** call the 24-hour **Income Support Contact Centre at 1-866-644-5135** for emergency help with food, shelter and transportation. The email says staff on that line will be given "messaging that supports the ETW project," so if you're in that project, **ask clearly for an emergency benefit** and say what you need it for.
+
+**3. When you send anything to AISH or ADAP,** email your local office with your full legal name and file number in the subject line, and keep a copy.
+
+## THE EMAIL ITSELF
+I read this from photos of the printed email. A few words are cut off at the edges, but the parts above are clear.
+
+[Page 1 of the email (photo)](/pdfs/aish-adap/flyers/impact/937584062_1167563306199815_7855267298520994534_n.jpg)
+
+[Page 2 of the email (photo)](/pdfs/aish-adap/flyers/impact/936826294_1167563296199816_6182197981658255725_n.jpg)`
+      },
+      {
+        title: "Payments held over the holidays? How to protect yourself (December 17, 2026)",
+        date: "2026-12-17",
+        streams: ["AISH / ADAP / CPP-D", "Income Support"],
+        body: `**Update, later on December 17, 2026:** I've now read the government email behind this news. Holds for missing information are LIFTED for the December payment. Only people found no longer eligible, and Income Support clients in the "ETW Project," will have payments held. See the newer note, "Update on the payment holds: what the government email actually says."
+
+**Updated December 17, 2026:** this post now goes by the Alberta NDP's written release, and it has a new step 3 on checking your file.
+
+I know a lot of you saw MLA Marie Renaud's video and the Alberta NDP's release today. She's the Opposition's shadow minister (critic) for Assisted Living and Social Services. The release says documents the NDP obtained show staff have been directed to withhold AISH, ADAP and Income Support payments from people who haven't met "administrative requirements," including sending in paperwork. She says she wrote to Minister Neudorf on **Wednesday, December 9** asking him to reverse it and hasn't had an answer.
+
+**Take a breath with me.** The government hasn't responded publicly yet. **This isn't about everyone.** It's about people the program has asked for something and hasn't received it from. The AISH and ADAP policy manual already allows the program to hold a payment in that situation. So here's how to protect yourself.
+
+**1. Check your mail, your email and any MyAlberta messages today.** Look for anything asking for documents, a tax Notice of Assessment, a signed consent, or, for ADAP, contact with an employment support provider like AKG or Serco.
+
+**2. If something's been asked for, send it today or tomorrow.** Email your local AISH or ADAP office with your full legal name and file number in the subject line. Keep a copy of what you sent and the date.
+
+**3. If you're not sure, call Alberta Supports at 1-877-644-9992** and ask: _"Is anything outstanding on my file? Is my payment on hold for any reason?"_
+
+**4. Watch for your deposit.** Your January AISH and ADAP payment is due tomorrow, **Friday, December 18**. Income Support is due **Tuesday, December 22**. If yours doesn't arrive, call Alberta Supports that same day. Ask why, and ask what they need from you to release it.
+
+**5. If you're left without money for food or rent, ask for an emergency benefit.** The policy manual lists food, accommodation and a damage deposit among the things it can cover when your health or safety is at risk. After hours, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day.
+
+**6. If you hit a wall, call your MLA's office before the holidays.**
+
+If your deposit doesn't come and you don't know what to do next, message me. We'll figure it out.`
+      },
+      {
         title: "Today I watched my 12-year-old cross a gym to receive his very first award (December 15, 2026)",
         date: "2026-12-15",
         streams: ["Children / FSCD", "General Topics"],
