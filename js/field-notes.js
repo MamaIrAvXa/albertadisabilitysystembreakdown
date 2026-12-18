@@ -16,6 +16,162 @@ const FIELD_NOTES = [
     blurb: "The longer breakdowns — the reasoning and the receipts behind the headlines. Peer information, not legal advice.",
     items: [
       {
+        title: "Our questions to the DIA program: the full email, and I want yours for the next one (December 17, 2026)",
+        date: "2026-12-17",
+        streams: ["AISH / ADAP / CPP-D"],
+        body: `Today a DIA supervisor confirmed in writing that AISH and ADAP pay Friday, December 18. She also offered to answer our questions about how the program is working. So I took her up on it.
+
+Below is the full email as it's about to go out. 28 questions, each one paired with the law, regulation or policy it comes from, so they can see we've done our homework.
+
+I'll share whatever answers come back.
+
+**Here's where you come in:** what did I miss? If you have a question about AISH or ADAP that isn't on this list, post it in the Facebook group. I'll gather them for the next email.
+
+Please keep what you post general. Don't post your file number, your health details or anything private. If your question is about your own file, send me a message instead.
+
+---
+
+Dear [DIA Supervisor],
+
+Thank you for confirming in writing that AISH and ADAP clients will receive their January benefits on December 18 and Income Support clients on December 22. I'll share that with our community today.
+
+Thank you also for offering to answer questions. Our members have many about how the new program is working day to day. I've grouped them below and noted the legislation, regulation or policy each one relates to, so your team can see exactly what we're reading. If some are better answered by phone, I'm happy to set up a call.
+
+## PAYMENTS AND THE HOLIDAY HOLDS
+
+**1.** Members report that the payment phone line is often not updated or gives the wrong information. This week it, and some local offices, were still giving December 22 as the AISH and ADAP date. Can the phone message be corrected, and how is it kept up to date?
+_Reference: your written confirmation of December 17, 2026._
+
+**2.** Has the ministry considered an online account where clients can see their payment dates, amounts and statements, like CRA's My Account or My Service Canada Account? It would likely reduce payment calls considerably.
+
+**3.** The ministry memo dated November 25, 2026, "Hold Approach for January 2027 - DIA, Income Support and ETW Project," was made public today. As I read it, holds for pending information (such as medical reports, SIN or Notice of Assessment) are removed for the January 2027 benefit period and resume for February 2027 if information is still outstanding. Can you confirm that's how it's being applied for AISH and ADAP clients?
+_Reference: internal memo, November 25, 2026._
+
+**4.** When a payment is going to be held or suspended, is the client told in writing BEFORE the payment date, so they have a chance to fix it? If not, why not?
+_Reference: AISH Act s.10.1(1), notice of a director's decision and the right of appeal; DIA Policy Manual, "Notice of Decision," which says the decision, the reasons, the date, the next steps and whether it can be appealed are communicated "in a timely manner."_
+
+**5.** The DIA Policy Manual's "Maintaining Eligibility" section says that when a client does not meet their responsibilities, AISH or ADAP "may refuse, vary, suspend, or discontinue a benefit" and that "these director decisions are not appealable." But the Applications and Appeals (Ministerial) Regulation, s.6(h), which that same section lists as its authority, exempts only a reduction under AR 96/2026 s.15(1)(b)(i) (failing to apply for CPP or OAS). Which decisions under s.15 can a client appeal, and will the manual be corrected?
+_Reference: AISH Act s.10.1(1) (any director's decision may be appealed unless exempted by regulation); AR 89/2007 s.6(h); AR 96/2026 s.15._
+
+## RATES FOR 2027
+
+**6.** What is the 2027 adjustment to AISH and ADAP benefits, and where will it be published?
+_Reference: AR 96/2026 s.7(3), first adjustment January 1, 2027; "Alberta escalator" defined in AR 96/2026 s.1(1)(b) by reference to the Alberta Personal Income Tax Act s.44.2._
+
+**7.** Does the $200 ADAP transition benefit change with that adjustment, or stay at $200 until December 31, 2027?
+_Reference: AR 96/2026 Schedule 3 s.13; DIA Policy Manual, "Transition Benefit."_
+
+**8.** The DIA Policy Manual now says that when both cohabiting partners are eligible for AISH or ADAP, they "will each receive the applicable maximum living allowance amount, minus any non-exempt income." The 88% couples rate no longer appears. The manual does not say anything about couples who were paid at the 88% rate before this change. Has the back pay owed to those couples been issued to everyone affected? If not, when will it be, and will each couple be told in writing how much they are owed and for which months?
+_Reference: AR 244/2026 s.3(b), repealing AR 96/2026 s.8(4); AR 96/2026 s.20(1.1), added by AR 244/2026, which says a director "must pay" the difference; DIA Policy Manual, "Living Allowance," Clients with a Cohabiting Partner on AISH or ADAP._
+
+## ADAP EMPLOYMENT RULES
+
+**9.** The earnings exemption amounts and the progressive deduction above $700 a month are set by Ministerial order. Will that order be published, so clients can check their own statements against it?
+_Reference: AR 96/2026 Schedule 1 ss.4 and 5; amounts set by order under Schedule 1 s.4(2)._
+
+**10.** When a client starts a job partway through a month, how are their earnings reported, and which benefit month is affected first?
+_Reference: DIA Policy Manual, "Income Reporting" (employment income is reported monthly; benefits for the next period may be set from the previous period's income)._
+
+**11.** Members referred to AKG or Serco say they've been told they must be in contact every two weeks or the provider will report them, and their benefits could be held. Is there a set contact requirement? Is it written anywhere a client can see it? What notice does a client get before a hold for a missed check-in? And can they appeal it?
+_Reference: AR 96/2026 s.15 (client responsibilities, including taking part in an employment support); s.15(4) reductions are not on the exempt list in AR 89/2007 s.6._
+
+## MOVING BETWEEN ADAP AND AISH
+
+**12.** For clients moved from AISH to ADAP who are later approved for AISH, how long is the typical wait for the commencement meeting right now?
+_Reference: DIA Policy Manual, "Applying for AISH and ADAP" ("a commencement date is set and a commencement meeting is held with the applicant to open the AISH or ADAP file"); AISH General Regulation s.6 (commencement date)._
+
+**13.** ADAP's legislation, regulations and eligibility test are built around employment. The manual describes ADAP as being for people "whose medical conditions impede—but do not fully prevent—their ability to work." I can't find anything in the Act or AR 96/2026 that describes a health-focused plan. Yet members working with AKG and Serco are receiving Action Plans built mostly around health: seeing a doctor or specialist, managing a condition, starting therapy, or stabilizing housing before any job search. That plan looks more like Income Support's Barriers to Full Employment category than an employment program.
+
+Most of these members were moved from AISH without a review of their file. The Minister confirmed in writing that the transition "did not, by itself, constitute a new individualized medical or employability assessment." When a client's own Action Plan shows they can't work or take part in employment right now, it seems contradictory to keep them in a program designed around employment activation. So:
+
+**a)** How is a client's engagement judged when their plan is mostly about health? Do health-focused activities count as "participating in or making use of an employment support" under s.15? Is that written down anywhere a client can see it?
+**b)** Who decides whether a health goal has been met or "engaged with": the provider, or a DIA Coordinator?
+**c)** Many health goals depend on things the client can't control, like specialist wait lists, a family doctor they don't have, or therapy the program won't pay for. How is that taken into account before participation is questioned?
+**d)** If an Action Plan shows a client's health is the main barrier and work isn't realistic right now, is that client told in writing that they can apply for AISH, and that one DIA Medical Report will be covered?
+**e)** What health information are providers collecting for these plans, who at ALSS can see it, and can a client get a copy of their own Action Plan?
+**f)** When a transitioned client's Action Plan shows they cannot work, does the program review their file for AISH on its own? Or is the client left to start a new application, with all the paperwork that involves, to prove what their Action Plan already shows?
+
+_Reference: AR 96/2026 s.15 (client responsibilities); DIA Policy Manual, "ADAP Clients Accessing Training" (ADAP is "designed to support individuals with severe disabilities whose medical conditions impede—but do not fully prevent—their ability to work"; participation is "individualized" and "not based on fixed hours or standardized requirements"; case management is to "identify abilities, health needs, and employment barriers"; "If a client's medical condition or capacity to work changes, they may apply for AISH"; when a client doesn't participate, "the program will first work with the client to identify and address barriers"); Minister Neudorf's letter of October 29, 2026 ("This transition did not, by itself, constitute a new individualized medical or employability assessment"; "A statement in an Action Plan that a client cannot participate because of a medical situation is information for the director to consider and it is not, on its own, a medical determination or an automatic decision of compliance"; "Therapy is not automatically funded because it is identified in an Action Plan"; "Personal information must be limited to what is necessary for service delivery")._
+
+**14.** Members often ask how back pay works, and I'd like to make sure I'm explaining it correctly.
+
+**a)** For new applicants, the manual says the commencement date is "the first of the month in which complete information supporting the decision to provide benefits was received," and that retroactive payments go back to that date in one lump sum. Can you confirm that benefits are not dated from the application date, the decision date, or the date of the commencement meeting? And if an approved client waits weeks for their commencement meeting, are they paid back to the commencement date?
+
+**b)** The $200 transition benefit ends in December 2027. When a client moved from AISH to ADAP is later approved for AISH with a commencement date in 2028 or later, will their back pay include the full difference between the AISH and ADAP living allowances for every month from the commencement date?
+
+**c)** If that client sends in complete information in 2027 but isn't approved until 2028, is their commencement date still the month in 2027 when the information was received?
+
+**d)** If the 2027 adjustment raises the AISH and ADAP rates but the transition benefit stays at $200, the two programs may no longer be exactly $200 apart, even in 2027. Will back pay include that difference too?
+
+I understand if some of this hasn't been decided yet. Even knowing that helps.
+_Reference: AISH General Regulation s.6; DIA Policy Manual, "Commencement Date" (commencement is "the first of the month in which complete information supporting the decision to provide benefits was received"; "Retroactive payments are issued by lump-sum payment for the entire retroactive period to the date at which benefits should have commenced") and "Transition Benefit" (available "from August 2026 to December 2027"); AR 96/2026 Schedule 3 s.13._
+
+**15.** How does a former AISH client get preapproval for the one medical assessment the government covers, and does their doctor need anything in writing?
+_Reference: ADAP Fact Sheet, May 12, 2026 ("Alberta's government will cover the cost of one medical assessment ... This support is not time-limited")._
+
+## HEALTH BENEFITS
+
+**16.** Alberta Blue Cross's Schedule C (Supplementary Dental Coverage) names AISH clients and children in care, but not ADAP clients. Which dental fee schedule applies to ADAP clients, Schedule B or Schedule C?
+_Reference: Alberta Blue Cross, "Supplementary Dental Coverage - (AISH and Children in Care Clients)," effective June 3, 2024; ADAP Fact Sheet, May 12, 2026 ("Albertans on ADAP will continue to receive the health benefits they need")._
+
+## REPAYMENT AGREEMENTS AND PERSONAL BENEFITS
+
+**17.** When a repayment agreement is set at "10% of the maximum benefit," is that 10% of the AISH maximum ($1,940) or the ADAP maximum ($1,740) for an ADAP client? And how does a client ask for a lower amount?
+_Reference: AR 96/2026 s.20(1); DIA Policy Manual, "Recovery of a Debt" (AISH Act s.9(4); General Regulation s.21), which says active clients "can request an adjustment to the amount of collection based on their circumstances."_
+
+**18.** When a client moves to escape abuse, is the damage deposit assessed under the Escaping Abuse benefit (full cost) before the regular damage deposit rate and its once-in-three-years limit are applied?
+_Reference: DIA Policy Manual, "Escaping Abuse" (rate: the full cost of the damage deposit) and "Emergency" (damage deposit rate); MO-2018-21, Personal Benefit Rates and Frequencies._
+
+## ACCESSIBILITY
+
+**19.** Blind and visually impaired clients are being sent printed letters they cannot read, including letters with deadlines. How is a client's need for an alternative format recorded on their file, so every letter goes out in a format they can use?
+_Reference: DIA Policy Manual, "Alternative Communications" (AISH and ADAP "follow the Government of Alberta Alternative Communications Policy"); Alberta Human Rights Act s.4._
+
+**20.** When a letter with a deadline or a request for information goes to a client who is blind or has another disability affecting written communication, why isn't it followed up with a phone call? The program has a contact centre. Can a follow-up call be made standard practice for these clients?
+_Reference: Alberta Human Rights Act s.4 (no discrimination on the basis of physical or mental disability in services customarily available to the public)._
+
+**21.** When a client sends a written accommodation request with a doctor's letter, what is the expected timeline for a written response, and who is responsible for making sure it's answered?
+_Reference: Alberta Human Rights Act s.4._
+
+**22.** Why are AISH and ADAP letters written in such dense, technical language when the program serves people with disabilities, including cognitive and intellectual disabilities? I receive hundreds of letters that clients need explained in plain language. I'm glad to help, but making sure clients can understand their own letters should be the program's responsibility, not a volunteer advocate's. Are there plans to rewrite client letters in plain language, or to include a plain-language summary with each one?
+_Reference: DIA Policy Manual, "Notice of Decision," whose stated intent is "to clearly inform an affected party in a timely manner of a decision"; Alberta Human Rights Act s.4._
+
+## COMMUNICATION AND ACCESS
+
+**23.** Members report long waits to hear back from AISH and ADAP offices, emails that are never answered, call-backs that don't happen, and calls that are disconnected. What response time should clients expect for an email or a call-back request, and who should they contact when that time has passed?
+_Reference: DIA Policy Manual, "Notice of Decision" ("The decision-making process is to be consistent, fair, open, and transparent")._
+
+**24.** Members also report calling with the same question twice, speaking to two different staff members and getting two different answers, sometimes with one of them wrong. Our community trusts what their benefits office tells them, and acts on it. How is consistency checked, and when a client has been given wrong information, how do they get it corrected and confirmed in writing?
+_Reference: as above._
+
+**25.** Members often receive email replies signed only with a general title. Can clients ask for the name of the person handling their file?
+
+**26.** Requests for a client's own AISH file under the Access to Information Act are taking months. Is there a quicker way for a client to get key documents, like their DIA Medical Report and decision letters, directly from their local office?
+_Reference: Access to Information Act s.13(1) (response within 30 business days) and s.16 (extensions)._
+
+## THE TRANSITION: APPLICATIONS AND APPEALS FILED BEFORE JULY 2, 2026
+
+**27.** For people who applied for AISH before July 2, 2026, the Act requires the director to decide their eligibility "in accordance with the former Act," the old AISH rules. But when they are found eligible under those old AISH rules, they are paid AISH only up to July 1 and then moved to ADAP, without being assessed for AISH under the new rules. The old rules are applied to decide whether they qualify, and then the new rules are applied to take AISH away. How does the ministry reconcile those two positions? Is each of these applicants told in writing that they can apply for AISH under the new Act, and does the covered medical assessment apply to them?
+_Reference: AISH Act s.12.4(1) and (2) (pending applications decided under the former Act, AISH paid only to the day before the transition); s.12.2(c)(ii) (these applicants become "formerly eligible clients"); s.12.6(1) and (3) (deemed ADAP clients, not eligible for AISH unless determined under the new Act)._
+
+**28.** Many AISH clients filed a Notice of Appeal in May and June 2026, after receiving the May 12, 2026 transition letter, under the AISH Act as it read at the time. Several have since been told that the new transition sections, ss.12.6 and 12.8, govern their appeal. Section 12.8 did not come into force until July 2, 2026, after those appeals were filed. Section 12.5, the Act's own transition rule for appeals, keeps pending appeals under the former Act, but it names only appeals of ineligibility and says nothing about these appeals. Under what authority is a section that was not in force when an appeal was filed being applied to that appeal? And how many of these appeals have been referred to an appeal panel?
+_Reference: AISH Act s.12.8 (no right of appeal of the transition), in force July 2, 2026; s.12.5(1) (pending appeals continue under the former Act); s.10.1(1) as it read before July 2, 2026; Interpretation Act, RSA 2000 c I-8, s.35(1)(c) and (e) and s.35(2) (a repeal does not affect rights accrued or proceedings already begun, which may continue as if the enactment had not been repealed)._
+
+I know this is a long list, and I appreciate any answers you can give. Even partial answers help, because they let me give members accurate information instead of guesses.
+
+Sincerely,
+
+Chantal Trepanier
+The Alberta Disability System Breakdown
+albertadisabilitybreakdown@outlook.com
+587-590-3590
+P.O. Box 65102, Mission Hill Plaza, St. Albert, AB T8N 5Y3
+
+---
+
+**That's the list so far.** Post your questions in the Facebook group.`
+      },
+      {
         title: "Update on the payment holds: what the government email actually says (December 17, 2026)",
         date: "2026-12-17",
         streams: ["AISH / ADAP / CPP-D", "Income Support"],
