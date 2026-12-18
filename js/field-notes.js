@@ -16,6 +16,23 @@ const FIELD_NOTES = [
     blurb: "The longer breakdowns — the reasoning and the receipts behind the headlines. Peer information, not legal advice.",
     items: [
       {
+        title: "February payment date: January 26 (December 18, 2026)",
+        date: "2026-12-18",
+        streams: ["AISH / ADAP / CPP-D"],
+        body: `The January statements that came with today's deposit say:
+
+_"February benefits will be issued on January 26, 2027."_
+
+That's **Tuesday, January 26**. Today's payment has to stretch from December 18 to January 26, which is **39 days, more than 5 weeks**. Please plan for that if you can.
+
+## ALSO ON THE STATEMENT
+**The 2% increase is in:** ADAP $1,775 + $204 transition benefit = $1,979. AISH $1,979.
+
+**Holiday closure:** offices and the Alberta Supports Contact Centre are closed December 24 to January 1, reopening **Monday, January 4**. If you're out of money for food or shelter while they're closed, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day.
+
+**Keep reporting your income and changes.** The statement lists e-transfers, CPP, the CDB, EI and student funding as income to report.`
+      },
+      {
         title: "Scam heads-up: fake \"RCMP\" calls (December 18, 2026)",
         date: "2026-12-18",
         streams: ["General Topics", "Seniors Benefits CPP/CPPD", "AISH / ADAP / CPP-D"],
