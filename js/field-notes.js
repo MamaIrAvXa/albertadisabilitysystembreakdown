@@ -16,6 +16,59 @@ const FIELD_NOTES = [
     blurb: "The longer breakdowns — the reasoning and the receipts behind the headlines. Peer information, not legal advice.",
     items: [
       {
+        title: "Scam heads-up: fake \"RCMP\" calls (December 18, 2026)",
+        date: "2026-12-18",
+        streams: ["General Topics", "Seniors Benefits CPP/CPPD", "AISH / ADAP / CPP-D"],
+        body: `The RCMP is warning that scammers can make a real RCMP phone number show up on your caller ID. They use it to scare people: threatening arrest, saying your bank account has been "compromised," or offering to get back money you lost to fraud.
+
+## THE RCMP WILL NEVER ASK YOU TO:
+**Move money:** take out cash, buy gift cards or crypto, or move money "to help an investigation" or "protect your funds"
+
+**Get into your computer:** let them into your computer
+
+**Give personal details:** give your name, birth date, address, SIN, bank or card details, passwords, PINs or verification codes by phone, text or email
+
+**Pay a fee:** pay a fee to get back money you lost
+
+## IF YOU GET A CALL LIKE THIS
+**HANG UP.** Look up your local RCMP detachment's number on the official RCMP website and call them yourself to check.
+
+If you've been targeted or lost money, you can also report it to the **Canadian Anti-Fraud Centre at 1-888-495-8501**.
+
+## WHY THIS MATTERS RIGHT NOW
+This week Alberta confirmed a government data breach that may include names, birth dates, addresses, health care numbers and SINs. Scammers sometimes use real personal details to sound believable. **If a caller already knows things about you, that does NOT make them real.**
+
+It's also payment week. Please be extra careful, and check in on the people you love, especially seniors and anyone who lives alone.
+
+[The RCMP's full warning](https://ow.ly/3QyU510htNw)
+
+Stay safe, friends.`
+      },
+      {
+        title: "Appealed the move to ADAP in May or June? Check your email (and junk folder) (December 18, 2026)",
+        date: "2026-12-18",
+        streams: ["AISH / ADAP / CPP-D"],
+        body: `This week, at least 3 members who appealed being moved from AISH to ADAP got the same email from the Appeals Secretariat:
+
+_"Before we can open an appeal file for you, we need some more information. Please send your full mailing address so we can process your appeal."_
+
+It's from Karen Audet, Appeals Assistant, at an @gov.ab.ca address. **It's real, and it's GOOD news:** it means they're getting ready to open files for these appeals.
+
+**A safety check, because of this week's government data breach:** the real email only asks for your mailing address. If an email about your appeal asks for your SIN, bank details, a password or a payment, don't answer it.
+
+## IF YOU GOT ONE
+**1.** Reply with your full mailing address.
+
+**2.** In the same reply, ask them to confirm in writing: the date your appeal is recorded as filed, your appeal file number, and what happens next.
+
+**3.** Keep your original appeal email and the date you sent it. **If you filed BEFORE July 2, 2026, that date matters a lot.**
+
+## IF YOU HAVEN'T HEARD ANYTHING
+Check your junk and spam folders. If there's nothing there, you can email the Appeals Secretariat at **alss.appeals@gov.ab.ca** and ask them to confirm they have your appeal on file.
+
+Message me if you want help with your reply.`
+      },
+      {
         title: "4 government policy updates today: new 2027 rates (December 18, 2026)",
         date: "2026-12-18",
         streams: ["AISH / ADAP / CPP-D", "Income Support"],
@@ -81,7 +134,7 @@ The earnings exemptions ($350 for AISH, $700 or $1,100 for ADAP, $1,500 for a pa
 The AISH and ADAP Financial Benefits Summary and the Income Support Financial Benefits Summary were both updated today. I'll check whether the AISH/ADAP one finally shows the correct couples rate. It's been showing the old 88% rate for months.
 
 ## WHAT ABOUT TODAY'S PAYMENT?
-Today's deposit is your JANUARY payment, and the new rates start January 1. The updates came out this morning, so I don't know yet whether today's payment includes the increase. **Please check your deposit or statement and tell me in the Facebook group what you got** (just the amount, nothing personal). If it's the old amount, the difference should still be owed to you for January, and I'll ask about it.
+**Update, Friday, December 18, 12:12 p.m.:** Today's deposit is your JANUARY payment, and **members are already reporting it came in at the NEW amount, with the 2% included.** If yours came in at the old amount, tell me in the Facebook group (just the amount, nothing personal) and we'll sort it out.
 
 **For the record:** 2% on $1,740 is about $35 a month. Life costs more than that went up this year.`
       },
