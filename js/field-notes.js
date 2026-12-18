@@ -16,6 +16,76 @@ const FIELD_NOTES = [
     blurb: "The longer breakdowns — the reasoning and the receipts behind the headlines. Peer information, not legal advice.",
     items: [
       {
+        title: "4 government policy updates today: new 2027 rates (December 18, 2026)",
+        date: "2026-12-18",
+        streams: ["AISH / ADAP / CPP-D", "Income Support"],
+        body: `This morning the government released 4 policy updates, all dated **Friday, December 18, 2026**, all starting **January 1, 2027**. Here's what each one means, in plain language. The updates themselves are in **Documents**, under the policy manual updates.
+
+## 1. AISH AND ADAP: BENEFITS GO UP 2%
+_(DIA-Program-2026-012)_
+
+I checked the new amounts in the policy manual myself.
+
+**Monthly living allowance:**
+
+**AISH:** $1,940 → **$1,979**
+
+**ADAP:** $1,740 → **$1,775**
+
+**ADAP transition benefit** (for people moved from AISH): $200 → **$204**
+
+So ADAP plus the transition benefit is $1,979, the same as AISH, until December 31, 2027.
+
+**Child benefit:**
+
+**First or only child:** $300 → $306
+
+**Second child:** $117 → $120
+
+**Third child:** $88 → $90
+
+**Fourth child:** $59 → $61
+
+**Each additional child:** $30 → $31
+
+**Also going up 2%:** the modified living allowance, the fully exempt part of a partner's pension income, and personal benefits, including child care, children's school expenses, emergency help, employment and training supports, Establishing a New Residence (the old Community Start-Up), funeral benefits, infant care, remote community, medical supplies, medical equipment and its maintenance, special diets, specialized clothing, service animals, travel and the prenatal benefit.
+
+## 2. INCOME SUPPORT: BENEFITS GO UP 2%
+_(IS-ETW/BFE-2026-016)_
+
+Core and supplementary Income Support benefits go up 2%, including:
+
+**Core benefits:** core essential and core shelter benefits (private housing, social housing and more)
+
+**Young people:** the High School Incentive benefit and benefits for 18- and 19-year-old dependents
+
+**Escaping abuse:** shelters for people fleeing abuse, and the Escaping Abuse household start-up benefit
+
+**Household:** additional shelter, child supplement, child care, the personal needs allowance and the isolated community allowance
+
+**One-time needs:** emergency allowance, community living start-up, children's school expenses, natal and adoptive needs, and funeral benefits
+
+**Health:** CPAP devices, special diets, medical supplies and medical transportation
+
+## 3 AND 4. CHILD SUPPORT SERVICES
+_(CSS-2026-001 and CSS-Program-2026-001)_
+
+If you're a parent on AISH, ADAP or Income Support and you use the government's Child Support Services program to go to court for child support, their staff work out your yearly income for the court application. Two updates make sure they use the NEW 2027 rates when they do. That includes the "Statement of Income from Social Assistance" letter (CSS 11271).
+
+**Child support you receive for your child is fully exempt on AISH and ADAP,** so it doesn't lower your monthly payment.
+
+## WHAT'S NOT ON THE LIST
+The earnings exemptions ($350 for AISH, $700 or $1,100 for ADAP, $1,500 for a partner) aren't on the list of updated policies. **So it looks like how much you can earn before your benefit is reduced is NOT going up.**
+
+## THE RATE SHEETS
+The AISH and ADAP Financial Benefits Summary and the Income Support Financial Benefits Summary were both updated today. I'll check whether the AISH/ADAP one finally shows the correct couples rate. It's been showing the old 88% rate for months.
+
+## WHAT ABOUT TODAY'S PAYMENT?
+Today's deposit is your JANUARY payment, and the new rates start January 1. The updates came out this morning, so I don't know yet whether today's payment includes the increase. **Please check your deposit or statement and tell me in the Facebook group what you got** (just the amount, nothing personal). If it's the old amount, the difference should still be owed to you for January, and I'll ask about it.
+
+**For the record:** 2% on $1,740 is about $35 a month. Life costs more than that went up this year.`
+      },
+      {
         title: "Our questions to the DIA program: the full email, and I want yours for the next one (December 17, 2026)",
         date: "2026-12-17",
         streams: ["AISH / ADAP / CPP-D"],
