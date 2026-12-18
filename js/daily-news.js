@@ -9,6 +9,186 @@
    ─────────────────────────────────────────────────────────────── */
 const DAILY_NEWS = [
   {
+    date: "2026-12-17",
+    stream: "AISH / ADAP / CPP-D",
+    title: "Where Things Stand \u2014 December 17, 2026",
+    body: `## PAYMENTS
+**AISH and ADAP:** tomorrow, **Friday, December 18**. This is your JANUARY money, paid early for the holidays. There's no second payment before Christmas, so **it has to stretch until the February payment in late January.**
+
+**Income Support:** Tuesday, December 22.
+
+**CPP and OAS:** Tuesday, December 22.
+
+**Canada Disability Benefit:** paid today, Thursday, December 17. Next one is Thursday, January 21.
+
+**On holds:** a government memo made public today says holds for missing paperwork (like a medical report, SIN or Notice of Assessment) are lifted for this payment. They come back for February if the paperwork still isn't in. **So if you owe them something, use the next couple of weeks to send it.**
+
+## GOVERNMENT DATA BREACH: PLEASE READ
+Alberta confirmed today that someone got into government systems and released data online. It may include names, birth dates, addresses, Alberta health care numbers and social insurance numbers. They haven't said how many people are affected or which programs' records were in it. People who were affected will be contacted.
+
+**The government says it will NOT call, text or email you asking for your SIN, bank details, passwords or a payment about this. If anyone does, it's a scam.** Hang up and don't share anything. Keep an eye on your bank statements. Updates: [alberta.ca/cybersecurity-incident](https://www.alberta.ca/cybersecurity-incident)
+
+Some government online services may have short outages while they work on it.
+
+## CORRECTION TO LAST NIGHT: FUEL TAX
+Last night I said the province hadn't set January's fuel tax. Today they announced **the full 13-cent gas tax relief continues until Wednesday, March 31, 2027.** No provincial gas tax at the pump through March. Nothing to apply for.
+
+## HOLIDAY CLOSURE
+Non-urgent government offices are closed December 24 to January 1 and reopen **Monday, January 4**. If you need anything from Alberta Supports or your local AISH or ADAP office, **try to get it done before the 24th.**
+
+## ATCO ELECTRICITY CUSTOMERS
+A new regulation gives homes served by ATCO Electric a **$50 credit on each power bill for 36 bills**, starting with bills ending in January 2027 at the earliest. It's automatic. You don't apply. We don't know yet exactly which bill it'll show up on first.
+
+## TAXES
+A new federal law lets CRA file a basic return for some people with low income who haven't filed. It applies from the 2025 tax year. But it doesn't say whether a return CRA files for you counts for the Canada Disability Benefit. **Keep filing your own taxes.** That's still the sure way to keep your CDB.
+
+## IF YOU APPEALED THE MOVE TO ADAP
+Some members who appealed being moved from AISH to ADAP got an email this week from the Appeals Secretariat asking for their mailing address before they can open the appeal file. **If you appealed, check your inbox AND your junk mail.** If you got one, reply with your address and ask them to confirm in writing the date your appeal is recorded as filed.
+
+## WHAT DIDN'T CHANGE
+Nothing changed in AISH or ADAP law tonight. The government's printed rate sheet still shows the old 88% couples rate, even though that rule was repealed (cancelled) and the policy manual says each partner gets the full amount. I asked about couples' back pay in the 28 questions I sent to the program tonight (they're in **Field Notes**).
+
+Seniors, Kids and Families, and Veterans each have their own **Where Things Stand** post tonight.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-17",
+    stream: "Seniors Benefits CPP/CPPD",
+    title: "Where Things Stand for Seniors \u2014 December 17, 2026",
+    body: `## GOOD NEWS AT THE PUMP (AND A CORRECTION)
+Last night I said the fuel tax pause was only confirmed to December 31. Today Alberta announced **the full 13-cent gas tax relief continues until Wednesday, March 31, 2027.** Nothing to apply for.
+
+## GOVERNMENT DATA BREACH: WATCH FOR SCAMS
+Alberta confirmed a government data breach. The released data may include names, birth dates, addresses, health care numbers and SINs. They haven't said whose records were in it.
+
+**The government says it won't call, text or email you about this asking for your SIN, bank information, passwords or a payment.** If someone does, hang up and don't share anything. Scammers often target seniors after news like this, so please tell your friends and family too. Updates: [alberta.ca/cybersecurity-incident](https://www.alberta.ca/cybersecurity-incident)
+
+## PAYMENTS
+**Alberta Seniors Benefit:** paid today, Thursday, December 17. Next is Monday, January 25.
+
+**CPP and OAS:** Tuesday, December 22.
+
+**Holiday closure:** government offices that aren't urgent are closed December 24 and reopen Monday, January 4. If you need Alberta Supports, call before Christmas Eve.
+
+## NEW CARE PROTECTION RULES (NOT IN FORCE YET)
+Alberta made a new regulation today under the Protection for Persons in Care law. It lists lodges that get provincial lodge assistance, continuing care homes and home care providers as service providers under that law. It isn't in force yet. It starts when part of the fall health bill is proclaimed (put into force), and I'll tell you when that happens.
+
+## FEDERAL DENTAL PLAN (CDCP), RETIREES
+Look at **box 015** on your pension T4A slip. If it shows 2, 3, 4 or 5, your pension plan reported you were offered dental coverage, and Service Canada may ask you to prove you don't have it. If you're retired and opted out of your pension's dental coverage before December 11, 2023 and can't opt back in, you may still qualify.
+
+## ATCO ELECTRICITY CUSTOMERS
+If ATCO Electric is your power distributor, a new **$50 credit comes off each bill for 36 bills**, starting with bills ending in January 2027 at the earliest. Nothing to apply for.
+
+## STILL WAITING ON
+**The dollar amounts for January OAS** (we know it's going up 0.4%)
+
+**CRA's date for the January grocery benefit top-up**
+
+**Alberta's 2027 minimum lodge rate in dollars**
+
+I'm checking every night.
+
+The main update, Kids and Families, and Veterans each have their own post tonight.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-17",
+    stream: "Children / FSCD",
+    title: "Where Things Stand for Kids and Families \u2014 December 17, 2026",
+    body: `## CHILD CARE: $15 A DAY CONTINUES
+Alberta and Ottawa extended the child care agreements to **March 31, 2028**. $15-a-day fees stay: full-time care in eligible programs stays **$326.25 a month**, and part-time **$230 a month**.
+
+Preschool support doubles from $100 to $200 a month per child. **One thing to know:** today's Alberta news release says preschools are "not part of the $15-a-day program," but Alberta's own program page lists preschool programs among those the funding lowers fees for. The two don't match. If you've been told one or the other, that's worth asking about.
+
+## WHAT ABOUT KIDS WITH DISABILITIES IN CHILD CARE?
+The child care agreement names FSCD and the Inclusive Child Care program, and it promised a plan to include all children with disabilities. Its inclusion funding went up to $51 million in 2025-26. **Then the schedule stops.** I couldn't find any published number for 2026-27 or 2027-28, and the extension document itself hasn't been released. I'll be asking.
+
+## AN EDUCATION ACT CHANGE WAS PUSHED BACK 20 MONTHS
+A change to the Education Act that was supposed to start **January 4, 2027** has been moved to **Friday, September 1, 2028** (Order in Council 438/2026, made today). No reason was given. The government's proclamations page still showed the old date tonight. I haven't read what that change does yet, so I can't tell you what it means for students.
+
+A separate Education Act change set for January 4, 2027, the one tied to the flag regulation, has NOT moved.
+
+## TURNING 18 / PDD
+A new regulation made today lists PDD service providers for adults under the Protection for Persons in Care law. It isn't in force yet, and it covers adults only, not children.
+
+## WHAT DIDN'T CHANGE
+**Every FSCD rate is the same:**
+
+**Mileage:** $0.12 a km
+
+**Clothing and footwear:** up to $400 a year
+
+**Respite:** up to 240 hours a year
+
+**Parking:** up to $10 a day
+
+**Hotel:** up to $85 a day
+
+**Dental, if you have no dental plan:** FSCD covers costs above $250 a year
+
+**Medical costs:** FSCD helps with medical costs above 2% of both parents' combined net income
+
+**FSCD still can't pay a parent to care for their own child.**
+
+**Bill 33** got royal assent (final approval) on **Thursday, December 3** but still isn't proclaimed (put into force), so its Education Act and Human Rights Act changes are NOT in force.
+
+**RDSP families:** one change in the new federal budget law doesn't change your yearly withdrawal limit on January 1. It only updates which part of the law the formula points to.
+
+## BENEFITS
+CRA's payment-dates page still hasn't added 2027 dates. The last Alberta Child and Family Benefit of 2026 was **Friday, November 27**. The next one comes in late February 2027, and the exact day isn't posted yet.
+
+## DATA BREACH
+Alberta confirmed a government data breach. The released data may include names, birth dates, addresses, health care numbers and SINs. They haven't said whose records were in it. **The government says it won't call, text or email asking for your SIN, bank details or passwords.** If you get an official letter saying your info was involved, keep it. Updates: [alberta.ca/cybersecurity-incident](https://www.alberta.ca/cybersecurity-incident)
+
+**Holiday closure:** government offices close December 24 and reopen Monday, January 4.
+
+The main update, Seniors, and Veterans each have their own post tonight.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-17",
+    stream: "Veterans",
+    title: "Where Things Stand for Veterans \u2014 December 17, 2026",
+    body: `## ALBERTA DATA BREACH
+The province says someone got into government systems and released data that may include names, dates of birth, addresses, Alberta health care numbers and SINs. They haven't said which programs are involved. **Alberta says it won't call, text or email you asking for your SIN, banking info or passwords about this. If someone does, don't share anything.** Keep an eye on your bank statements, and check [alberta.ca/cybersecurity-incident](https://www.alberta.ca/cybersecurity-incident) for updates.
+
+## PAYMENTS
+**Last VAC disability payment of 2026:** Wednesday, December 23.
+
+**CAF pension:** next deposit Tuesday, December 29, then Wednesday, January 27, 2027.
+
+**Changing your details?** To change your address, direct deposit or tax deductions for the January CAF pension cheque, PSPC's (Public Services and Procurement Canada's) cut-off is **Wednesday, January 13**.
+
+**2027 increase:** PSPC says CAF pensions go up 2.6% for 2027.
+
+## ON AISH, ADAP OR INCOME SUPPORT?
+If you get VAC Pain and Suffering Compensation or Additional Pain and Suffering Compensation, Alberta's policy manuals list both as fully exempt income, so they don't lower your monthly payment. **Money you've saved from Additional Pain and Suffering Compensation can still count toward the AISH or ADAP asset limit** (the most you can own and still qualify). If your statement doesn't match, ask your local AISH or ADAP office, or your Income Support office, to show you the rule they used. The full breakdown is in **Veterans in Alberta: The Guide**, in the Veterans menu.
+
+## THE "SWEET" CLASS ACTION
+Several of you asked about this. It's for people whose Government of Canada online account (CRA My Account, My Service Canada Account or a GCKey account, including My VAC Account) was broken into in 2020. **The deadline to claim is Wednesday, February 3, 2027.** Details: [breachsettlementcanada.kpmg.ca](https://www.breachsettlementcanada.kpmg.ca)
+
+## WARTIME SERVICE RECOGNITION ACT
+This law came into force today. The final text hasn't been posted yet, so I can't tell you what it does or doesn't include. I'll update you when I've read it.
+
+## STILL WAITING ON
+VAC's 2027 rates aren't on its Rates page yet. I'll share the exact amounts once VAC posts them.
+
+**Also for everyone in Alberta:** no provincial gas tax at the pump until March 31, 2027. Government offices close December 24 and reopen Monday, January 4.
+
+The main update, Seniors, and Kids and Families each have their own post tonight.
+
+## IF TONIGHT IS A HARD ONE
+If you're a Veteran or a family member, **VAC's Assistance Service is free and open 24/7 at 1-800-268-7708**.
+
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
     date: "2026-12-16",
     stream: "AISH / ADAP / CPP-D",
     title: "Where Things Stand \u2014 December 16, 2026",
@@ -42,7 +222,7 @@ The government's printed AISH and ADAP rate sheet still shows the old 88% couple
 On **Monday, December 14**, a criminal group claimed it stole Alberta government data. Alberta's technology minister says there's no evidence so far that Albertans' personal information was taken. That's a claim, not a confirmed breach. **Don't click links in texts or emails about it that say they're from the government.**
 
 ## FUEL TAX
-Alberta still hasn't announced the January fuel tax rate. Right now it's paused at 0 cents, and the rules say it can't go up more than 9 cents a litre in one quarter.
+Alberta still hasn't announced the January fuel tax rate. Right now it's paused at 0 cents, and the rules say it can't go up more than 9 cents a litre in one quarter. _(Update, Thursday, December 17: Alberta has now announced that the full 13-cent fuel tax relief continues until March 31, 2027.)_
 
 ## DATES TO KEEP
 **Thursday, December 17:** CDB
@@ -90,7 +270,7 @@ Also passed today: a one-time top-up to the federal grocery benefit (the old GST
 If Service Canada ever turns down your OAS or GIS, **you have 90 days to ask them in writing to look at it again.** A tribunal just refused a man who waited almost 3 years. It also said Service Canada doesn't have to prove its letter reached you. Open your mail, keep every letter, and don't wait.
 
 ## STILL WAITING ON
-**The January fuel tax rate.** The pause is confirmed through December 31.
+**The January fuel tax rate.** The pause is confirmed through December 31. _(Update, Thursday, December 17: Alberta has now announced that the full 13-cent fuel tax relief continues until March 31, 2027.)_
 
 **The new OAS dollar amounts.** OAS goes up 0.4% in January, but Service Canada hasn't posted the figures. If you see a January amount online before they do, treat it as a guess.
 
@@ -107,7 +287,7 @@ I'm checking every night.
 
 **Tuesday, December 22:** CPP and OAS
 
-**Thursday, December 31:** fuel tax pause ends unless extended
+**Thursday, December 31:** fuel tax pause ends unless extended _(Update, Thursday, December 17: Alberta has now announced that the full 13-cent fuel tax relief continues until March 31, 2027.)_
 
 **Friday, January 1:** OAS up 0.4%
 
