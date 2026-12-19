@@ -16,6 +16,45 @@ const FIELD_NOTES = [
     blurb: "The longer breakdowns — the reasoning and the receipts behind the headlines. Peer information, not legal advice.",
     items: [
       {
+        title: "Keeping yourself safe in advocacy spaces (December 18, 2026)",
+        date: "2026-12-18",
+        streams: ["General Topics"],
+        body: `A lot of us are hurting right now, and when you're hurting, any group that says "we'll fight for you" can feel like a lifeline. Most of them are good. But not every space is safe, and I'd rather you hear this from me than learn it the hard way.
+
+## WARNING SIGNS TO WATCH FOR
+In ANY group, online or in person:
+
+**Pressure:** you're pushed to show up, join meetings or "prove your commitment," and you feel guilty if you don't.
+
+**Too much contact:** someone in charge contacts you more than you're comfortable with, especially privately, and doesn't take no for an answer.
+
+**"Only we have the truth":** you're told other groups or people can't be trusted, and only this group has the truth.
+
+**Fear of leaving:** leaving or stepping back feels scary, or people get punished or talked about when they do.
+
+**Your privacy isn't respected:** your personal story, your file or your private information gets shared without your OK.
+
+## WHAT A SAFE SPACE LOOKS LIKE
+**You can come and go without pressure.**
+
+**"No" is respected the first time.**
+
+**Information comes with sources you can check yourself.**
+
+**Your privacy is protected.**
+
+If something in another group doesn't feel right, trust that feeling. You can step back, mute, block or leave. **You don't owe anyone an explanation.**
+
+## IF SOMEONE IS HARASSING YOU OR YOU FEEL UNSAFE
+**Alberta's Family Violence Info Line:** 310-1818 (24/7, many languages)
+
+**Alberta's One Line for Sexual Violence:** 1-866-403-8000
+
+**If you're in danger right now, call 911.**
+
+And my inbox is always open. Send me a message if you need to talk something through. Nothing you tell me gets shared.`
+      },
+      {
         title: "February payment date: January 26 (December 18, 2026)",
         date: "2026-12-18",
         streams: ["AISH / ADAP / CPP-D"],
