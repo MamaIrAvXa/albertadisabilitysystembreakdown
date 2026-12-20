@@ -52,7 +52,9 @@ If something in another group doesn't feel right, trust that feeling. You can st
 
 **If you're in danger right now, call 911.**
 
-And my inbox is always open. Send me a message if you need to talk something through. Nothing you tell me gets shared.`
+And my inbox is always open. Send me a message if you need to talk something through. Nothing you tell me gets shared.
+
+[Print or share this as a poster (image)](/pdfs/aish-adap/flyers/posters/Staying%20Safe%20in%20Advocacy%20Spaces.png)`
       },
       {
         title: "February payment date: January 26 (December 18, 2026)",
