@@ -1374,7 +1374,7 @@ Sincerely,
     body:
 `Dear [MLA/MP Name],
 
-My name is [YOUR NAME]. I am a constituent of [YOUR RIDING/CITY], and I am writing to you regarding the Government of Alberta's transition of 79,290 AISH recipients to the Alberta Disability Assistance Program (ADAP), in force since July 2, 2026.
+My name is [YOUR NAME]. I am a constituent of [YOUR RIDING/CITY], and I am writing to you regarding the Government of Alberta's AISH-to-ADAP transition, in force since July 2, 2026. It affected all 79,290 AISH recipients and moved about 50,000 of them to the Alberta Disability Assistance Program (ADAP).
 
 I am an AISH recipient. I have been continuously eligible since [YOUR START DATE]. My disability is [YOUR DIAGNOSIS]. I am writing because this transition directly affects [describe your specific concern — housing, medications, caregiving, independence, finances, etc.].
 
