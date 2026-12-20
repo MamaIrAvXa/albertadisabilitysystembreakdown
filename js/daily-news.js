@@ -9,6 +9,170 @@
    ─────────────────────────────────────────────────────────────── */
 const DAILY_NEWS = [
   {
+    date: "2026-12-19",
+    stream: "AISH / ADAP / CPP-D",
+    title: "Where Things Stand \u2014 December 19, 2026",
+    body: `## DATA BREACH UPDATE
+The Alberta government now says **about 350,000 people** could be affected by the cybersecurity breach. It says that number may go up or down as it keeps reviewing.
+
+**What it says the information may include:** names, birth dates, addresses, Alberta Health Care numbers and Social Insurance Numbers. Not everyone had all of those exposed.
+
+**What happens next:** the government says people who were affected will be contacted directly and offered free credit monitoring and identity theft protection.
+
+**What it still hasn't said:** which programs' records were involved. It hasn't named AISH, ADAP, Income Support or any other program.
+
+**Scammers may pretend to be that call.** The government says it won't call, text or email you asking for your SIN, banking information, passwords or a payment. If something feels off, hang up. Then call your bank or Alberta Supports yourself at **1-877-644-9992**.
+
+**Official page:** [alberta.ca/cybersecurity-incident](https://www.alberta.ca/cybersecurity-incident)
+
+## AISH AND ADAP
+Nothing changed tonight in AISH or ADAP law, rates or policy.
+
+A reminder of what starts **January 1, 2027**:
+
+**AISH:** goes up to $1,979 a month
+
+**ADAP:** goes up to $1,775 a month
+
+**Transition benefit** (for people moved from AISH): goes from $200 to $204 a month. It still ends December 31, 2027.
+
+**Child benefit:** $306 for the first child, then $120, $90, $61 and $31
+
+**Earnings exemption:** the amount you can earn from work before your benefit drops stays the same: $350 for AISH, $700 for ADAP ($1,100 on ADAP with children)
+
+## DATES
+**Tuesday, December 22:** Income Support January payment; CPP and OAS
+
+**December 24 to January 1:** non-urgent government offices closed
+
+**Monday, January 4:** offices reopen; Budget 2027 survey closes
+
+**Tuesday, January 5:** Canada Groceries and Essentials Benefit
+
+**Thursday, January 21:** Canada Disability Benefit
+
+**Tuesday, January 26:** February AISH and ADAP
+
+If you need anything from Alberta Supports, **call before Christmas Eve.**
+
+Seniors, Kids and Families, and Veterans each have their own **Where Things Stand** post tonight.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-19",
+    stream: "Seniors Benefits CPP/CPPD",
+    title: "Where Things Stand for Seniors \u2014 December 19, 2026",
+    body: `## PAYMENTS
+**CPP and OAS** go out this **Tuesday, December 22**.
+
+**Holiday closure:** non-urgent Alberta government offices close December 24 and reopen **Monday, January 4**. If you need Alberta Supports, call before Christmas Eve: **1-877-644-9992**.
+
+**Next Alberta Seniors Benefit:** Monday, January 25.
+
+## JANUARY
+OAS and GIS go up 0.4% in January. Service Canada still hasn't posted the new dollar amounts. I'll share them once they're up.
+
+## DATA BREACH
+The province says **around 350,000 people** may be affected by the government data breach. It'll contact affected people directly and offer credit monitoring. It hasn't said which programs' records were involved.
+
+**If someone calls, texts or emails offering you "credit protection," don't click anything and don't give out your SIN or banking details.** Look up the number on alberta.ca and call them yourself. Updates: [alberta.ca/cybersecurity-incident](https://www.alberta.ca/cybersecurity-incident)
+
+## STILL WAITING ON
+**A CRA date for the January grocery benefit top-up**
+
+**Alberta's 2027 minimum lodge rate**
+
+I'm checking every night.
+
+In what I could read tonight, nothing changed in Alberta seniors' benefit amounts, care charges, or OAS, GIS and CPP payment amounts. I couldn't run my court searches tonight.
+
+The main update, Kids and Families, and Veterans each have their own post tonight.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-19",
+    stream: "Children / FSCD",
+    title: "Where Things Stand for Kids and Families \u2014 December 19, 2026",
+    body: `## DATA BREACH
+Alberta now says **about 350,000 people** could be affected by the government cybersecurity breach. People who were affected will be contacted directly and offered free credit monitoring.
+
+The government still hasn't said which programs' records were involved. It hasn't named FSCD, PDD, Education or Children and Family Services. That isn't proof either way. It just hasn't said.
+
+**If anyone calls, texts or emails you about it asking for your SIN, banking information or a password, hang up.** The government says it won't ask for those. Updates: [alberta.ca/cybersecurity-incident](https://www.alberta.ca/cybersecurity-incident)
+
+## FSCD
+The FSCD Policy Manual didn't change this week. All the FSCD rates in the regulation are the same:
+
+**Mileage:** $0.12 a kilometre
+
+**Clothing and footwear:** up to $400 a year
+
+**Respite:** up to 240 hours a year
+
+**Parking:** up to $10 a day
+
+**Hotel:** up to $85 a day
+
+**Dental, if you don't have dental insurance:** FSCD covers costs above $250 a year
+
+**Medical costs:** FSCD helps with medical costs above 2% of both parents' combined net income
+
+## BILL 33
+Bill 33 got royal assent (final approval) on **Thursday, December 3**. The parts that change the Education Act and the Alberta Human Rights Act still aren't in force. They start only when the government proclaims them (puts them into force), and that hasn't happened. **So nothing has changed at your child's school because of it yet.**
+
+## DATES
+Nothing in the next 2 weeks needs a family to do anything.
+
+**Wednesday, January 20:** Canada Child Benefit
+
+**Friday, February 26:** Alberta Child and Family Benefit
+
+Both depend on your taxes being filed, so keep that on your list for the spring.
+
+The main update, Seniors, and Veterans each have their own post tonight.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-19",
+    stream: "Veterans",
+    title: "Where Things Stand for Veterans \u2014 December 19, 2026",
+    body: `## MY VAC ACCOUNT IS DOWN TOMORROW MORNING
+VAC says My VAC Account will be down for maintenance this **Sunday, December 20, from 3:40 a.m. to 1:00 p.m. Eastern time. That's 1:40 a.m. to 11:00 a.m. here in Alberta.** If you need to send a message or check your benefits summary, plan around that window.
+
+## PAYMENTS
+**VAC:** the last VAC disability payment of 2026 lands Wednesday, December 23.
+
+**CAF pension:** the next deposit is Tuesday, December 29, then Wednesday, January 27, 2027. If you need to change your address, direct deposit or tax for January, **the cut-off is Wednesday, January 13.** PSPC (Public Services and Procurement Canada) says CAF pensions go up 2.6% for 2027.
+
+## IF YOU'RE ON AISH OR ADAP
+**Partner's pension:** starting January 1, the part of your partner's pension that Alberta doesn't count goes from $1,200 to $1,224 a month, plus 25% of the rest.
+
+**Transition benefit:** the ADAP transition benefit goes from $200 to $204 a month.
+
+The full breakdown is in **Veterans in Alberta: The Guide**, in the Veterans menu.
+
+## DEADLINE
+If you're part of the class action over the Government of Canada online account breach (Federal Court file T-982-20), **claims must be in by Wednesday, February 3, 2027.** Claims go through [www.breachsettlementcanada.kpmg.ca](https://www.breachsettlementcanada.kpmg.ca).
+
+## ALBERTA DATA BREACH
+Alberta now says **about 350,000 people** may be affected, and anyone affected will be contacted directly and offered credit monitoring. Be careful with any unexpected call, text or email offering credit protection or claiming to be from the government. **If you're not sure it's real, don't click the link.** Check [alberta.ca/cybersecurity-incident](https://www.alberta.ca/cybersecurity-incident) yourself.
+
+Nothing else changed in what I could read tonight. VAC hasn't posted its 2027 rates yet. I'll share them as soon as they're on its Rates page.
+
+The main update, Seniors, and Kids and Families each have their own post tonight.
+
+## IF TONIGHT IS A HARD ONE
+If you're a Veteran or a family member, **VAC's Assistance Service is free and open 24/7 at 1-800-268-7708**.
+
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
     date: "2026-12-18",
     stream: "AISH / ADAP / CPP-D",
     title: "Where Things Stand \u2014 December 18, 2026",
