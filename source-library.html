@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d2c54">
+<title>Source Library — The Alberta Disability System Breakdown</title>
+<meta name="description" content="The government's own documents for AISH, ADAP, Income Support, seniors, FSCD, PDD and Veterans, sorted by stream, with every older version kept by date so you can see what changed and when.">
+<link rel="canonical" href="https://albertadisabilitysystembreakdown.netlify.app/source-library">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://albertadisabilitysystembreakdown.netlify.app/source-library">
+<meta property="og:title" content="Source Library: the government's own documents, every version kept">
+<meta property="og:description" content="Manuals, laws, memos and rate sheets for AISH, ADAP, seniors, families and Veterans. When the government changes a document, the old version stays here.">
+<meta property="og:image" content="https://albertadisabilitysystembreakdown.netlify.app/assets/wild-rose-mark.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/assets/wild-rose-mark.png">
+<link rel="stylesheet" href="/css/styles.css">
+<style>
+  body { background: var(--navy-900, #050d1c); color: var(--ink, #fff6d7); }
+  .sl-page { max-width: 1100px; margin: 0 auto; padding: 2.5rem var(--gutter, 1.25rem) 5rem; font-family: var(--font-body, system-ui, sans-serif); }
+  .sl-back { display:inline-block; margin-bottom:1.5rem; color:var(--gold-300, #f5c542); text-decoration:none; font-family:var(--font-mono, monospace); font-size:.85rem; }
+  .sl-eyebrow { text-transform:uppercase; letter-spacing:.08em; font-size:.78rem; color:var(--gold-400, #f5b942); font-weight:700; font-family:var(--font-mono, monospace); margin:0; }
+  .sl-page h1 { color:var(--ink, #fff6d7); margin:.2rem 0 1rem; font-family:var(--font-display, Georgia, serif); }
+  .sl-page h2 { color:var(--ink, #fff6d7); font-family:var(--font-display, Georgia, serif); margin:2.5rem 0 .75rem; padding-bottom:.4rem; border-bottom:1px solid var(--line, #24324a); }
+  .sl-page p, .sl-page li { color:var(--ink-soft, #d8d2bd); line-height:1.65; }
+  .sl-intro { max-width:66ch; font-size:1.05rem; }
+  .sl-note { background:var(--surface, #0e1d36); border-left:4px solid var(--gold-500, #d4a017); padding:.9rem 1.1rem; border-radius:0 8px 8px 0; margin:1.25rem 0; }
+  .sl-note strong { color:var(--ink, #fff6d7); }
+  .sl-where { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:.75rem; margin:1rem 0 0; padding:0; list-style:none; }
+  .sl-where li { background:var(--surface, #0e1d36); border:1px solid var(--line, #24324a); border-radius:10px; padding:.75rem .9rem; font-size:.92rem; }
+  .sl-where a { color:var(--gold-300, #f5c542); font-weight:700; }
+  .sl-tabs { display:flex; flex-wrap:wrap; gap:.5rem; margin:1.5rem 0 1rem; }
+  .sl-tab { background:transparent; color:var(--ink-soft, #d8d2bd); border:1px solid var(--line-strong, #34466a); border-radius:999px; padding:.5rem .95rem; font-size:.92rem; cursor:pointer; font-family:inherit; }
+  .sl-tab[aria-selected="true"] { background:var(--navy-800, #0d2c54); color:var(--ink, #fff6d7); border-color:currentColor; font-weight:700; }
+  .sl-tab .shape { margin-right:.3rem; }
+  .sl-tools { display:flex; flex-wrap:wrap; gap:.75rem; align-items:center; margin-bottom:1rem; }
+  .sl-tools input, .sl-tools select { background:var(--surface, #0e1d36); color:var(--ink, #fff6d7); border:1px solid var(--line-strong, #34466a); border-radius:10px; padding:.6rem .8rem; font-size:1rem; font-family:inherit; }
+  .sl-tools input { flex:1 1 280px; }
+  .sl-count { color:var(--ink-mute, #a9a28c); font-size:.9rem; font-family:var(--font-mono, monospace); }
+  .sl-kind-h { color:var(--gold-300, #f5c542); font-family:var(--font-mono, monospace); font-size:.85rem; text-transform:uppercase; letter-spacing:.06em; margin:2rem 0 .6rem; }
+  .sl-kind-h small { color:var(--ink-mute, #a9a28c); text-transform:none; letter-spacing:0; }
+  .sl-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:1rem; }
+  .sl-card { background:var(--surface, #0e1d36); border:1px solid var(--line, #24324a); border-left:5px solid #d4a017; border-radius:var(--radius, 12px); padding:1rem 1.1rem; display:flex; flex-direction:column; gap:.5rem; }
+  .sl-card.main { border-left-color:#d4a017; } .sl-card.seniors { border-left-color:#a9643c; } .sl-card.families { border-left-color:#3f8f5e; } .sl-card.veterans { border-left-color:#c2413a; } .sl-card.laws { border-left-color:#7d7f87; }
+  .sl-tags { display:flex; flex-wrap:wrap; gap:.4rem; font-size:.78rem; font-family:var(--font-mono, monospace); }
+  .sl-tag { padding:.15rem .5rem; border-radius:999px; background:rgba(255,246,215,.06); }
+  .t-main { color:#f5c542; } .t-seniors { color:#d9a27a; } .t-families { color:#7cc3a0; } .t-veterans { color:#f08a80; } .t-laws { color:#a3a5ad; } .t-kind { color:var(--ink-soft, #d8d2bd); }
+  .sl-card h3 { margin:0; font-size:1.02rem; color:var(--ink, #fff6d7); font-family:var(--font-display, Georgia, serif); line-height:1.35; }
+  .sl-card p { margin:0; font-size:.9rem; }
+  .sl-latest { display:flex; flex-wrap:wrap; gap:.5rem; align-items:center; margin-top:.25rem; }
+  .sl-btn { display:inline-block; background:var(--gold-400, #f5b942); color:var(--navy-900, #050d1c); font-weight:700; border-radius:999px; padding:.4rem .85rem; font-size:.88rem; text-decoration:none; }
+  .sl-btn:hover { background:var(--gold-300, #f5c542); }
+  .sl-off { color:var(--gold-300, #f5c542); font-size:.86rem; }
+  .sl-date { color:var(--ink-mute, #a9a28c); font-size:.85rem; font-family:var(--font-mono, monospace); }
+  .sl-card details { border-top:1px solid var(--line, #24324a); padding-top:.5rem; }
+  .sl-card summary { cursor:pointer; color:var(--ink-soft, #d8d2bd); font-size:.88rem; }
+  .sl-card details ol { margin:.5rem 0 0; padding-left:1.2rem; font-size:.88rem; }
+  .sl-card details a { color:var(--gold-300, #f5c542); }
+  .sl-scan { color:var(--gold-400, #f5b942); font-size:.82rem; }
+  .sl-empty { background:var(--surface, #0e1d36); border:1px dashed var(--line-strong, #34466a); border-radius:12px; padding:1.5rem; text-align:center; }
+  .sl-preview { background:#5a1f1a; color:#fff; border-radius:10px; padding:.8rem 1rem; font-weight:700; margin-bottom:1rem; }
+  .sl-footer { margin-top:3.5rem; padding-top:1.5rem; border-top:1px solid var(--line, #24324a); color:var(--ink-mute, #a9a28c); font-size:.9rem; line-height:1.6; }
+  .sl-footer a { color:var(--gold-300, #f5c542); }
+  :focus-visible { outline:3px solid var(--gold-400, #f5b942); outline-offset:2px; }
+</style>
+</head>
+<body>
+<div class="sl-page">
+  <a class="sl-back" href="/">&larr; Back to the site</a>
+  <div id="sl-preview-banner"></div>
+  <p class="sl-eyebrow">Government sources, every version kept</p>
+  <h1>Source Library</h1>
+  <p class="sl-intro">These are the government's own documents: the policy manuals staff use, the laws and regulations, the official memos and rate sheets. They're sorted by the part of the site they belong to. When the government changes a document, we keep the old version too, so you can see what it said before, and when it changed.</p>
+
+  <div class="sl-note">
+    <p style="margin:0 0 .5rem"><strong>How to read a card.</strong> The button opens the newest copy we hold. "History" lists every older version, newest first. A new version is only added when the wording changed, not every time we download it.</p>
+    <p style="margin:0"><strong>What the dates mean.</strong> For a law, it's the "current as of" date printed on the law itself. For everything else, it's the date the copy was taken from the government's website. The official link on each card takes you to where the government publishes it now, which is always the version that counts.</p>
+  </div>
+
+  <h2>Where the government publishes things</h2>
+  <p>If you only remember one thing from this page, make it this list. These are the places the rules actually live.</p>
+  <ul class="sl-where">
+    <li><a href="https://kings-printer.alberta.ca/" target="_blank" rel="noopener">Alberta King's Printer</a><br>Every Alberta law and regulation, in its current version.</li>
+    <li><a href="https://manuals.alberta.ca/" target="_blank" rel="noopener">Alberta policy manuals</a><br>The AISH/ADAP, Income Support and FSCD rulebooks staff follow.</li>
+    <li><a href="https://open.alberta.ca/" target="_blank" rel="noopener">Open Government (Alberta)</a><br>Rate sheets, reports, business plans and other publications.</li>
+    <li><a href="https://www.alberta.ca/news" target="_blank" rel="noopener">Alberta news releases</a><br>What the government announces, and when.</li>
+    <li><a href="https://laws-lois.justice.gc.ca/eng/" target="_blank" rel="noopener">Justice Laws (Canada)</a><br>Federal laws: CPP, OAS, the Canada Disability Benefit, Veterans' laws.</li>
+    <li><a href="https://gazette.gc.ca/" target="_blank" rel="noopener">Canada Gazette</a><br>New federal regulations, before and after they take effect.</li>
+    <li><a href="https://www.assembly.ab.ca/" target="_blank" rel="noopener">Legislative Assembly of Alberta</a><br>Bills, and Hansard: the word-for-word record of debates.</li>
+    <li><a href="https://www.veterans.gc.ca/" target="_blank" rel="noopener">Veterans Affairs Canada</a><br>VAC benefits and the yearly rate tables.</li>
+  </ul>
+
+  <h2 id="library">The library</h2>
+  <div class="sl-tabs" role="tablist" aria-label="Streams" id="sl-tabs"></div>
+  <div class="sl-tools">
+    <label for="sl-q" class="sr-only" style="position:absolute;left:-9999px">Search the library</label>
+    <input id="sl-q" type="search" placeholder="Search titles and descriptions, for example: income exemption, AR 96, dental" autocomplete="off">
+    <label for="sl-kind" class="sr-only" style="position:absolute;left:-9999px">Kind of document</label>
+    <select id="sl-kind"><option value="">All kinds of document</option></select>
+    <span class="sl-count" id="sl-count" aria-live="polite"></span>
+  </div>
+  <div id="sl-list"></div>
+
+  <div class="sl-footer">
+    <p><strong>Something wrong or missing?</strong> Tell us in the <a href="https://www.facebook.com/share/g/1CrU5PfHha/" target="_blank" rel="noopener">Facebook group</a> or email <a href="mailto:AlbertaDisabilityBreakdown@outlook.com">AlbertaDisabilityBreakdown@outlook.com</a>.</p>
+    <p><strong>Blank forms only.</strong> Never send a filled-in government form to ADSB. Send it to the office named on the form, or to your local AISH or ADAP office.</p>
+    <p>These copies are kept for the public record. Alberta documents are reproduced under the Open Government Licence – Alberta or as published by Alberta King's Printer; federal documents under the Reproduction of Federal Law Order. Always check the official link for the version in force today.</p>
+  </div>
+</div>
+<script src="/js/source-library.js"></script>
+<script>
+(function(){
+  var STREAMS = [
+    ["all","\u25C9","All streams","t-laws"],
+    ["main","\u25CF","AISH, ADAP & Income Support","t-main"],
+    ["seniors","\u25A0","Seniors","t-seniors"],
+    ["families","\u25B2","Kids & Families","t-families"],
+    ["veterans","\u272A","Veterans","t-veterans"],
+    ["laws","\u25CB","Laws for every stream","t-laws"]
+  ];
+  var SNAME = {}; STREAMS.forEach(function(s){ SNAME[s[0]] = s; });
+  var KINDS = ["Policy manual","Alberta law","Federal law","Publication","Policy memo","Web page copy","Order or Gazette","Bill","Hansard","Blank form","Contract or posting"];
+  var preview = !!window.SOURCE_LIBRARY_PREVIEW;
+  var all = ((typeof SOURCE_LIBRARY !== "undefined" ? SOURCE_LIBRARY : window.SOURCE_LIBRARY) || []).filter(function(d){ return preview || d.live; });
+  var params = new URLSearchParams(location.search);
+  var state = { stream: SNAME[params.get("stream")] ? params.get("stream") : "all", q: "", kind: "" };
+  if (preview) document.getElementById("sl-preview-banner").innerHTML = '<div class="sl-preview">PREVIEW ONLY. Shows every proposed document. The live page shows only documents Chantal has approved.</div>';
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]; }); }
+  function fmt(d){ var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(d); if(!m) return d; var M=["January","February","March","April","May","June","July","August","September","October","November","December"]; return M[+m[2]-1]+" "+(+m[3])+", "+m[1]; }
+  var tabs = document.getElementById("sl-tabs");
+  STREAMS.forEach(function(s){
+    var b = document.createElement("button"); b.type="button"; b.className="sl-tab "+s[3]; b.setAttribute("role","tab"); b.dataset.s=s[0];
+    var n = s[0]==="all" ? all.length : all.filter(function(d){return d.stream===s[0];}).length;
+    b.innerHTML = '<span class="shape" aria-hidden="true">'+s[1]+'</span>'+esc(s[2])+' <span class="sl-date">('+n+')</span>';
+    b.addEventListener("click", function(){ state.stream=s[0]; history.replaceState(null,"",s[0]==="all"?location.pathname:"?stream="+s[0]); render(); });
+    tabs.appendChild(b);
+  });
+  var ks = document.getElementById("sl-kind");
+  KINDS.forEach(function(k){ if(all.some(function(d){return d.kind===k;})){ var o=document.createElement("option"); o.value=k; o.textContent=k; ks.appendChild(o);} });
+  ks.addEventListener("change", function(){ state.kind=ks.value; render(); });
+  var qi = document.getElementById("sl-q"); var t;
+  qi.addEventListener("input", function(){ clearTimeout(t); t=setTimeout(function(){ state.q=qi.value.trim().toLowerCase(); render(); },150); });
+  function card(d){
+    var s = SNAME[d.stream] || SNAME.laws, v0 = d.versions[0], older = d.versions.slice(1);
+    var h = '<article class="sl-card '+d.stream+'" id="'+esc(d.key)+'">';
+    h += '<div class="sl-tags"><span class="sl-tag '+s[3]+'"><span aria-hidden="true">'+s[1]+'</span> '+esc(s[2])+'</span><span class="sl-tag t-kind">'+esc(d.kind)+'</span></div>';
+    h += '<h3>'+esc(d.title)+'</h3><p>'+esc(d.desc)+'</p>';
+    if (d.scan) h += '<p class="sl-scan">This copy is a scan (a picture of the pages). Searchable text is being added.</p>';
+    h += '<div class="sl-latest"><a class="sl-btn" href="'+encodeURI(v0.file)+'" target="_blank" rel="noopener">Open newest PDF</a><span class="sl-date">'+esc(v0.how)+' '+fmt(v0.date)+'</span></div>';
+    if (d.official) h += '<a class="sl-off" href="'+esc(d.official)+'" target="_blank" rel="noopener">Where the government publishes it: '+esc(d.officialLabel)+' &rarr;</a>';
+    if (older.length) {
+      h += '<details><summary>History: '+older.length+' older version'+(older.length>1?'s':'')+'</summary><ol>';
+      older.forEach(function(v){ h += '<li><a href="'+encodeURI(v.file)+'" target="_blank" rel="noopener">'+fmt(v.date)+'</a> <span class="sl-date">('+esc(v.how)+')</span></li>'; });
+      h += '</ol></details>';
+    }
+    return h + '</article>';
+  }
+  function render(){
+    Array.prototype.forEach.call(tabs.children, function(b){ b.setAttribute("aria-selected", b.dataset.s===state.stream ? "true":"false"); });
+    var list = all.filter(function(d){
+      if (state.stream!=="all" && d.stream!==state.stream) return false;
+      if (state.kind && d.kind!==state.kind) return false;
+      if (state.q && (d.title+" "+d.desc+" "+d.kind).toLowerCase().indexOf(state.q)===-1) return false;
+      return true;
+    });
+    document.getElementById("sl-count").textContent = list.length+" document"+(list.length===1?"":"s");
+    var out = document.getElementById("sl-list");
+    if (!all.length) { out.innerHTML = '<div class="sl-empty"><p><strong>The library is being filled.</strong></p><p>We hold hundreds of government documents and their older versions. Each one is checked before it goes up. Check back soon.</p></div>'; return; }
+    if (!list.length) { out.innerHTML = '<div class="sl-empty"><p>Nothing matches that search. Try a shorter word, or pick "All streams".</p></div>'; return; }
+    var h = "";
+    KINDS.forEach(function(k){
+      var g = list.filter(function(d){ return d.kind===k; });
+      if (!g.length) return;
+      h += '<h3 class="sl-kind-h">'+esc(k)+' <small>('+g.length+')</small></h3><div class="sl-grid">'+g.map(card).join("")+'</div>';
+    });
+    out.innerHTML = h;
+  }
+  render();
+})();
+</script>
+</body>
+</html>
