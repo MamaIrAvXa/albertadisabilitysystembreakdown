@@ -9,6 +9,178 @@
    ─────────────────────────────────────────────────────────────── */
 const DAILY_NEWS = [
   {
+    date: "2026-12-20",
+    stream: "AISH / ADAP / CPP-D",
+    title: "Where Things Stand \u2014 December 20, 2026",
+    body: `## DEADLINE DECEMBER 31: THE RDSP FAMILY RULE
+Right now, a **parent, spouse or common-law partner, or a brother or sister 18 or older** can open an RDSP (Registered Disability Savings Plan) for an adult when:
+
+**the bank isn't sure that adult can sign a contract,** and
+
+**nobody is legally appointed to act for them.**
+
+That rule ends **Thursday, December 31, 2026.** A bill in Ottawa (C-43) would keep it going, but it hasn't passed, so don't wait on it. If this is you, **call your bank this week** and ask what their own cutoff is. A lot of offices close for the holidays.
+
+## NOTHING CHANGED FOR AISH, ADAP OR INCOME SUPPORT
+In what I could read tonight, there was no new law, rate or policy change. I couldn't open Alberta's lists of cabinet orders and ministerial orders tonight, so I checked the cabinet orders one at a time instead. I'll check those lists again tomorrow.
+
+## DATES COMING UP
+**Tuesday, December 22:** Income Support for January. CPP and OAS also pay that day.
+
+**Thursday, December 24 to Friday, January 1:** government offices are closed. They reopen **Monday, January 4.** If you need something from your local AISH or ADAP office this year, call before Christmas Eve.
+
+**Friday, January 1:** new rates start. Your January AISH or ADAP payment already came on Friday, December 18, at these rates.
+
+**AISH:** $1,979 a month
+
+**ADAP:** $1,775 a month
+
+**ADAP transition benefit:** $204 a month (only for people who were moved from AISH to ADAP)
+
+**Child benefit:** $306 for the first child, $120 for the second, $90 for the third, $61 for the fourth, $31 for each child after that
+
+**Monday, January 4:** the Budget 2027 survey closes.
+
+**Tuesday, January 5:** Manitoba children-in-care settlement claims close (see below).
+
+**Thursday, January 21:** next Canada Disability Benefit payment.
+
+## SOCIAL HOUSING RENT RULES CHANGE JANUARY 1
+A new rule (**AR 180/2026**) lets the Minister count income that isn't on line 15000 of your tax return when setting rent in social housing. I found no sign it's been used yet. If you live in community housing, **ask your housing provider in writing** how your income will be counted from January 1.
+
+## THE DATA BREACH
+The province says **about 350,000 people** may be affected, and that number could go up or down. Affected people will be contacted directly and offered credit monitoring. No government page says which programs' records were involved.
+
+The province says it won't call, text or email you asking for your SIN, banking information, passwords or a payment. **If someone does, hang up.** Look up the number yourself and call back. Updates: [alberta.ca/cybersecurity-incident](https://www.alberta.ca/cybersecurity-incident)
+
+## MANITOBA CHILDREN-IN-CARE SETTLEMENT
+If you were in Manitoba child and family services care between **January 1, 2005 and March 31, 2019**, claims close **Tuesday, January 5, 2027.** It's free to claim, and you don't need ID or a lawyer. AISH and ADAP don't count the payment as income. Call **1-844-947-7101**.
+
+Tonight's correction (the dead Energy Rebate link) is in Field Notes. Seniors, Kids and Families, and Veterans each have their own **Where Things Stand** post tonight.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-20",
+    stream: "Seniors Benefits CPP/CPPD",
+    title: "Where Things Stand for Seniors \u2014 December 20, 2026",
+    body: `## GOOD NEWS FOR JANUARY
+If you already get CPP, it goes up **2.7%** in January. That includes CPP disability and survivor's pensions. **OAS and GIS go up 0.4%.** You don't have to do anything. The first 2027 CPP and OAS payment is **Wednesday, January 27.**
+
+## DATES COMING UP
+**Tuesday, December 22:** CPP and OAS
+
+**Thursday, December 24 to Friday, January 1:** government offices are closed. They reopen **Monday, January 4.** If you need Alberta Supports, call before Christmas Eve.
+
+**Friday, January 1:** new lodge rules start (AR 180 and 181/2026)
+
+**Tuesday, January 5:** the regular Canada Groceries and Essentials Benefit payment
+
+**Monday, January 25:** first 2027 Alberta Seniors Benefit payment
+
+## THE JANUARY GROCERY TOP-UP
+Ottawa has proposed an **extra one-time grocery top-up** in early 2027, on top of the regular January 5 payment. It isn't law yet: Parliament still has to pass it, and the CRA hasn't posted a payment day. It would be based on your **2025 tax return**, so if you haven't filed your 2025 taxes, please get them in. I'm watching for it.
+
+## SHARP HOME REPAIRS: READ BEFORE YOU INITIAL
+If you sign a repair contract and are hoping for a SHARP (Seniors Home Adaptation and Repair Program) loan, you can cancel within 30 days if the loan is turned down. But the contract form has a line where **your initials give that right away.** You also lose it once any work or goods are accepted. **Don't initial the waiver, and don't let work start until your loan is approved.**
+
+## CPP APPEALS: WATCH THE CLOCK
+A recent tribunal decision is a reminder that you have **90 days to appeal** after a CPP reconsideration letter, and never more than 1 year. An appeal filed 16 months late was turned down on timing alone. **When that letter comes, write the date on it.**
+
+## THE DATA BREACH
+The province says it won't call, text or email you asking for your SIN, banking information, passwords or a payment. **If someone does, hang up.** Updates: [alberta.ca/cybersecurity-incident](https://www.alberta.ca/cybersecurity-incident)
+
+In what I could read tonight, nothing changed in Alberta seniors' benefit amounts, care charges, or this quarter's OAS, GIS and CPP amounts. I couldn't open Alberta's list of ministerial orders or the court decisions site tonight.
+
+The main update, Kids and Families, and Veterans each have their own post tonight.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-20",
+    stream: "Children / FSCD",
+    title: "Where Things Stand for Kids and Families \u2014 December 20, 2026",
+    body: `## NOTHING CHANGED IN WHAT I COULD READ TONIGHT
+No new law, regulation or policy change for FSCD, PDD or school supports. Alberta's online laws catalogue and its lists of cabinet and ministerial orders were down all night, so I checked the laws another way. Everything held.
+
+## FSCD RATES: ALL THE SAME
+**Mileage:** $0.12 a kilometre
+
+**Clothing and footwear:** $400 a year
+
+**Respite:** 240 hours a year
+
+**Parking:** $10 a day
+
+**Hotel:** $85 a day, plus up to $10 a day for your child's meals
+
+**Dental:** if your family has no dental plan, FSCD helps with your child's dental costs above $250 a year
+
+**Medical costs:** FSCD helps with medical costs above 2% of both parents' combined net income (line 23600 of the tax return)
+
+## BILL 33: STILL NOT IN FORCE
+Bill 33 received royal assent on **Thursday, December 3.** Its Education Act and Alberta Human Rights Act sections only start when they're proclaimed (officially switched on by cabinet), and no proclamation has been made.
+
+## TURNING 18? THE RDSP DEADLINE IS DECEMBER 31
+If your adult child's ability to sign a contract is in doubt and nobody is legally appointed to act for them, a parent can still open an RDSP (Registered Disability Savings Plan) for them until **Thursday, December 31, 2026.** After that, the family route ends unless Ottawa passes a bill to extend it, and it hasn't yet. **Call your bank this week.**
+
+## EMPLOYMENT INSURANCE APPEALS: THE LAST STEP IS DECEMBER 31
+Since April 1, new first-level EI (Employment Insurance) appeals have gone to the new **Employment Insurance Board of Appeal** instead of the Social Security Tribunal. On **Thursday, December 31**, the last part of that change takes effect, and EI appeals still open at the Social Security Tribunal move over to the Board. If you have one open, like one for the family caregiver benefit, the law doesn't ask you to do anything. You may just see a different name on your letters.
+
+## NEXT PAYMENTS
+**Wednesday, January 20, 2027:** Canada Child Benefit
+
+**Friday, February 26, 2027:** Alberta Child and Family Benefit
+
+Both depend on your tax return being filed.
+
+## THE DATA BREACH
+**About 350,000 people** may be affected. No government page says which programs' records were involved. If anyone contacts you about it asking for your SIN, banking information or passwords, **hang up and call back on a number you look up yourself.**
+
+The main update, Seniors, and Veterans each have their own post tonight.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-20",
+    stream: "Veterans",
+    title: "Where Things Stand for Veterans \u2014 December 20, 2026",
+    body: `## RCMP DISABILITY PENSIONS: A CHANGE STARTING JANUARY 1
+Starting **January 1, 2027**, the law says RCMP disability awards will be adjusted each year by the **Consumer Price Index** (the government's measure of how fast prices rise) only. Other disability pensions under the Pension Act, including CAF Veterans', keep the old rule: the higher of 2 results, one based on inflation and one based on wages.
+
+This is about the size of each yearly increase, **not a cut to what you get now.** In a year when wages rise faster than prices, an RCMP pensioner's increase could be smaller.
+
+## RETIRED FROM THE RCMP AND WORKED REDUCED HOURS?
+From **Tuesday, June 1, 2027**, new rules let retired and serving members who had reduced hours or job-shared between 1985 and 2027 pay in to top up their pension. For periods that are already over, you'll have **1 year from that date** to choose. It costs money and isn't open to everyone (for example, if you took a transfer value), so **ask the pension centre for your own numbers** before you decide.
+
+## PAYMENT DATES
+**Wednesday, December 23:** last VAC disability payment of 2026
+
+**Tuesday, December 29:** CAF pension deposit
+
+**Wednesday, January 27, 2027:** next CAF pension deposit
+
+**Thursday, January 28, 2027:** first VAC payment of 2027
+
+## ON AISH OR ADAP WITH A PARTNER'S PENSION?
+From January 1, the first **$1,224** of a partner's pension income is fully exempt, plus 25% of the rest. It was $1,200.
+
+## PRIVACY BREACH CLASS ACTION
+If you're part of the federal privacy breach class action over the 2020 attacks on CRA and other Government of Canada online accounts (Federal Court file T-982-20), claims must be in by **Wednesday, February 3, 2027.**
+
+In what I could read tonight, nothing else changed for Veterans. Alberta's lists of cabinet and ministerial orders wouldn't open tonight, and I didn't check Federal Court decisions.
+
+The main update, Seniors, and Kids and Families each have their own post tonight.
+
+## IF TONIGHT IS A HARD ONE
+If you're a Veteran or a family member, **VAC's Assistance Service is free and open 24/7 at 1-800-268-7708**.
+
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
     date: "2026-12-19",
     stream: "AISH / ADAP / CPP-D",
     title: "Where Things Stand \u2014 December 19, 2026",

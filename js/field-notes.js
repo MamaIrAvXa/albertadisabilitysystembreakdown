@@ -16,6 +16,15 @@ const FIELD_NOTES = [
     blurb: "The longer breakdowns — the reasoning and the receipts behind the headlines. Peer information, not legal advice.",
     items: [
       {
+        title: "Correction \u2014 the Alberta Energy Rebate link is dead (December 20, 2026)",
+        date: "2026-12-20",
+        streams: ["AISH / ADAP / CPP-D"],
+        body: `This is a fix to something I've posted before. It's not a new government change.
+
+## THE ALBERTA ENERGY REBATE LINK IS DEAD
+The rebate closed October 31, and its page now says "Page not found." If you saved that link from an earlier post, **it won't work anymore.**`
+      },
+      {
         title: "Keeping yourself safe in advocacy spaces (December 18, 2026)",
         date: "2026-12-18",
         streams: ["General Topics"],
