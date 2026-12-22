@@ -19,6 +19,8 @@ New December versions of 2 government guides went up on **Friday, December 18.**
 
 The documents have also changed one word: they now say you "apply for AISH," not "reapply." The rule itself didn't change.
 
+**To be clear: there's still no deadline to apply for AISH.** Nothing in any of these documents sets one.
+
 ## NEW NUMBER IN THE CLIENT GUIDE
 For a single person on ADAP, the cash benefit now reaches zero at **$45,600 a year** in net work earnings. It was $45,240. That's where the money stops, not where it starts to drop. For a single person, the benefit starts going down when you earn more than **$700 a month**.
 
@@ -27,7 +29,7 @@ For a single person on ADAP, the cash benefit now reaches zero at **$45,600 a ye
 
 **Thursday, December 24 to Friday, January 1:** government offices are closed. They reopen **Monday, January 4.** If you run out of food or need shelter while they're closed, the **Income Support Contact Centre is open 24 hours a day: 1-866-644-5135** (780-644-5135 in Edmonton).
 
-**Thursday, December 31:** the RDSP (Registered Disability Savings Plan) family rule ends. If the bank isn't sure an adult in your family can sign a contract, and nobody is legally acting for them, a **parent, spouse or common-law partner, or a brother or sister 18 or older** has until December 31 to open the plan. **Call your bank tomorrow** and ask for their cutoff.
+**Thursday, December 31:** the RDSP (Registered Disability Savings Plan) family rule ends. If the bank isn't sure an adult in your family can sign a contract, and nobody is legally acting for them, a **parent, spouse or common-law partner, or a brother or sister 18 or older** has until December 31 to open the plan. **Call your bank today** and ask for their cutoff.
 
 **Friday, January 1:** new rates start. Your January AISH or ADAP payment already came on Friday, December 18, at these rates.
 
@@ -57,7 +59,7 @@ The government posted appeals numbers for July to September 2026, the first full
 So appeals do work. If you get a decision you disagree with, **send your appeal in within 30 days**, and answer every letter from the Appeals Secretariat so yours doesn't get dropped.
 
 ## THE DATA BREACH
-The province updated its page today. **About 350,000 people** may be affected, and that could change. People who are affected will be told **by regular mail.** Still no government page says which programs' records were involved.
+The province updated its page on **Monday, December 21.** **About 350,000 people** may be affected, and that could change. People who are affected will be told **by regular mail.** Still no government page says which programs' records were involved.
 
 A call, text or email about the breach asking for your information isn't from the province. **Hang up, and look up the number yourself.** Updates: [alberta.ca/cybersecurity-incident](https://www.alberta.ca/cybersecurity-incident)
 
