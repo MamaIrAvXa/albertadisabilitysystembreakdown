@@ -354,7 +354,7 @@ So a client can be told their payment changed, can be given a figure by a worker
 
 TWO. THE PROGRESSIVE DEDUCTION RATE ABOVE THE EXEMPTION
 
-Alberta.ca publishes the ADAP single exemption as $700 a month and an annual ceiling of $45,240, and describes what happens in between as a deduction starting with less than a cent per dollar and increasing significantly.
+Alberta.ca publishes the ADAP single exemption as $700 a month and an annual ceiling of $45,240 (the government's December 2026 client guide now says $45,600), and describes what happens in between as a deduction starting with less than a cent per dollar and increasing significantly.
 
 That is a description, not a rate. A person earning above the exemption cannot calculate what they will be left with, because the taper itself has never been published.
 

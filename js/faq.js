@@ -442,7 +442,7 @@ If you are contacted, you can still say in writing what you can and cannot relia
 - **ADAP**, with one or more dependent children: **$1,100**
 - **A cohabiting partner** of an AISH or ADAP client: **$1,500**
 
-On AISH, anything above $350 comes off dollar for dollar. On ADAP, earnings above your threshold are deducted on a sliding scale, and you can earn up to **$45,240** a year and still receive some benefit — the government calls this the highest such limit in Canada.
+On AISH, anything above $350 comes off dollar for dollar. On ADAP, earnings above your threshold are deducted on a sliding scale, and you can earn up to **$45,600** a year and still receive some benefit — the government calls this the highest such limit in Canada. _(Updated December 21, 2026: this answer said $45,240 until the government's December 2026 client guide raised it to $45,600.)_
 
 Here is what is still missing, and we will not guess at it. The government describes the sliding scale as starting at less than a cent per dollar and increasing sharply as you approach $45,000 a year, but **it has never published the schedule**. So nobody — not us, not a worker reading off a screen — can tell you what your deduction will be at a given wage. The government's benefit estimator will give you a figure for your own situation; that is the closest thing to an answer that exists right now.
 

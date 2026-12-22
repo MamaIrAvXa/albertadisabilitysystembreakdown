@@ -16,6 +16,14 @@ const FIELD_NOTES = [
     blurb: "The longer breakdowns — the reasoning and the receipts behind the headlines. Peer information, not legal advice.",
     items: [
       {
+        title: "Correction \u2014 the ADAP earnings cut-off is now $45,600 (December 21, 2026)",
+        date: "2026-12-21",
+        streams: ["AISH / ADAP / CPP-D"],
+        body: `If you've seen me or my documents say that a single person on ADAP stops getting a cash benefit at **$45,240 a year** in work earnings, that number is out of date. The government's December client guide now says **$45,600.**
+
+This is a fix to an earlier number, not a new rule. Thank you for your patience while I keep everything current.`
+      },
+      {
         title: "Correction \u2014 the Alberta Energy Rebate link is dead (December 20, 2026)",
         date: "2026-12-20",
         streams: ["AISH / ADAP / CPP-D"],

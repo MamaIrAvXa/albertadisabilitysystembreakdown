@@ -9,6 +9,175 @@
    ─────────────────────────────────────────────────────────────── */
 const DAILY_NEWS = [
   {
+    date: "2026-12-21",
+    stream: "AISH / ADAP / CPP-D",
+    title: "Where Things Stand \u2014 December 21, 2026",
+    body: `## THE GOVERNMENT UPDATED 2 AISH AND ADAP GUIDES
+New December versions of 2 government guides went up on **Friday, December 18.** One is the guide staff use to decide applications. That one no longer says people moved to ADAP can apply for AISH _"at any time,"_ or that the government will cover one medical report.
+
+**That help is still there.** The government's ADAP page still says it _"is not time-limited,"_ and the policy manual and the client guide both still say one medical report is covered. The manual says to get approval first, so **ask your local AISH or ADAP office for approval in writing before you book the appointment.**
+
+The documents have also changed one word: they now say you "apply for AISH," not "reapply." The rule itself didn't change.
+
+## NEW NUMBER IN THE CLIENT GUIDE
+For a single person on ADAP, the cash benefit now reaches zero at **$45,600 a year** in net work earnings. It was $45,240. That's where the money stops, not where it starts to drop. For a single person, the benefit starts going down when you earn more than **$700 a month**.
+
+## DATES COMING UP
+**Tuesday, December 22:** Income Support for January. CPP and OAS also pay that day. (If Service Canada's website says your next payment is January 27, that's the one after this one.)
+
+**Thursday, December 24 to Friday, January 1:** government offices are closed. They reopen **Monday, January 4.** If you run out of food or need shelter while they're closed, the **Income Support Contact Centre is open 24 hours a day: 1-866-644-5135** (780-644-5135 in Edmonton).
+
+**Thursday, December 31:** the RDSP (Registered Disability Savings Plan) family rule ends. If the bank isn't sure an adult in your family can sign a contract, and nobody is legally acting for them, a **parent, spouse or common-law partner, or a brother or sister 18 or older** has until December 31 to open the plan. **Call your bank tomorrow** and ask for their cutoff.
+
+**Friday, January 1:** new rates start. Your January AISH or ADAP payment already came on Friday, December 18, at these rates.
+
+**AISH:** $1,979 a month
+
+**ADAP:** $1,775 a month
+
+**ADAP transition benefit:** $204 a month (only for people who were moved from AISH to ADAP)
+
+**Child benefit:** $306 for the first child, $120 for the second, $90 for the third, $61 for the fourth, $31 for each child after that
+
+**Monday, January 4:** the Budget 2027 survey closes.
+
+**Tuesday, January 5:** Canada Groceries and Essentials Benefit (the old GST credit). Manitoba children-in-care settlement claims close.
+
+**Thursday, January 21:** next Canada Disability Benefit payment.
+
+## APPEALS: THE NEW NUMBERS
+The government posted appeals numbers for July to September 2026, the first full 3 months after ADAP started.
+
+**541 AISH appeals were filed.** That's the most since early 2023.
+
+**Of the 175 decided, 38 changed the decision.** That's about 1 in 5.
+
+**Many others ended as "abandoned."**
+
+So appeals do work. If you get a decision you disagree with, **send your appeal in within 30 days**, and answer every letter from the Appeals Secretariat so yours doesn't get dropped.
+
+## THE DATA BREACH
+The province updated its page today. **About 350,000 people** may be affected, and that could change. People who are affected will be told **by regular mail.** Still no government page says which programs' records were involved.
+
+A call, text or email about the breach asking for your information isn't from the province. **Hang up, and look up the number yourself.** Updates: [alberta.ca/cybersecurity-incident](https://www.alberta.ca/cybersecurity-incident)
+
+## WHAT I COULDN'T CHECK TONIGHT
+Alberta's site for laws, cabinet orders and ministerial orders was down all night for maintenance. So this is "nothing else changed in what I could read tonight." I'll check those again tomorrow.
+
+Tonight's correction (the new $45,600 figure) is in Field Notes. Seniors, Kids and Families, and Veterans each have their own **Where Things Stand** post tonight.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-21",
+    stream: "Seniors Benefits CPP/CPPD",
+    title: "Where Things Stand for Seniors \u2014 December 21, 2026",
+    body: `## CPP AND OAS COME TOMORROW
+Your December CPP and OAS are on the federal payment calendar for **Tuesday, December 22.** If Service Canada's website shows January 27 as your "next payment," that's the one after this one.
+
+## OFFICES CLOSE THIS WEEK
+Alberta government offices that aren't urgent close **Thursday, December 24** and reopen **Monday, January 4.** If you need Alberta Supports before then, **call by Wednesday.**
+
+## JANUARY INCREASES
+In January, **CPP goes up 2.7%** and **OAS and GIS go up 0.4%.** You don't need to do anything. The first 2027 CPP and OAS payment is **Wednesday, January 27.** The first 2027 Alberta Seniors Benefit payment is **Monday, January 25.**
+
+## THE DATA BREACH
+The province says people who are affected will get a letter in the mail. It won't call, text or email you about it asking for your SIN, banking information or passwords. **If someone does, hang up.**
+
+## HAVE YOUR SAY
+The survey for Alberta's next budget is open until **Monday, January 4.**
+
+## STILL WAITING ON
+**The extra January grocery top-up.** It isn't law yet, and the CRA still hasn't posted a date. (The regular Canada Groceries and Essentials Benefit is still coming on Tuesday, January 5.) I'm watching for it.
+
+Nothing changed tonight in what I could read: Alberta seniors' benefit amounts, care charges, and this quarter's OAS, GIS and CPP amounts. Two Alberta government sites were down all evening, so I couldn't read Alberta's laws, new orders or the funding sheets tonight.
+
+The main update, Kids and Families, and Veterans each have their own post tonight.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-21",
+    stream: "Children / FSCD",
+    title: "Where Things Stand for Kids and Families \u2014 December 21, 2026",
+    body: `## NEW FOOD SAFETY RULES FOR CHILD CARE START JANUARY 1
+The government's pages say that from **January 1, 2027**, anyone who handles food, utensils or food equipment in a licensed child-care centre, volunteers included, comes under new food safety training rules. There's a **free yearly online course**, and programs have until **January 1, 2029** to meet the rules. It applies whether or not the program has a food handling permit.
+
+Also from January 1, food establishments, including child-care programs, have to **post their latest public health inspection report** where people can see it.
+
+**What you can do:** ask your child's program how they're getting ready, and look for the inspection report on the wall from January 1.
+
+## CHILD-CARE PROGRAMS ON PROBATION
+Alberta keeps a public list of child-care closures and probationary licences at [alberta.ca/childcare-public-notices](https://www.alberta.ca/childcare-public-notices). A program in St. Paul was put on a probationary licence today for problems with supervision and staff-to-child ratios. **Three programs are on probation right now.** Programs on probation have to tell every parent. If you're unsure about yours, check the list, or call **Childcare Connect at 1-844-644-5165**.
+
+## TWO KINDS OF APPEALS, SAME PANEL
+The government's own pages show that the **Citizen's Appeal Panel** hears both child-care licence appeals and FSCD appeals.
+
+**A child-care licence holder** who disagrees with a decision gets 3 options: alternative dispute resolution, an administrative review, or a formal appeal. They can use 2 of them at the same time. They have **30 days**.
+
+**A parent appealing an FSCD decision** gets 1 option: an appeal. They have **45 days**, and the page says _"No extension to appeal timelines are allowed."_ The panel can't review your child's diagnosis or the results of any assessments.
+
+That's how the government describes the two processes.
+
+## BILL 33: STILL NOT IN FORCE
+Bill 33 received royal assent on **Thursday, December 3.** Its Education Act and Alberta Human Rights Act sections only start when they're proclaimed (officially switched on by cabinet), and no proclamation has been made.
+
+## NEXT PAYMENTS
+**Tuesday, January 5, 2027:** Canada Groceries and Essentials Benefit (the old GST credit)
+
+**Wednesday, January 20, 2027:** Canada Child Benefit
+
+**Friday, February 26, 2027:** Alberta Child and Family Benefit
+
+## THE DATA BREACH
+**About 350,000 people** may be affected, and people who are affected will be told by regular mail. No government page says which programs' records were involved. If anyone calls, texts or emails about it asking for your information, **it isn't the province.**
+
+## WHAT I COULDN'T CHECK TONIGHT
+Alberta's site for laws and regulations was down all night for maintenance, so I couldn't re-check FSCD rates or the laws behind them. In what I could read tonight, nothing changed for FSCD or PDD.
+
+The main update, Seniors, and Veterans each have their own post tonight.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-21",
+    stream: "Veterans",
+    title: "Where Things Stand for Veterans \u2014 December 21, 2026",
+    body: `## PAYMENT DATES
+**Wednesday, December 23:** the last VAC disability payment of 2026
+
+**Tuesday, December 29:** CAF pension deposit
+
+**Wednesday, January 27, 2027:** next CAF pension deposit
+
+**Thursday, January 28, 2027:** first VAC payment of 2027
+
+Banks are busy over the holidays, so give it a day before you worry.
+
+## NOT HAPPY WITH YOUR APSC GRADE?
+The Veterans Review and Appeal Board says there's **no time limit** to ask for a review of an Additional Pain and Suffering Compensation (APSC) decision. **Free help is available from the Bureau of Pensions Advocates.** And if you're on AISH or ADAP, **APSC doesn't count as income** (the policy manual's income table lists it as fully exempt), so a higher grade means more money in your pocket each month.
+
+## STARTING JANUARY 1
+**RCMP disability pensions:** the law says they'll be adjusted each year by the Consumer Price Index (the government's measure of how fast prices rise) only. Other Pension Act disability pensions, including CAF Veterans', keep the higher of 2 results: one based on inflation and one based on wages.
+
+**On AISH or ADAP with a partner who gets a pension?** The first **$1,224 a month** of your partner's pension income is fully exempt, plus 25% of the rest. It was $1,200.
+
+## PRIVACY BREACH CLASS ACTION
+If you're part of the federal privacy breach class action over the 2020 attacks on CRA and other Government of Canada online accounts (Federal Court file T-982-20), claims must be in by **Wednesday, February 3, 2027.**
+
+In what I could read tonight, nothing else changed for Veterans. Alberta's site for cabinet orders, ministerial orders and the Gazette was down all night for maintenance, and I didn't check Federal Court decisions.
+
+The main update, Seniors, and Kids and Families each have their own post tonight.
+
+## IF TONIGHT IS A HARD ONE
+If you're a Veteran or a family member, **VAC's Assistance Service is free and open 24/7 at 1-800-268-7708**.
+
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
     date: "2026-12-20",
     stream: "AISH / ADAP / CPP-D",
     title: "Where Things Stand \u2014 December 20, 2026",
