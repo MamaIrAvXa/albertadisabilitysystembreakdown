@@ -9,6 +9,207 @@
    ─────────────────────────────────────────────────────────────── */
 const DAILY_NEWS = [
   {
+    date: "2026-12-22",
+    stream: "AISH / ADAP / CPP-D",
+    title: "Where Things Stand \u2014 December 22, 2026",
+    body: `## TOMORROW IS THE LAST DAY TO REACH AN OFFICE THIS YEAR
+Government offices close **Thursday, December 24** and reopen **Monday, January 4.** If you need your local AISH or ADAP office or Alberta Supports, **call or go in tomorrow, Wednesday, December 23.**
+
+If you run out of food or need shelter while they're closed, the **Income Support Contact Centre is open 24 hours a day: 1-866-644-5135** (780-644-5135 in Edmonton).
+
+## SOME GOVERNMENT WEBSITES ARE OFFLINE
+Some Alberta government websites and services are offline right now for security work after the data breach, and the government hasn't said which ones. The online AISH and ADAP application page and the emergency benefits page both opened when I checked tonight. **If something you need online is down, call instead.**
+
+## THE DATA BREACH: THE GOVERNMENT CHANGED ITS WORDING TODAY
+Yesterday I told you the province's page said people who are affected would be contacted by regular mail. That's what it said then. Today it doesn't say that anymore. It now says: _"If we confirm you are affected by the incident, the Government of Alberta will contact you directly."_ It doesn't say how.
+
+It also says the government won't call, text or email to ask for your SIN, banking information or passwords, or to ask you to pay anything. **If someone does, it's a scam.** Credit monitoring will be through **Equifax.** The page still doesn't say which programs' records were involved. Updates: [alberta.ca/cybersecurity-incident](https://www.alberta.ca/cybersecurity-incident)
+
+## A CHANGE IN THE APPLICATION GUIDES
+The 2 guides for the AISH and ADAP application (one for applicants, one for health professionals) used to say that people with a severe and profound developmental disability and IQ testing under 40 could send that testing _"instead of having a health professional complete the DIA Medical Report."_ **That line is gone from both guides.** I don't know if the practice changed or only the guides did.
+
+If you're applying for someone in this situation and you have that testing, **send it in anyway.** Ask your local AISH or ADAP office **in writing** whether it can replace the medical report before you pay for one.
+
+## OTTAWA RELEASED DRAFT TAX CHANGES (DRAFT, NOT LAW)
+Today the federal government released draft tax rules for comment. **It's a draft, not a bill and not law.** If it passes, starting with the 2027 tax year:
+
+**The Canada Caregiver Credit would become refundable.** That means you could get money back even if you owe no tax. For a spouse or adult relative who depends on you because of a disability, it's based on $9,001, which works out to about $1,260 a year, and it gets smaller once their income is over $21,136.
+
+**Flat amounts without adding up receipts:** $2,000 for a service dog, $500 for incontinence supplies, and $1,000 once for home accessibility work.
+
+**Tax returns would be due May 15** instead of April 30.
+
+Nothing changes for the return you file in 2027. We don't know yet how AISH, ADAP or Income Support would treat the credit. **Comments are open until Friday, January 29, 2027.**
+
+## A B.C. COURT RULING ON DISABILITY TAX CREDIT FEES
+CBC reported that a B.C. court ruled against Ottawa's **$100 cap** on what companies can charge to help with a Disability Tax Credit application. The cap was never in effect, so nothing changes today. Some companies charge a percentage of what you get. If you use one, **ask what the percentage is, in writing, before you sign.** You can always apply for free yourself.
+
+## DATES COMING UP
+**Wednesday, December 23:** last day to reach a government office before January 4.
+
+**Thursday, December 31:** the RDSP (Registered Disability Savings Plan) family rule ends. If the bank isn't sure an adult in your family can sign a contract, and nobody is legally acting for them, a **parent, spouse or common-law partner, or a brother or sister 18 or older** has until December 31 to open the plan. Banks close for the holidays, so **call yours tomorrow** and ask for their cutoff.
+
+**Friday, January 1:** new rates start. Your January AISH or ADAP payment already came on Friday, December 18, at these rates.
+
+**AISH:** $1,979 a month
+
+**ADAP:** $1,775 a month
+
+**ADAP transition benefit:** $204 a month (only for people who were moved from AISH to ADAP)
+
+**Child benefit:** $306 for the first child, $120 for the second, $90 for the third, $61 for the fourth, $31 for each child after that
+
+**Monday, January 4:** offices reopen. The Budget 2027 survey closes.
+
+**Tuesday, January 5:** Canada Groceries and Essentials Benefit (the old GST credit). Manitoba children-in-care settlement claims close.
+
+**Thursday, January 21:** Canada Disability Benefit
+
+**Wednesday, January 27:** CPP and OAS
+
+## WHAT I COULDN'T CHECK TONIGHT
+Alberta's site for laws, cabinet orders and ministerial orders was down for maintenance again, so I couldn't compare any Alberta law with its live version. This is "nothing else changed in what I could read tonight."
+
+Seniors, Kids and Families, and Veterans each have their own **Where Things Stand** post tonight.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-22",
+    stream: "Seniors Benefits CPP/CPPD",
+    title: "Where Things Stand for Seniors \u2014 December 22, 2026",
+    body: `## CPP AND OAS WERE PAID TODAY
+Your December CPP and OAS were on the federal calendar for today, **Tuesday, December 22.** The next payment is **Wednesday, January 27.**
+
+## TOMORROW IS THE LAST DAY TO REACH AN OFFICE
+Alberta government offices that aren't urgent close **Thursday, December 24** and reopen **Monday, January 4.** If you need Alberta Supports before then, **tomorrow's the last day.**
+
+## JANUARY INCREASES
+In January, **CPP goes up 2.7%** and **OAS and GIS go up 0.4%.** You don't need to do anything. The first 2027 Alberta Seniors Benefit payment is **Monday, January 25.**
+
+## CARING FOR A PARENT OR SPOUSE WITH A DISABILITY?
+Ottawa released draft rules today to make the **Canada Caregiver Credit refundable,** starting with the 2027 tax year. Refundable means you could get money back even if you owe no tax. The draft covers an infirm spouse, parent or grandparent who depends on you.
+
+The same draft would let you claim flat amounts without adding up receipts: **$1,000 once for home accessibility work** and **$500 for incontinence products.** It would also move tax day to **May 15,** and give you longer to dispute a tax assessment.
+
+**It's a proposal, not law yet.** Nothing changes for your 2026 return. Comments are open until **Friday, January 29.**
+
+## APPLYING FOR CPP DISABILITY? APPLY EARLY
+Two new appeal decisions are a reminder of the limit on back pay. CPP disability can only be backdated to **at most 15 months before the month you apply,** and payments start **4 months after** the month you're found to have become disabled. So waiting to apply can cost you months you'll never get back. The only exception is if you can show you were **unable to form or express the intention to apply.** **Don't wait.**
+
+## THE DATA BREACH: THE GOVERNMENT CHANGED ITS WORDING TODAY
+Yesterday I said affected people would get a letter in the mail. That's what the province's page said then. Today it doesn't say that anymore. It now says the government _"will contact you directly"_ if you're affected, and that it won't call, text or email asking for your SIN, banking information, passwords or a payment. If anyone offers you "credit protection" for the breach, **check [alberta.ca/cybersecurity-incident](https://www.alberta.ca/cybersecurity-incident) yourself first.**
+
+## HAVE YOUR SAY
+The survey for Alberta's next budget is open until **Monday, January 4.**
+
+## STILL WAITING ON
+**The extra January grocery top-up.** It isn't law yet, and the CRA still hasn't posted a date. (The regular Canada Groceries and Essentials Benefit is still coming on Tuesday, January 5.)
+
+Nothing changed tonight in Alberta seniors' benefit amounts, care charges, or this quarter's OAS, GIS and CPP amounts, in what I could read. Alberta's law website was down for a third night, so I couldn't re-read Alberta's laws, new orders or the lodge rules that start January 1.
+
+The main update, Kids and Families, and Veterans each have their own post tonight.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-22",
+    stream: "Children / FSCD",
+    title: "Where Things Stand for Kids and Families \u2014 December 22, 2026",
+    body: `## OTTAWA RELEASED THE DRAFT RULES FOR A REFUNDABLE CAREGIVER CREDIT (DRAFT, NOT LAW)
+Today the federal government released the draft legal text for making the Canada Caregiver Credit refundable. **It's a draft, not a bill and not law.** Comments are open until **Friday, January 29, 2027.**
+
+**Refundable** means you could get money back even if you owe no tax. That matters for a lot of families raising a disabled child on one income.
+
+What the draft says:
+
+**For a child under 18** who, because of a mental or physical infirmity, needs a lot more help with personal needs and care than other children the same age, the amount is a flat **$2,812**, with no income test.
+
+**At 18 and over,** it's based on **$9,001**, and it gets smaller once the young person's own income is over **$21,136.**
+
+**It would start with the 2027 tax year.** Nothing changes for the return you file in 2027.
+
+## THE SAME DRAFT WOULD MOVE TAX DAY
+Tax returns would be due **May 15** instead of April 30, starting with 2027 returns (filed in 2028). The draft also has flat amounts you could claim without keeping receipts: **$500 for incontinence products** and **$2,000 for a service dog.** All draft.
+
+## NEW NUMBERS ON GUARDIANSHIP
+The Office of the Public Guardian and Trustee posted its 2025-26 annual report this month. It says:
+
+**19,953 adult Albertans** had their decisions made by a court-appointed guardian or trustee.
+
+**16,039 of them had a private guardian or trustee,** usually a family member, not the public office.
+
+**A guardian's authority covers** health care, where to live, who to spend time with, social activities, education, employment and legal decisions that aren't about money.
+
+**The Public Trustee is the trustee for every child under a Permanent Guardianship Order** with Children and Family Services. It can also act for a child who gets more than $25,000 from a settlement, a life insurance policy or a will that names no trustee.
+
+If your child is turning 18, **look at supported decision-making and co-decision-making first.** Guardianship is the most restrictive option.
+
+## FOOD SAFETY IN CHILD CARE STARTS JANUARY 1
+The government's pages say that from **January 1**, anyone who handles food in a licensed child-care centre, volunteers included, comes under new food safety training rules, with a free yearly course and until **January 1, 2029** to complete it. From January 1, programs also have to **post their latest public health inspection report.** Ask your child's program how they're getting ready.
+
+## BILL 33: STILL NOT IN FORCE
+Bill 33 got royal assent on **Thursday, December 3,** but it isn't in force. Neither the Education Act suspension and expulsion changes nor the new Alberta Human Rights Act section has started.
+
+## THE DATA BREACH: THE GOVERNMENT CHANGED ITS WORDING TODAY
+Yesterday I told you the province's page said people who are affected would be told by regular mail. That's what it said then. Today it says only that the government _"will contact you directly."_ It won't call, text or email to ask for your SIN, banking information or passwords, or to ask you to pay anything. Credit monitoring will be through **Equifax.** Still no program named. Updates: [alberta.ca/cybersecurity-incident](https://www.alberta.ca/cybersecurity-incident)
+
+## NEXT PAYMENTS
+**Tuesday, January 5, 2027:** Canada Groceries and Essentials Benefit (the old GST credit)
+
+**Wednesday, January 20, 2027:** Canada Child Benefit
+
+**Friday, February 26, 2027:** Alberta Child and Family Benefit
+
+## WHAT I COULDN'T CHECK TONIGHT
+Alberta's site for laws and regulations was down for a second night, so I couldn't re-check FSCD rates or the laws behind them. The FSCD policy manual hasn't changed in 4 nights. In what I could read tonight, nothing changed for FSCD or PDD.
+
+The main update, Seniors, and Veterans each have their own post tonight.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-22",
+    stream: "Veterans",
+    title: "Where Things Stand for Veterans \u2014 December 22, 2026",
+    body: `## PAYMENT DATES
+**Tomorrow, Wednesday, December 23:** the last VAC disability payment of 2026
+
+**Tuesday, December 29:** CAF pension deposit
+
+**Wednesday, January 13, 2027:** last day to make changes for your January CAF pension
+
+**Wednesday, January 27, 2027:** next CAF pension deposit
+
+**Thursday, January 28, 2027:** first VAC payment of 2027
+
+Holiday banking can be slow, so give it a day before you worry.
+
+## ON THE INCOME REPLACEMENT BENEFIT?
+VAC's own page says you can earn **up to $20,000 a year** without it touching your IRB (Income Replacement Benefit). Past that, **each extra dollar cuts the benefit by a dollar.** At 65, the IRB becomes **70%** of what you got before 65, minus offsets. If you're on AISH or ADAP too, **ask your local AISH or ADAP office how your IRB is counted.**
+
+## DRAFT TAX CHANGES FROM OTTAWA
+Ottawa released draft tax rules today. They would make the **Canada Caregiver Credit refundable** and move tax day to **May 15,** starting with the 2027 tax year. Nothing in the draft changes how VAC benefits are taxed. **It's a draft, not law.**
+
+## THE DATA BREACH: THE GOVERNMENT CHANGED ITS WORDING TODAY
+The province's page no longer says affected people will be contacted by regular mail. It now says the government _"will contact you directly"_ if you're affected, and that it won't call, text or email asking for your SIN, banking information or passwords. Credit monitoring will be through **Equifax.** Updates: [alberta.ca/cybersecurity-incident](https://www.alberta.ca/cybersecurity-incident)
+
+## PRIVACY BREACH CLASS ACTION
+If you're part of the federal privacy breach class action over the 2020 attacks on CRA and other Government of Canada online accounts (Federal Court file T-982-20), claims must be in by **Wednesday, February 3, 2027.**
+
+In what I could read tonight, nothing else changed for Veterans. Alberta's site for cabinet orders, ministerial orders and the Gazette was down again for maintenance, and I didn't check Federal Court decisions.
+
+The main update, Seniors, and Kids and Families each have their own post tonight.
+
+## IF TONIGHT IS A HARD ONE
+If you're a Veteran or a family member, **VAC's Assistance Service is free and open 24/7 at 1-800-268-7708**.
+
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
     date: "2026-12-21",
     stream: "AISH / ADAP / CPP-D",
     title: "Where Things Stand \u2014 December 21, 2026",
