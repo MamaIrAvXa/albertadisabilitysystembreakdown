@@ -14,6 +14,59 @@
    ─────────────────────────────────────────────────────────────── */
 const EMAIL_LETTERS = [
   {
+    id: "income-report-pay-stubs",
+    title: "NEW \u2014 Monthly income report: send your pay stubs to your AISH or ADAP office",
+    blurb: "If you work while you're on AISH or ADAP, you have to report what you earn. This template lays out each pay stub the same way every month (pay period, hours, gross pay, deductions, net pay), so the office has everything it needs and nothing gets missed or guessed. Attach your pay stubs and fill in the blanks.",
+    to: "",
+    toHint: 'Send it to <b>your local AISH or ADAP office</b>. Each region has its own email address. You can find yours on the <a href="https://www.alberta.ca/contact-aish-and-adap" target="_blank" rel="noopener">Contact AISH and ADAP page \u2192</a>, or on letters the office has sent you.',
+    cc: "",
+    ccHint: "No copy needed.",
+    subject: "Income report - [Your full name] - File [your file number] - [Month Year]",
+    note: "Fill in everything in [brackets] and attach a photo or scan of every pay stub for the month. Copy the PAY STUB block once for each extra pay stub (if you're paid weekly you may have 4 or 5), and delete Pay Stub 2 if you only had one. Your file number goes to your AISH or ADAP office only: never post it in the group or send it to ADSB. Keep a copy of every report you send, with the date you sent it.",
+    released: "2026-12-23",
+    body:
+`Hello,
+
+Here is my income report for [Month Year]. My pay stubs are attached.
+
+Employer: [Employer name]
+
+PAY STUB 1
+- Pay period: [start date] to [end date]
+- Pay date: [date]
+- Hours: [hours]
+- Gross pay: $[amount]
+- Income tax: $[amount]
+- CPP: $[amount]
+- EI: $[amount]
+- Other deductions: $[amount] ([what they are])
+- Net pay: $[amount]
+
+PAY STUB 2
+- Pay period: [start date] to [end date]
+- Pay date: [date]
+- Hours: [hours]
+- Gross pay: $[amount]
+- Income tax: $[amount]
+- CPP: $[amount]
+- EI: $[amount]
+- Other deductions: $[amount] ([what they are])
+- Net pay: $[amount]
+
+(Copy the PAY STUB block for each extra pay stub. Delete Pay Stub 2 if you only had one.)
+
+TOTAL GROSS PAY FOR [MONTH]: $[amount]
+
+Changes this month: [None] OR [describe: new hours, raise, job ended, time off, other income]
+
+Please let me know if you need anything else.
+
+Thank you,
+[Your full name]
+File [your file number]
+[Your phone number]`
+  },
+  {
     id: "ai-automated-systems-mla",
     title: "NEW \u2014 AI and automated systems: ask your MLA who checks the result",
     blurb: "Government offices and doctors are starting to use AI and automated systems with our personal information: summarizing medical reports, writing visit notes, screening files. This letter asks your MLA to find out whether AI is used on AISH, ADAP and Income Support files, to push for a named person to check anything AI produces before it affects your benefits, health record, housing or job, and to back the standalone AI law Alberta's Information and Privacy Commissioner recommended.",
