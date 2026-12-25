@@ -16,6 +16,91 @@ const FIELD_NOTES = [
     blurb: "The longer breakdowns — the reasoning and the receipts behind the headlines. Peer information, not legal advice.",
     items: [
       {
+        title: "Waiting on your Christmas Bureau gift card? (December 25, 2026)",
+        date: "2026-12-25",
+        streams: ["AISH / ADAP / CPP-D", "Income Support", "Children / FSCD", "Seniors Benefits CPP/CPPD", "General Topics"],
+        body: `A lot of you have messaged me about this. **If you're waiting on your Christmas Bureau of Edmonton gift card, you're not alone.**
+
+Here's what the Christmas Bureau says on its website:
+
+**Paper grocery gift cards were all mailed between December 15 and 17.** Once they're mailed, they're in Canada Post's hands, and holiday mail is slow.
+
+**Email gift cards were all sent on December 17.** Check your spam or junk folder, and search your email for "Mailchimp".
+
+**If yours hasn't come,** contact their Intake Team at **780-414-7695** (Monday to Friday, 9 a.m. to 5 p.m.) or by email through [christmasbureau.ca](https://christmasbureau.ca/). If you've already contacted them, they ask that you don't send another email. They'll get back to you.
+
+## IF YOU'RE OUT OF FOOD IN THE MEANTIME, PLEASE DON'T WAIT
+**Call the Income Support Contact Centre at 1-866-644-5135,** any time, day or night, including Christmas Day. **AISH and ADAP clients can use this line too.**
+
+**Call or text 211** to find a food bank or community meal that's open near you.
+
+Hang in there.`
+      },
+      {
+        title: "Christmas doesn't have to look like the movies (December 24, 2026)",
+        date: "2026-12-24",
+        streams: ["General Topics", "AISH / ADAP / CPP-D", "Children / FSCD", "Seniors Benefits CPP/CPPD", "Veterans"],
+        body: `Here's what Christmas looks like in my house this year.
+
+**My kids are time blind,** so waiting until tomorrow morning doesn't mean much to them. We did presents this afternoon. No countdown, no hype, no pressure.
+
+**There was no wrapping paper either.** My kids don't like the ripping, or the feel of tape on their hands, so their gifts just came out of bags. They loved them just the same.
+
+**They don't eat ham or turkey,** so they picked their own dinner tonight. I've got a roast in the oven for me and the person who helps carry the load around here, and that means sandwiches for days.
+
+No big gathering, no fancy table, and it's a good Christmas.
+
+So if you're looking at your $60 gift card, or your quiet apartment, or your kids melting down in their pyjamas, and feeling like you're failing because it doesn't look like a Hallmark movie, please hear me:
+
+**You don't have to measure yourself against anyone else.**
+
+**There is no judgement here, not ever.**
+
+A good Christmas is the one that works for YOUR people. If that's a frozen pizza on the couch, a nap, a walk, a phone call, or just getting through the day, that counts. Not everyone has family to gather with, and that's okay too. **You're not alone tonight. You're part of this group.**
+
+Ours from 2 years ago was a little 3-foot tree with a very big angel. The needles got pretty thin, so it's retired now, and I haven't replaced it yet. We're doing Christmas without one this year, and it's still Christmas.
+
+Merry Christmas.
+
+If tonight is a hard one, call or text **988** any time. You don't have to wait for me.`
+      },
+      {
+        title: "Data breach: what's confirmed and what isn't (December 24, 2026)",
+        date: "2026-12-24",
+        streams: ["AISH / ADAP / CPP-D", "Income Support", "Seniors Benefits CPP/CPPD", "Children / FSCD", "Veterans"],
+        body: `A screenshot is going around saying ADAP, Income Support and Alberta Health Benefits records were found in the leaked files, with exact numbers of people affected. **Please read this before you panic.**
+
+That screenshot is an answer from an AI chatbot, and it's pulling from Reddit posts. As of tonight, I can't find any government statement or news report that confirms those numbers, or that names ADAP, AISH or Income Support records as being in the leak.
+
+## WHAT THE GOVERNMENT HAS CONFIRMED
+**The data was taken from a government training system** that had a mix of real records and fake test records. That's why nobody can say yet whose real information is in it.
+
+**It may include** names, dates of birth, addresses, Alberta health care numbers and SINs.
+
+**Up to about 350,000 people may be affected.** That number could change.
+
+**People who are affected will be contacted directly.**
+
+## WHAT WE DON'T KNOW YET
+**Which programs' records were in it.** That includes AISH, ADAP and Income Support. It hasn't been confirmed either way.
+
+## WHAT YOU CAN DO NOW, WITHOUT WAITING
+**Ask Equifax and TransUnion to put a fraud alert on your file.** That tells lenders to double-check it's really you before opening anything in your name.
+
+**Keep an eye on your bank account and your CRA account** for anything you don't recognize.
+
+**The government says it will NOT call, text or email you asking for your SIN, banking information, passwords or payment.** If anyone does, hang up or delete it, even if they sound official.
+
+More information: [alberta.ca/cybersecurity-incident](https://www.alberta.ca/cybersecurity-incident)
+
+I'll keep checking every night and let you know the moment anything is confirmed.
+
+## UPDATE
+The numbers in that screenshot trace back to **one person on X** who says he analyzed the leaked files himself. It still hasn't been confirmed by the government or any news outlet, and his account doesn't match what the government has said about where the data came from. Until there's confirmation, the steps in this post are still the best thing you can do.
+
+If tonight is a hard one, call or text **988** any time. You don't have to wait for me.`
+      },
+      {
         title: "Correction \u2014 the ADAP earnings cut-off is now $45,600 (December 21, 2026)",
         date: "2026-12-21",
         streams: ["AISH / ADAP / CPP-D"],

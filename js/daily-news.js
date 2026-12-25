@@ -9,6 +9,175 @@
    ─────────────────────────────────────────────────────────────── */
 const DAILY_NEWS = [
   {
+    date: "2026-12-24",
+    stream: "AISH / ADAP / CPP-D",
+    title: "Where Things Stand \u2014 December 24, 2026",
+    body: `## A CORRECTION TO OUR 2027 PAYMENT CALENDAR
+I need to fix something of ours. We made our [2027 Payment Calendar](/#payment-calendar) in the fall, before the governments posted their official dates. Now that they're out, **3 of our dates were wrong:**
+
+**AISH, ADAP and Income Support in March:** Wednesday, March 24 (we had Thursday, March 25)
+
+**CPP and Old Age Security in March:** Thursday, March 25 (we had Monday, March 29)
+
+**Canada Child Benefit in December 2027:** Monday, December 13 (we had Friday, December 10)
+
+The printable version also had 2 more mistakes:
+
+**The January AISH and ADAP payment** came on Friday, December 18, not December 22. (Income Support came December 22.)
+
+**The Alberta Seniors Benefit in March** is Tuesday, March 23, not March 24.
+
+If you printed the calendar, **please change those by hand.** The website and both PDFs (the print version and the night mode version) are now fixed. Every other date on it matches the official ones.
+
+## YOUR NEXT PAYMENT IS STILL JANUARY 26
+Your next AISH, ADAP and Income Support payment is still **Tuesday, January 26.** That's your February money, and it's **39 days** after the December 18 deposit on AISH and ADAP (**35 days** for Income Support).
+
+The government's payment table still says "2026" at the top, and the "January" label hasn't been fixed. I said I'd let you know, and it's still the same.
+
+## OFFICES ARE CLOSED
+Alberta Supports Centres are closed until **Monday, January 4.** If you run out of food, or need shelter or medication, call the **Income Support Contact Centre any time, day or night, even tomorrow: 1-866-644-5135** (780-644-5135 in Edmonton). **People on AISH and ADAP can use this line too.**
+
+## NASAL RINSE RECALL
+Health Canada has recalled **one lot of Rhinorinse by Rhinoclear, 1.5 L bag, lot LAC000000573,** because of bacteria. It was sold through pharmacies in Alberta.
+
+**The risk is higher** for people with a weakened immune system or lung disease, and for children, seniors and people who are pregnant.
+
+**If your bag has that lot number, don't use it.** Take it back to the pharmacy.
+
+**If you've used it** and have a fever or face pain that isn't going away or is getting worse, get medical help.
+
+## GROCERY BENEFIT
+The regular Canada Groceries and Essentials Benefit payment is on **Tuesday, January 5.** The law for the extra top-up (Bill C-42) got Royal Assent (final approval, so it's now law) on **Wednesday, December 16,** but the CRA still hasn't posted a date or amount for it. I'll share it as soon as they do.
+
+## RDSP: THURSDAY, DECEMBER 31
+The family route to open an RDSP (a Registered Disability Savings Plan) for an adult ends **Thursday, December 31.** Banks are closed tomorrow, so **call yours the first morning it's open** and ask for their cutoff.
+
+## DATA BREACH
+Still no word from the government on which programs' records were involved. Its page hasn't changed since **Tuesday, December 22.** Please keep being careful with screenshots that haven't been confirmed. Updates: [alberta.ca/cybersecurity-incident](https://www.alberta.ca/cybersecurity-incident)
+
+## WHAT I COULDN'T CHECK
+The province's law website was down again tonight, so I couldn't check Alberta's laws, including the social housing rules set to start January 1.
+
+Seniors, Kids and Families, and Veterans each have their own **Where Things Stand** post tonight.
+
+If tonight's a lonely one, you're not the only one up. You're part of this group, and we're here. Merry Christmas.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-24",
+    stream: "Seniors Benefits CPP/CPPD",
+    title: "Where Things Stand for Seniors \u2014 December 24, 2026",
+    body: `## OFFICES ARE CLOSED
+Alberta government offices that aren't urgent are closed from today and reopen **Monday, January 4.**
+
+If you're on AISH, ADAP or Income Support and run out of food, or need shelter or medication, call **1-866-644-5135** any time (780-644-5135 in Edmonton), even tomorrow.
+
+## JANUARY INCREASES
+**CPP goes up 2.7%** and **OAS and GIS go up 0.4%** in January. You don't need to do anything. The first federal payments of the new year are **Wednesday, January 27.**
+
+The first Alberta Seniors Benefit payment of 2027 is **Monday, January 25.**
+
+## A FIX TO OUR 2027 CALENDAR
+Our [2027 Payment Calendar](/#payment-calendar) was made before the official dates came out. In March 2027:
+
+**CPP and OAS** come Thursday, March 25 (not March 29)
+
+**The Alberta Seniors Benefit** comes Tuesday, March 23 (the printable version said March 24)
+
+Please change those by hand if you printed it. The website and the PDFs are fixed.
+
+## OAS CLAWBACK
+If your 2026 net income is over **$95,323,** the federal government starts taking back part of your OAS. It's called the **OAS recovery tax.**
+
+## GROCERY BENEFIT
+The regular grocery benefit payment is **Tuesday, January 5.** There's still no posted date for the extra top-up. I'll share it once the CRA does.
+
+## NASAL RINSE RECALL
+Health Canada has recalled **one lot of Rhinorinse by Rhinoclear, 1.5 L bag, lot LAC000000573,** because of bacteria. **Seniors and people with lung disease or a weakened immune system are at higher risk.** If your bag has that lot number, don't use it, and take it back to the pharmacy.
+
+## SOME WEBSITES ARE DOWN
+Some of the province's websites are down over the holidays, including the one that holds Alberta's laws and its open data site. If you're trying to look something up and it won't load, **it's not you.**
+
+Nothing changed tonight in Alberta seniors' benefit amounts, care charges, or this quarter's OAS, GIS and CPP amounts, in what I could read. I couldn't re-read the lodge rules that start January 1, so I won't share anything about lodge charges until I can.
+
+The main update, Kids and Families, and Veterans each have their own post tonight.
+
+Merry Christmas.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-24",
+    stream: "Children / FSCD",
+    title: "Where Things Stand for Kids and Families \u2014 December 24, 2026",
+    body: `## CANADA CHILD BENEFIT: STILL NOT LATE
+The Canada child benefit's own "Payment dates" page still only shows 2026 dates. **Your next payment is Wednesday, January 20, 2027.** It's listed on the CRA's general "Benefit payment dates" page.
+
+One fix from our own [2027 Payment Calendar](/#payment-calendar): **the Canada Child Benefit in December 2027 comes Monday, December 13,** not Friday, December 10. The main post has the other corrections.
+
+## ALBERTA CHILD AND FAMILY BENEFIT
+The next payment is **Friday, February 26.** That's more than 9 weeks away, so plan around it.
+
+## IF YOUR ADULT CHILD HAS A GUARDIANSHIP ORDER
+The government says a review of a guardianship order takes **about 6 months.** If the costs of a review would cause you hardship, there's a way to ask for help with them: a **"Hardship Application for Costs Against the Crown"** (asking the government to cover the costs). You'll find it at [alberta.ca/adult-guardianship-review](https://www.alberta.ca/adult-guardianship-review).
+
+## NASAL RINSE RECALL
+Health Canada has recalled **one lot of Rhinorinse by Rhinoclear, 1.5 L bag, lot LAC000000573,** because of bacteria. **Children are among the people at higher risk.** If your bag has that lot number, don't use it, and take it back to the pharmacy.
+
+## GROCERY BENEFIT
+The regular payment is **Tuesday, January 5.** The law for the extra top-up got Royal Assent (final approval) on **Wednesday, December 16,** but the CRA hasn't posted a date or amount for it yet.
+
+## OFFICES CLOSED
+Alberta Supports Centres are closed until **Monday, January 4.** For emergency help with food, shelter or medication, call **1-866-644-5135** any time (780-644-5135 in Edmonton), even tomorrow.
+
+The province's law website was down again tonight, so I couldn't check Alberta's laws or FSCD rates.
+
+The main update, Seniors, and Veterans each have their own post tonight.
+
+Whatever Christmas looks like in your house this year, it counts.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-24",
+    stream: "Veterans",
+    title: "Where Things Stand for Veterans \u2014 December 24, 2026",
+    body: `## CAF PENSION
+Your next CAF pension deposit is **Tuesday, December 29,** then **Wednesday, January 27.** If you need to change your address, direct deposit or tax deductions for January, the last day is **Wednesday, January 13.** CAF pensions go up **2.6%** for 2027.
+
+## VAC PAYMENTS
+Your next VAC disability payment lands **Thursday, January 28, 2027.**
+
+## HEALTH-RELATED TRAVEL CLAIMS
+VAC says you have **18 months from your medical appointment** to send in a health-related travel claim. If you've got old receipts in a drawer, check the dates.
+
+## ON AISH OR ADAP TOO?
+Your January payment already went out on **Friday, December 18,** so it has to stretch until **Tuesday, January 26.** Alberta Supports Centres are closed until **Monday, January 4.** If you run out of food or need shelter or medication, call **1-866-644-5135** any time, even tomorrow.
+
+## OUR CALENDAR
+If you use our [2027 Payment Calendar](/#payment-calendar), **CPP and OAS in March come Thursday, March 25,** not March 29. The main post has the other fixes.
+
+## STILL GOOD TO KNOW
+**The federal privacy breach class action** over the 2020 attacks on CRA and other Government of Canada online accounts (Federal Court file T-982-20): the deadline to file a claim is **Wednesday, February 3, 2027.**
+
+**VAC's 2027 rates** haven't been posted on its Rates page yet. I'll share the amounts as soon as they are.
+
+Nothing changed for Veterans tonight, in what I could read. The province's law website was down again.
+
+The main update, Seniors, and Kids and Families each have their own post tonight.
+
+Thank you for your service, and Merry Christmas to you and your families.
+
+## IF TONIGHT IS A HARD ONE
+If you're a Veteran or a family member, **VAC's Assistance Service is free and open 24/7 at 1-800-268-7708**.
+
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
     date: "2026-12-23",
     stream: "AISH / ADAP / CPP-D",
     title: "Where Things Stand \u2014 December 23, 2026",
