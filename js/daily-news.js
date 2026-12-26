@@ -9,6 +9,152 @@
    ─────────────────────────────────────────────────────────────── */
 const DAILY_NEWS = [
   {
+    date: "2026-12-25",
+    stream: "AISH / ADAP / CPP-D",
+    title: "Where Things Stand \u2014 December 25, 2026",
+    body: `A quiet Christmas. No government changed a rate, date or rule tonight, in what I could read.
+
+## OUR CALENDAR IS FIXED
+Last night I told you about 3 wrong dates on our [2027 payment calendar](/#payment-calendar). **The website and both printable versions are now fixed,** and tonight's check found all 7 columns match the official dates. If you printed it before, please fix those dates by hand.
+
+Your next AISH, ADAP and Income Support payment is still **Tuesday, January 26.** That's your February money. The government's own payment table still says "2026" at the top. Still not fixed.
+
+## WILL THE EXTRA GROCERY MONEY LOWER YOUR CHEQUE?
+**It shouldn't.** The AISH and ADAP policy manual lists the Canada Groceries and Essentials Benefit as _"Fully Exempt."_ The Income Support manual lists it too, under its old name, the GST credit. **"Fully exempt" means it doesn't come off your benefit at all.**
+
+Neither manual names the extra top-up separately, but it's paid as part of that same benefit.
+
+There's still no payment day for the top-up. The CRA hasn't posted one, and I'll share it as soon as they do.
+
+**You don't have to apply.**
+
+**It's based on your 2025 tax return,** so your 2025 taxes have to be filed. If they aren't, a free tax clinic can help.
+
+The regular grocery benefit payment is **Tuesday, January 5.**
+
+## IF THE POWER, PHONE OR BANK GOES DOWN
+The Canadian Centre for Cyber Security has a checklist for outages. Part of it is for people who rely on **medical devices, refrigerated medications, accessibility technology or home care.** It says to plan a backup for those ahead of time.
+
+It also suggests keeping some cash in small bills. If you can't put cash aside with 32 days still to go until your next payment, that's okay. The free parts help most:
+
+**Write your medications and key phone numbers on paper.**
+
+**Decide who you'd call** if your power, phone or home care went down.
+
+Checklist: [cyber.gc.ca/en/guidance/digital-disruption-checklist](https://cyber.gc.ca/en/guidance/digital-disruption-checklist)
+
+## RDSP: 6 DAYS LEFT
+The family route to open an RDSP (a Registered Disability Savings Plan) for an adult ends **Thursday, December 31.** **Call your bank the first morning it's open** and ask for their own cutoff.
+
+## OFFICES ARE CLOSED
+Alberta Supports Centres are closed until **Monday, January 4.** If you run out of food, or need shelter or medication, call the **Income Support Contact Centre any time, day or night: 1-866-644-5135** (780-644-5135 in Edmonton). **People on AISH and ADAP can use this line too.**
+
+## WHAT I COULDN'T CHECK
+The province's law website was down again tonight, so I couldn't check Alberta's laws, including the social housing rules set to start January 1.
+
+Seniors, Kids and Families, and Veterans each have their own **Where Things Stand** post tonight.
+
+I hope today was gentle with you, whatever it looked like. Merry Christmas.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-25",
+    stream: "Seniors Benefits CPP/CPPD",
+    title: "Where Things Stand for Seniors \u2014 December 25, 2026",
+    body: `## OFFICES ARE CLOSED
+Alberta government offices that aren't urgent are closed and reopen **Monday, January 4.**
+
+If you're on AISH, ADAP or Income Support and run out of food, or need shelter or medication, call **1-866-644-5135** any time (780-644-5135 in Edmonton).
+
+## JANUARY INCREASES
+**CPP goes up 2.7%** and **OAS and GIS go up 0.4%** in January. You don't need to do anything. The first federal pension payments of the new year are **Wednesday, January 27.**
+
+The first Alberta Seniors Benefit payment of 2027 is **Monday, January 25.**
+
+## GROCERY BENEFIT
+The regular grocery benefit payment is **Tuesday, January 5.** There's still no posted day for the extra top-up. It's based on your **2025 tax return,** so make sure those taxes are filed. I'll share the day once the CRA posts it.
+
+## STOPPED CPP CONTRIBUTIONS AT 65 BUT KEPT WORKING?
+A recent federal tribunal case is worth knowing about. A man stopped paying into CPP at 65 and kept working. The CRA didn't pass that on for 5 years, so CPP kept paying him a **"post-retirement benefit"** (a small top-up for people who keep paying into CPP after they start their pension). It was based on contributions he wasn't making. **The tribunal said he owed all of it back.**
+
+It's one decision, but if this sounds like you, **check your CPP statement.** If you see a new post-retirement benefit after you stopped contributing, **call Service Canada before it builds into a debt: 1-800-277-9914.**
+
+## WEBSITES
+**Alberta's open data site is back up,** and every seniors booklet and guide on it is the same as before. There's no new Special Needs Assistance funding sheet yet. The next one is expected around January 1.
+
+**The website that holds Alberta's laws is still down for maintenance.** If it won't load for you, it's not you.
+
+Nothing changed tonight in Alberta seniors' benefit amounts, care charges, or this quarter's OAS, GIS and CPP amounts, in what I could read. I couldn't re-read the lodge rules that start January 1, so I won't share anything about lodge charges until I can.
+
+The main update, Kids and Families, and Veterans each have their own post tonight.
+
+Merry Christmas.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-25",
+    stream: "Children / FSCD",
+    title: "Where Things Stand for Kids and Families \u2014 December 25, 2026",
+    body: `## CANADA CHILD BENEFIT
+Your next Canada Child Benefit payment is **Wednesday, January 20.** The CCB's own "Payment dates" page still only shows 2026 dates. The January 20 date is on the CRA's general "Benefit payment dates" page.
+
+## ALBERTA CHILD AND FAMILY BENEFIT
+The next payment is **Friday, February 26.** That's 2 months away, so plan around it.
+
+## GROCERY BENEFIT
+The regular grocery benefit payment is **Tuesday, January 5.** The AISH, ADAP and Income Support policy manuals list that benefit as **fully exempt,** so it shouldn't lower your cheque. There's still no payment day for the extra top-up. It's based on your **2025 tax return,** so make sure those taxes are filed.
+
+## IF YOUR CHILD RELIES ON A DEVICE, FRIDGE MEDS OR HOME CARE
+The Canadian Centre for Cyber Security's outage checklist says to **plan a backup** for anyone who relies on medical devices, refrigerated medications, accessibility technology or home care. **Writing your child's medications, doctors and emergency contacts on paper** costs nothing and helps a lot if the phone or power goes down.
+
+Checklist: [cyber.gc.ca/en/guidance/digital-disruption-checklist](https://cyber.gc.ca/en/guidance/digital-disruption-checklist)
+
+## RDSP: THURSDAY, DECEMBER 31
+If your child is an adult and the bank doubts they can sign, a **parent, spouse or common-law partner, or a brother or sister 18 or older** can open their RDSP (a Registered Disability Savings Plan) until **Thursday, December 31.** Call your bank the first morning it's open.
+
+## OFFICES CLOSED
+Alberta Supports Centres are closed until **Monday, January 4.** For emergency help with food, shelter or medication, call **1-866-644-5135** any time (780-644-5135 in Edmonton).
+
+The province's law website was down again tonight, so I couldn't check Alberta's laws or FSCD rates.
+
+The main update, Seniors, and Veterans each have their own post tonight.
+
+I hope your kids had a good day, in whatever way works for your family.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-25",
+    stream: "Veterans",
+    title: "Where Things Stand for Veterans \u2014 December 25, 2026",
+    body: `## CAF PENSION
+Your next CAF pension deposit is **Tuesday, December 29,** in 4 days. The one after that is **Wednesday, January 27.** If you need to change your address, direct deposit or tax deductions for January, the last day is **Wednesday, January 13.** CAF pensions go up **2.6%** for 2027.
+
+A small change to the CAF pension regulations will be published on **Wednesday, December 30.** It only swaps the word "Queen's" for "King's." **It doesn't change any amount or rule.**
+
+## VAC PAYMENTS
+Your next VAC disability payment lands **Thursday, January 28, 2027.** VAC's 2027 rates still aren't posted on its Rates page. I'll share them as soon as they are.
+
+## ON AISH OR ADAP TOO?
+Your January payment already went out on **Friday, December 18,** so it has to stretch until **Tuesday, January 26.** Alberta Supports Centres are closed until **Monday, January 4.** If you're in a jam before then, the 24/7 emergency line is **1-866-644-5135.**
+
+Nothing changed for Veterans tonight, in what I could read. The province's law website was down again.
+
+The main update, Seniors, and Kids and Families each have their own post tonight.
+
+Merry Christmas to you and your families. Thank you for your service.
+
+## IF TONIGHT IS A HARD ONE
+If you're a Veteran or a family member, **VAC's Assistance Service is free and open 24/7 at 1-800-268-7708**.
+
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
     date: "2026-12-24",
     stream: "AISH / ADAP / CPP-D",
     title: "Where Things Stand \u2014 December 24, 2026",
