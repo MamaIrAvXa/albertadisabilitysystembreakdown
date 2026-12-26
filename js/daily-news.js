@@ -628,7 +628,7 @@ Yesterday I said affected people would get a letter in the mail. That's what the
 The survey for Alberta's next budget is open until **Monday, January 4.**
 
 ## STILL WAITING ON
-**The extra January grocery top-up.** It isn't law yet, and the CRA still hasn't posted a date. (The regular Canada Groceries and Essentials Benefit is still coming on Tuesday, January 5.)
+**The extra January grocery top-up.** It's law now, but the CRA still hasn't posted a date. (The regular Canada Groceries and Essentials Benefit is still coming on Tuesday, January 5.) _(Corrected December 25, 2026: this post first said it wasn't law yet. It became law on Wednesday, December 16.)_
 
 Nothing changed tonight in Alberta seniors' benefit amounts, care charges, or this quarter's OAS, GIS and CPP amounts, in what I could read. Alberta's law website was down for a third night, so I couldn't re-read Alberta's laws, new orders or the lodge rules that start January 1.
 
@@ -815,7 +815,7 @@ The province says people who are affected will get a letter in the mail. It won'
 The survey for Alberta's next budget is open until **Monday, January 4.**
 
 ## STILL WAITING ON
-**The extra January grocery top-up.** It isn't law yet, and the CRA still hasn't posted a date. (The regular Canada Groceries and Essentials Benefit is still coming on Tuesday, January 5.) I'm watching for it.
+**The extra January grocery top-up.** It's law now, but the CRA still hasn't posted a date. (The regular Canada Groceries and Essentials Benefit is still coming on Tuesday, January 5.) I'm watching for it. _(Corrected December 25, 2026: this post first said it wasn't law yet. It became law on Wednesday, December 16.)_
 
 Nothing changed tonight in what I could read: Alberta seniors' benefit amounts, care charges, and this quarter's OAS, GIS and CPP amounts. Two Alberta government sites were down all evening, so I couldn't read Alberta's laws, new orders or the funding sheets tonight.
 
@@ -975,7 +975,7 @@ If you already get CPP, it goes up **2.7%** in January. That includes CPP disabi
 **Monday, January 25:** first 2027 Alberta Seniors Benefit payment
 
 ## THE JANUARY GROCERY TOP-UP
-Ottawa has proposed an **extra one-time grocery top-up** in early 2027, on top of the regular January 5 payment. It isn't law yet: Parliament still has to pass it, and the CRA hasn't posted a payment day. It would be based on your **2025 tax return**, so if you haven't filed your 2025 taxes, please get them in. I'm watching for it.
+There's an **extra one-time grocery top-up** coming in early 2027, on top of the regular January 5 payment. It's law now, but the CRA hasn't posted a payment day. It's based on your **2025 tax return**, so if you haven't filed your 2025 taxes, please get them in. I'm watching for it. _(Corrected December 25, 2026: this post first said it wasn't law yet. It became law on Wednesday, December 16.)_
 
 ## SHARP HOME REPAIRS: READ BEFORE YOU INITIAL
 If you sign a repair contract and are hoping for a SHARP (Seniors Home Adaptation and Repair Program) loan, you can cancel within 30 days if the loan is turned down. But the contract form has a line where **your initials give that right away.** You also lose it once any work or goods are accepted. **Don't initial the waiver, and don't let work start until your loan is approved.**
