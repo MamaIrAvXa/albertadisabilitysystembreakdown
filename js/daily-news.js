@@ -9,6 +9,159 @@
    ─────────────────────────────────────────────────────────────── */
 const DAILY_NEWS = [
   {
+    date: "2026-12-26",
+    stream: "AISH / ADAP / CPP-D",
+    title: "Where Things Stand \u2014 December 26, 2026",
+    body: `Nothing changed tonight in what I could read. **The bigger problem tonight is other websites getting it wrong.**
+
+## YES, AISH AND ADAP GO UP ON JANUARY 1
+A personal-finance website posted today that it _"could not find"_ a 2027 increase for AISH or ADAP, and it lists last year's amounts. **That's wrong.** The government's own policy manual shows the new rates starting January 1:
+
+**AISH:** $1,979 a month (was $1,940)
+
+**ADAP:** $1,775 a month (was $1,740)
+
+**Transition benefit:** $204 a month (was $200), for people who were moved from AISH to ADAP
+
+If a website tells you something different, **trust the government's manual and payment page over it.**
+
+## THE EXTRA GROCERY MONEY DOESN'T HAVE A DATE YET
+Some sites are saying the extra one-time grocery top-up lands January 5. **The CRA hasn't said that.** January 5 is the **REGULAR** Canada Groceries and Essentials Benefit payment (the old GST credit). Count on that one. **Don't plan around the extra amount until the CRA posts a day.** I'll tell you as soon as they do.
+
+## YOUR NEXT PAYMENT
+**Tuesday, January 26.** That's your February money. The money that came December 18 was January's. That's **31 days from today,** so please keep stretching what's left.
+
+## 5 DAYS LEFT: RDSP FAMILY RULE
+The temporary rule that lets a **parent, spouse or common-law partner, or a brother or sister (18 or older)** open an RDSP (Registered Disability Savings Plan) for an adult who can't sign the contract ends **Thursday, December 31.** If that's your family, **call your bank the first morning it's open, likely Tuesday, December 29,** and ask what their own cutoff is.
+
+Everyone else can still open an RDSP after December 31. This is only about that one family rule.
+
+## OFFICES CLOSED
+Non-urgent Alberta government offices are closed until January 1 and reopen **Monday, January 4.** If you run out of food, or need shelter or medication before then, call **1-866-644-5135** (780-644-5135 in Edmonton). It's open 24 hours, holidays too, and **people on AISH and ADAP can use it.**
+
+## BUDGET 2027 SURVEY
+Closes **Monday, January 4.** Search "Budget 2027 survey" on alberta.ca if you want your say.
+
+## THE DATA BREACH
+Still no program named on the government's page, so nobody can say yet whether AISH, ADAP or Income Support records were in it. The government says it won't call, text or email asking for your SIN, banking details or passwords. **If someone does, don't answer them.** Updates: [alberta.ca/cybersecurity-incident](https://www.alberta.ca/cybersecurity-incident)
+
+## ALBERTA'S LAW WEBSITE IS STILL DOWN
+If it won't load for you, it's not you. Until it's back, I can't check Alberta's laws against the live versions.
+
+Seniors, Kids and Families, and Veterans each have their own **Where Things Stand** post tonight.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-26",
+    stream: "Seniors Benefits CPP/CPPD",
+    title: "Where Things Stand for Seniors \u2014 December 26, 2026",
+    body: `Nothing changed tonight in Alberta seniors' benefit amounts, care charges, forms, or this quarter's OAS, GIS and CPP, in what I could read.
+
+## JANUARY INCREASES
+On **January 1,** **CPP goes up 2.7%,** and **OAS and GIS go up 0.4%.** You don't need to do anything. The government hasn't posted the new dollar amounts yet, so I won't guess them. You may see numbers on other websites. **Those are estimates, not official.**
+
+## JANUARY PAYMENT DATES
+**Alberta Seniors Benefit:** Monday, January 25
+
+**CPP and OAS:** Wednesday, January 27
+
+## GROCERY MONEY
+The regular Canada Groceries and Essentials Benefit (the old GST credit) is on the CRA's calendar for **Tuesday, January 5.** The CRA still hasn't posted a day for the extra one-time top-up. Some websites are saying January 5 for that too, but **that's a guess.** Don't plan around the extra amount until the CRA posts a day. I'll share it once they do.
+
+## LODGES
+New lodge rules start **January 1,** but the website that holds Alberta's laws is still down for maintenance, so I can't read them. I won't say anything about lodge charges until I can. **If you get a letter about a new charge, keep it, and ask the lodge to explain it in writing.**
+
+## OFFICES CLOSED
+Non-urgent Alberta government offices are closed until January 1 and reopen **Monday, January 4.** For CPP or OAS questions, **Service Canada is at 1-800-277-9914.** Agents answer weekdays, 8:30 am to 4:30 pm.
+
+The main update, Kids and Families, and Veterans each have their own post tonight.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-26",
+    stream: "Children / FSCD",
+    title: "Where Things Stand for Kids and Families \u2014 December 26, 2026",
+    body: `## IF YOUR TEEN IS HEADED TO COLLEGE, UNIVERSITY OR TRADE SCHOOL
+Alberta has a 67-page guide called the **Funding for Students with Disabilities Guide 2026-2027.** It was updated in October. It sets out the grants a student with a disability can get for post-secondary school:
+
+**Canada Student Grant for Students with Disabilities:** a fixed **$2,800** a school year. Full-time AND part-time students.
+
+**Canada Student Grant for Services and Equipment:** **$50 up to $20,000** a school year, for things like assistive technology, tutoring and note-taking.
+
+**Alberta Grant for Students with Disabilities:** **$50 up to $3,000** a school year. Full-time students only.
+
+Federal money is applied first.
+
+**The part to plan for:** the guide says a psychoeducational assessment (the testing that shows how someone learns) only counts as current if it was done **at age 18 or older, OR within the last 5 years.** For learning disabilities, it says **a doctor's diagnosis alone isn't enough.**
+
+**The good news is in the same guide:** the Services and Equipment grant can help pay for the assessment itself.
+
+**One more thing:** the guide doesn't mention FSCD, PDD, AISH or the Disability Tax Credit even once. So nobody is going to connect those dots for you. If your child is in high school now, **start asking about this early.**
+
+## 5 DAYS LEFT: RDSP FAMILY RULE
+If your adult child can't sign an RDSP (Registered Disability Savings Plan) contract and doesn't have a guardian or anyone else legally acting for them, a parent can still open one for them until **Thursday, December 31.** **Call your bank the first morning it's open, likely Tuesday, December 29.** Parents can still open RDSPs for kids under 18 after that date.
+
+## CHILD BENEFIT DATES
+**Canada Child Benefit: Wednesday, January 20.** The CRA's own Canada Child Benefit page still only shows dates that have already passed. The January 20 date is on the CRA's general "Benefit payment dates" page.
+
+**Alberta Child and Family Benefit: Friday, February 26.** There are only 4 payments in all of 2027 (February 26, May 27, August 27 and November 26), so please plan for a long gap.
+
+## BILL 33
+**Bill 33 is now law.** It got Royal Assent on **Thursday, December 3.** But the parts that change school suspensions and expulsions, and the new Alberta Human Rights Act section, don't start until the government **proclaims** them (officially switches them on). They haven't been proclaimed yet.
+
+## CHILD CARE FOOD SAFETY, JANUARY 1
+From **January 1,** licensed child-care centres have to **post their public health inspection report** where parents can see it. You can look for it at drop-off.
+
+## OFFICES CLOSED UNTIL JANUARY 4
+That includes FSCD. If you're out of food, shelter or medication, call **1-866-644-5135** any time.
+
+The main update, Seniors, and Veterans each have their own post tonight.
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
+    date: "2026-12-26",
+    stream: "Veterans",
+    title: "Where Things Stand for Veterans \u2014 December 26, 2026",
+    body: `Another quiet holiday night. No VAC rate, payment date or income rule changed in anything I could read.
+
+## PAYMENT DATES
+**CAF pension:** Tuesday, December 29, then Wednesday, January 27
+
+**Last day to change your address, direct deposit or tax deductions for your January CAF pension:** Wednesday, January 13
+
+**First VAC disability payment of 2027:** Thursday, January 28
+
+## CAF PENSION RAISE
+The government's pension calendar says the CAF pension goes up **2.6%** for 2027. You don't need to do anything.
+
+## VAC'S 2027 RATES
+Not posted yet. VAC's rates page still shows the 2026 amounts. I'll share the new ones once VAC puts them up.
+
+## SMALL WORDING CHANGE, DECEMBER 30
+A change to the CAF pension regulations will be published **Wednesday, December 30.** It swaps "Queen's" for "King's." **It doesn't change any amount or rule.**
+
+## CLASS ACTION DEADLINE: FEBRUARY 3, 2027
+This is the settlement over the 2020 attacks on Government of Canada online accounts, like CRA accounts (Federal Court file T-982-20). **It's not only for Veterans.** Claims must be in by **Wednesday, February 3, 2027.** Look for the official claim information through the Government of Canada, and **don't click claim links in texts or emails.**
+
+## ON AISH OR ADAP TOO?
+Your January payment already went out **Friday, December 18,** so it has to stretch to **Tuesday, January 26.** Alberta offices reopen January 4. If you're in a jam before then, the 24/7 line is **1-866-644-5135.**
+
+**If your partner gets a pension and you're on AISH or ADAP:** from January 1, the first **$1,224** a month of a partner's pension is fully exempt, and **25% of the rest** is exempt.
+
+The main update, Seniors, and Kids and Families each have their own post tonight.
+
+## IF TONIGHT IS A HARD ONE
+If you're a Veteran or a family member and need someone to talk to, **VAC's Assistance Service is free and open 24/7 at 1-800-268-7708**.
+
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.`
+  },
+  {
     date: "2026-12-25",
     stream: "AISH / ADAP / CPP-D",
     title: "Where Things Stand \u2014 December 25, 2026",
@@ -628,7 +781,7 @@ Yesterday I said affected people would get a letter in the mail. That's what the
 The survey for Alberta's next budget is open until **Monday, January 4.**
 
 ## STILL WAITING ON
-**The extra January grocery top-up.** It's law now, but the CRA still hasn't posted a date. (The regular Canada Groceries and Essentials Benefit is still coming on Tuesday, January 5.) _(Corrected December 25, 2026: this post first said it wasn't law yet. It became law on Wednesday, December 16.)_
+**The extra January grocery top-up.** It isn't law yet, and the CRA still hasn't posted a date. (The regular Canada Groceries and Essentials Benefit is still coming on Tuesday, January 5.)
 
 Nothing changed tonight in Alberta seniors' benefit amounts, care charges, or this quarter's OAS, GIS and CPP amounts, in what I could read. Alberta's law website was down for a third night, so I couldn't re-read Alberta's laws, new orders or the lodge rules that start January 1.
 
@@ -815,7 +968,7 @@ The province says people who are affected will get a letter in the mail. It won'
 The survey for Alberta's next budget is open until **Monday, January 4.**
 
 ## STILL WAITING ON
-**The extra January grocery top-up.** It's law now, but the CRA still hasn't posted a date. (The regular Canada Groceries and Essentials Benefit is still coming on Tuesday, January 5.) I'm watching for it. _(Corrected December 25, 2026: this post first said it wasn't law yet. It became law on Wednesday, December 16.)_
+**The extra January grocery top-up.** It isn't law yet, and the CRA still hasn't posted a date. (The regular Canada Groceries and Essentials Benefit is still coming on Tuesday, January 5.) I'm watching for it.
 
 Nothing changed tonight in what I could read: Alberta seniors' benefit amounts, care charges, and this quarter's OAS, GIS and CPP amounts. Two Alberta government sites were down all evening, so I couldn't read Alberta's laws, new orders or the funding sheets tonight.
 
@@ -975,7 +1128,7 @@ If you already get CPP, it goes up **2.7%** in January. That includes CPP disabi
 **Monday, January 25:** first 2027 Alberta Seniors Benefit payment
 
 ## THE JANUARY GROCERY TOP-UP
-There's an **extra one-time grocery top-up** coming in early 2027, on top of the regular January 5 payment. It's law now, but the CRA hasn't posted a payment day. It's based on your **2025 tax return**, so if you haven't filed your 2025 taxes, please get them in. I'm watching for it. _(Corrected December 25, 2026: this post first said it wasn't law yet. It became law on Wednesday, December 16.)_
+Ottawa has proposed an **extra one-time grocery top-up** in early 2027, on top of the regular January 5 payment. It isn't law yet: Parliament still has to pass it, and the CRA hasn't posted a payment day. It would be based on your **2025 tax return**, so if you haven't filed your 2025 taxes, please get them in. I'm watching for it.
 
 ## SHARP HOME REPAIRS: READ BEFORE YOU INITIAL
 If you sign a repair contract and are hoping for a SHARP (Seniors Home Adaptation and Repair Program) loan, you can cancel within 30 days if the loan is turned down. But the contract form has a line where **your initials give that right away.** You also lose it once any work or goods are accepted. **Don't initial the waiver, and don't let work start until your loan is approved.**
