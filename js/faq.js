@@ -20,32 +20,62 @@ const FAQ = [
       },
       {
         q: `If I was moved to ADAP, should my payment be different right now?`,
-        a: `No — not right now. If you were moved, a $200-a-month transition top-up fills the gap, so your total should stay the same through to December 31, 2027.
+        a: `No — not right now. If you were moved, a monthly transition top-up fills the gap, so your total should match AISH through to December 31, 2027. The top-up is **$200 a month** until December 31, 2026, and **$204 a month** from January 1, 2027, because the AISH and ADAP rates both go up that day.
 
-Be careful with the date here, because a wrong one is circulating. The drop arrives with the **January 2028** payment, not January 2027. If someone has told you your money falls next winter, they are a year out.
+Be careful with the date here, because a wrong one is circulating. The drop arrives with the **January 2028** payment, not January 2027. If someone has told you your money falls this winter, they are a year out.
 
-One timing detail so you are watching the right deposit: AISH and ADAP pay **4 business days before the first of the month**. So the January 2028 payment is the one that lands in the last days of December 2027 — that is the deposit where the top-up stops, not a January one.
+One timing detail so you are watching the right deposit: AISH and ADAP usually pay **4 business days before the first of the month**, and the payment for January can come earlier than that. The January 2027 payment was dated **December 18, 2026**. The last date on the government's 2027 list is **December 22, 2027**. The table labels it "December," but by the 4-business-day rule it looks like the payment for January 2028. The government has not cleared that up. So December 22, 2027 is the deposit to check for the top-up stopping, not one in January.
 
-There is one wrinkle at the other end worth checking. The government's own two sources do not quite line up: the ADAP page says clients who moved in July 2026 receive the top-up, while the policy manual dates the benefit "from August 2026 to December 2027." If you moved in July and your July deposit looked light, that is worth a written question — do not assume it was correct.
+There is one wrinkle at the other end worth checking. The government's own two sources do not quite line up: the ADAP page says clients who moved in July 2026 receive the top-up, while the policy manual says the benefit is available "from August 2026 to December 2027." If you moved in July and your July deposit looked light, that is worth a written question — do not assume it was correct.
 
-Brand-new applicants — people who were never on AISH and apply for the first time after the switch — start at the lower amount with no top-up. If your money *did* change and you were moved, that is worth a written question to the program; it should not have. _(top-up and its December 31, 2027 end date confirmed against the ADAP page and fact sheet; the August 2026 start and the payment window per the DIA Policy Manual, Transition Benefit; payment timing per the government's AISH and ADAP payment details page, September 2026)_`
+Brand-new applicants — people who were never on AISH and apply for the first time after the switch — start at the lower amount with no top-up. If your money *did* change and you were moved, that is worth a written question to the program; it should not have. _(top-up amounts and the December 31, 2027 end date per the Alberta Disability Assistance Program page and the DIA Policy Manual, Transition Benefit; payment timing per the government's payment dates page and holiday closure page; the point about which month December 22, 2027 pays for is our reading; all read December 27, 2026)_`
       },
       {
-        q: `If I stay on AISH but choose to move to ADAP later, do I keep the $200 transition top-up?`,
-        a: `Yes — good news, and this is confirmed straight from the government's own policy manual. If you were on AISH (or approved for AISH) before July 2, 2026, you can move to ADAP later and you are **not** treated like a brand-new applicant — you keep the $200 top-up through to December 2027. The manual spells out two bonuses worth knowing:
+        q: `If I stay on AISH but choose to move to ADAP later, do I keep the transition top-up?`,
+        a: `Yes — good news, and this is confirmed straight from the government's own policy manual. If you were on AISH (or approved for AISH) before July 2, 2026, you can move to ADAP later and you are **not** treated like a brand-new applicant. You get the top-up through to December 2027. It is **$200 a month** until December 31, 2026, and **$204 a month** from January 1, 2027. Two things worth knowing:
 
 - If you and your partner both get AISH or ADAP, the reduced couples rate that was applied to the base living allowance from August has been reversed. See the couples answer in the Money section below.
 - The usual $5,000 non-exempt asset limit that applies to most personal benefits is **waived** for the transition benefit — you can hold more than $5,000 and still receive it.
 
 Two limits in the same policy that nobody mentions out loud. If you receive the **modified** living allowance — the reduced rate for people living in a facility — you are not eligible for the transition benefit. And if you come off ADAP and are approved again later, the top-up does **not** come back. So if you are thinking about a change that might interrupt your eligibility, ask in writing what it does to your top-up before you do it.
 
-As a general habit with any benefit, ask the program to note your top-up in writing. If your own deposit does not match, ask for a written breakdown rather than assuming. _(all four points confirmed against the DIA Policy Manual, Transition Benefits, August 2026)_`
+As a general habit with any benefit, ask the program to note your top-up in writing. If your own deposit does not match, ask for a written breakdown rather than assuming. _(DIA Policy Manual, Transition Benefit and Living Allowance, read December 27, 2026)_`
       }
     ]
   },
   {
     cat: "Money — living allowance, transition benefit, rebates, clawbacks",
     items: [
+      {
+        q: `How much do AISH and ADAP go up in January 2027?`,
+        a: `By 2 percent. The program adjusts its rates every January 1, and on December 18, 2026 it published the new amounts. From **January 1, 2027**, the monthly maximums are:
+
+- **AISH living allowance:** $1,979 (was $1,940)
+- **ADAP living allowance:** $1,775 (was $1,740)
+- **Transition top-up**, if you were moved from AISH to ADAP: $204 (was $200), until December 31, 2027
+- **Personal allowance**, if you live in a facility: $381 (was $373)
+- **Child benefit:** $306, $120, $90 and $61 for the first four children, and $31 for each one after that
+
+If you were moved to ADAP, $1,775 plus $204 comes to $1,979, the same as AISH. If you and your partner are both on AISH or ADAP, you each get your own full maximum, minus any income that counts.
+
+**If a website says there is no 2027 increase, it is wrong.** At least one page published in late December says that. The government's policy manual and its own ADAP page show the new rates.
+
+**What did not go up:** the amount you can earn from work before it affects your benefits. That is still $350 on AISH, $700 on ADAP, $1,100 on ADAP with children, and $1,500 for a partner who works. The Canada Disability Benefit is federal and changes every July.
+
+**When you will see it:** the government calls the December 18, 2026 deposit the January 2027 payment, so it should be the first one at the new rates, but we have not seen the government say so. Check that statement. If it shows the old amount, ask your local office in writing when the difference will be paid. The next payment is **January 26, 2027**. _(policy update DIA-Program-2026-012, December 18, 2026; DIA Policy Manual, "Living Allowance," "Modified Living Allowance," "Child Benefit" and "Transition Benefit"; AISH and ADAP Financial Benefits Summary, effective January 1, 2027; Alberta Disability Assistance Program page; payment dates and holiday closure pages; all read December 27, 2026)_`
+      },
+      {
+        q: `When is my next AISH or ADAP payment? I got paid on December 18.`,
+        a: `**Tuesday, January 26, 2027.** The deposit you got on December 18 was your January payment. It came early because of the holidays, so it has to last 39 days. Do not expect a separate payment at the start of January.
+
+If you are on Income Support, your January payment was dated December 22, and your next one is January 26 too.
+
+The government's payment-dates page is confusing right now. It still has a 2026 heading, it labels January 26 as "January," and the "days between payments" beside it are wrong. By its own rule, 4 business days before the first of the month, January 26 looks like the payment **for February**. That is our reading. The government has not cleared it up.
+
+**The 2027 dates it lists:** January 26, February 23, March 24, April 27, May 26, June 25, July 27, August 26, September 24, October 26, November 25 and December 22.
+
+**If you run out before January 26:** call the 24-hour Income Support Contact Centre at **1-866-644-5135** (780-644-5135 in Edmonton). It covers emergency food, shelter, clothing and transportation for people on AISH, ADAP and Income Support. Write down the date, who you spoke to, and what they said. _(alberta.ca AISH, ADAP and Income Support payment dates page and holiday closure page, read December 27, 2026)_`
+      },
       {
         q: `Does the October 1 change help single people, or couples where only one partner is on AISH or ADAP?`,
         a: `No. The order does one thing: it removes the 88 percent rate for couples where **both** partners are on AISH or ADAP, and says the difference is owed for the months it was paid.
@@ -66,39 +96,35 @@ What the regulation does not give is a date. So we made a request letter you can
 
 If you would rather wait and see, that is a fair choice. Keep your payment statements from August on either way. _(section 20(1.1) of the AISH General Regulation, added by Alberta Regulation 244/2026, October 1, 2026)_
 
-**Update, October 11, 2026:** the government has now said something about timing. In a news release on **October 6, 2026**, it said affected couples "will be repaid the full difference, back to August 2026," that **no action is required**, and that payments are **expected before the end of 2026**. That is the government's own statement of what it intends, and it has not given a payment day, a method, or a total. It also has not said whether anything can be taken out of the repayment first, so the notice-before-deductions question in our request letter still stands.
+**Update, October 11, 2026:** the government has now said something about timing. In a news release on **October 6, 2026**, it said affected couples will receive retroactive payments "fully reimbursing the difference back to the August 2026 period of assistance," that "no action is required," and that clients "will receive their retroactive payment before the end of the year." That is the government's own statement of what it intends, and it has not given a payment day, a method, or a total. It also has not said whether anything can be taken out of the repayment first, so the notice-before-deductions question in our request letter still stands.
 
-You still do not have to apply, and the request letter is still a fair way to keep a dated record. Keep your payment statements from August on, and check your deposits dated October 27, November 25 and December 18, 2026 (the AISH and ADAP date; it was December 22 until the government moved it on November 24), and the ones after, to see which amount you are being paid. _(news release "Stronger supports for Albertans with disabilities," October 6, 2026)_
+You still do not have to apply, and the request letter is still a fair way to keep a dated record. Keep your payment statements from August on, and check your deposits dated October 27, November 25 and December 18, 2026, and the ones after, to see which amount you are being paid. _(news release "Stronger supports for Albertans with disabilities," October 6, 2026, re-read December 27, 2026)_
 
 Where the worry about deductions comes from: the government's general page on underpayments says AISH and ADAP "pays the full amount of an underpayment," and also says money from an underpayment "may be used to pay debts you have to the Alberta government." That page says nothing specific about the couples repayment. But the regulation that orders the repayment says the same thing in law. Section 20(2) says a director "may deduct from the outstanding amount" any benefit you have to repay and "a debt due to the Government." So a deduction is allowed. It is not automatic, and the government has not said it will be done to the couples repayment.
 
 Two things follow from that. A decision to deduct under section 20(2) is on the short list of decisions that **cannot be appealed**, so the time to raise it is before the money is paid, not after. The underpayment itself is different: if you think the amount you were repaid is wrong, that decision can be appealed, in writing, within 30 days of the date you receive notice of it. That is why our request letter asks for notice in writing before anything is deducted. If you have an overpayment or a debt on file, ask in writing now whether any of it will come out of your repayment, and how much. _(AR 96/2026, section 20(1), (1.1) and (2), and AR 89/2007, section 6(i), both read at the Alberta King's Printer November 15, 2026; AISH Act, section 10.1(1); Alberta "AISH and ADAP overpayments and underpayments" page, read November 15, 2026)_`
       },
       {
-        q: `Does the $100 Alberta energy rebate count against my AISH or ADAP, and do I have to apply?`,
-        a: `The rebate was **$100 per eligible person**, and the government's page says rebates "were non-taxable and will not affect other government benefits." That is the government's own statement, which we have not seen tested, so check your next statement and tell us if anything looks off.
+        q: `Does the $100 Alberta energy rebate count against my AISH or ADAP, and can I still get it?`,
+        a: `**It does not count against you.** The program put this in writing. Policy update **DIA-Program-2026-008** says the $100 rebate is not considered income on AISH or ADAP, and a Ministerial Order exempts it as an asset, including anything you bought with it. The policy manual lists the rebate as "Fully Exempt."
 
-**Did you have to apply?** If you were already on AISH (including if you were moved to ADAP), Income Support or the Alberta Seniors Benefit, you were enrolled automatically and there was nothing to do. If you came onto one of those programs **after July 1, 2026**, you had to apply yourself through the province's portal.
+**It is closed.** The deadline to apply was extended once, to **October 31, 2026**. When we last read the government's rebate page, on December 13, it said no payments would be issued after **November 30, 2026**. The page has since been taken down.
 
-**The application period is closed.** It was extended once, and ended on **October 31, 2026**. The government's rebate page now says the rebate "closed October 31, 2026" and names no later date. If you came onto a program after July 1 and never applied, we have found nothing that says a late application will be accepted. You can still ask Alberta Supports at 1-877-644-9992 (toll free in Alberta) and write down the date and who you spoke to.
+**If you think you were owed one and it never came:** the policy manual says AISH and ADAP clients got the rebate with their regular benefit, so check your statements from July on. We have found nothing that says late claims will be accepted. You can still ask Alberta Supports at 1-877-644-9992 (toll free in Alberta). Write down the date and who you spoke to.
 
-**If you already applied, two things are still open.** The window to **resubmit** a rejected application closed on **November 20, 2026**. If your payment shows as **failed**, you can update your payment details or send the payment again from your application. You can view your application and payment details until **November 30, 2026**, and **no payments will be issued after November 30, 2026**.
+**If your benefit went down after the rebate landed,** ask your local AISH or ADAP office in writing why, and quote DIA-Program-2026-008. Then bring the answer here and we will help you word the next step.
 
-**Questions about a payment or a rejected application.** The government's rebate page lists a dedicated email, albertaenergyrebate@gov.ab.ca, that takes those questions until **Monday, November 30**. It asks you not to put personal or confidential information in the email. The only phone number on the page, 1-844-643-2789 (8:15 am to 4:30 pm, Monday to Friday), is for help with your Alberta.ca account, not for rebate payments, so put payment questions in the email. If 14 days have passed since you applied and you have no payment, ask in writing where your application stands, before November 30, and keep the answer.
-
-The rebate was open to people who were 18 or older on July 1, 2026, lived in Alberta, filed a 2025 tax return, and had a household income of $225,000 or less. Payment was made by direct deposit or Interac e-Transfer after you verified who you are through online banking, photo ID, or your 2025 Notice of Assessment.
-
-Keep it separate from the fuel-tax relief in the next answer, which needs no application. _(Alberta Energy Rebate page, read November 15, 2026)_
-
-**Update, October 14, 2026:** it is now in writing from the program itself. Policy update **DIA-Program-2026-008** says the $100 rebate is not counted as income on AISH or ADAP, and a Ministerial Order exempts it as an asset, including anything you buy with it. For Income Support, update **IS-ETW/BFE-2026-012** and **Ministerial Order 2026-035** say the same: not a financial resource, not an asset. If your benefit went down after the rebate landed, call Alberta Supports at 1-877-644-9992 (toll free in Alberta, per the payment-dates page), quote the update number, and write down the date and who you spoke to. _(DIA-Program-2026-008 and IS-ETW/BFE-2026-012, both October 14, 2026)_`
+Keep it separate from the fuel-tax relief in the next answer, which needs no application. _(DIA-Program-2026-008, October 14, 2026, and the DIA Policy Manual, Income Type Exemption Table, read December 27, 2026; the October 31 deadline per the government's September 30, 2026 news release; the November 30 date per the Alberta Energy Rebate page as read December 13, 2026)_`
       },
       {
-        q: `Is there other help with costs this fall, besides the energy rebate?`,
-        a: `One thing, and it applies to everyone, not just people on AISH or ADAP: Alberta's fuel-tax relief started again on **October 1, 2026**. The province is suspending the full provincial fuel tax, which the government says saves families **13 cents a litre** on gasoline and diesel, through the end of the year. You do not have to apply for it — it is taken off at the pump.
+        q: `Is there other help with costs this winter, besides the energy rebate?`,
+        a: `One thing, and it applies to everyone, not just people on AISH or ADAP: Alberta's fuel-tax relief has been **extended to March 31, 2027**. The province stopped collecting its full **13 cents a litre** on gasoline and diesel on October 1, 2026, and on December 17 it said that will continue through the end of March. You do not have to apply for it — it is taken off at the pump.
 
-Keep it separate from the $100 energy rebate, which was a one-time payment with its own deadline, now passed (see the rebate answer above). _(per the Treasury Board and Finance news release of September 30, 2026 and the government's Alberta Energy Rebate page, October 2026)_
+What happens on April 1 has not been decided. The government says it will keep watching oil prices as part of its regular quarterly fuel-tax review. We will update this answer when it announces something.
 
-**Winter heat protection.** In Alberta, natural gas can't be disconnected for not paying from November 1 to April 14, and electricity can't be fully disconnected from October 15 to April 15. You can still be put on a load limiter, which caps how much power you can use at once, and unpaid bills still add up. If you're behind, call your provider and ask for a payment plan. The Utilities Consumer Advocate helps for free: 310-4822. _(Utilities Consumer Advocate winter rules, read October 31, 2026)_`
+Keep it separate from the $100 energy rebate, which was a one-time payment and is now closed (see the rebate answer above). _(Treasury Board and Finance news release "Albertans continue to fuel up for less," December 17, 2026)_
+
+**Winter heat protection.** In Alberta, natural gas can't be disconnected for not paying from November 1 to April 14, and electricity can't be fully disconnected from October 15 to April 15. The Utilities Consumer Advocate's tip sheet lists one exception: a long enough stretch of nights above zero. You can still be put on a load limiter, which caps how much power you can use at once, and unpaid bills still add up. If your service was already off before the winter rules started, the rules do not turn it back on, so call for help. If you're behind, call your provider and ask for a payment plan. The Utilities Consumer Advocate helps for free: 310-4822. Its phone line is closed for the holidays and reopens January 4, 2027. _(Utilities Consumer Advocate winter rules page and tip sheet, and the alberta.ca holiday closure page, read December 27, 2026)_`
       },
       {
         q: `Once my Canada Disability Benefit is approved, how much does Alberta deduct?`,
@@ -118,7 +144,7 @@ From the **August 2026** payment, couples where both partners get AISH or ADAP w
 
 What the government has not said is the payment date, how the money will be paid, the total, or whether anything you owe it can be taken out first. The government's general page on underpayments says money from an underpayment may be used to pay debts you have to the Alberta government. Our answer above, *Do I have to apply to get the couples back pay?*, explains where that worry comes from and gives you a letter that asks for notice in writing before any deduction.
 
-What to do now: keep every payment statement from August on. Look at your deposits dated October 27, November 25 and December 18, 2026, and the ones after, to see which amount you are being paid. December 18 is the last scheduled AISH and ADAP deposit before the end of the year. _(Updated November 25, 2026: this used to say December 22. The government moved the AISH and ADAP January payment to December 18.)_ Several members told us the back pay arrived on October 27 as its own separate deposit marked "Underpayment." The government has not announced a payment date or total, so your own statement is the record that counts. If you're still being paid the reduced amount, tell us. If the end of December comes and you have not been repaid, ask in writing for the payment date and a month-by-month calculation of what you are owed, and bring the answer here so we can compare notes.
+What to do now: keep every payment statement from August on. Look at your deposits dated October 27, November 25 and December 18, 2026, and the ones after, to see which amount you are being paid. December 18 was the last scheduled AISH and ADAP deposit of 2026. Several members told us the back pay arrived on October 27 as its own separate deposit marked "Underpayment." The government has not announced a payment date or total, so your own statement is the record that counts. If you're still being paid the reduced amount, tell us. If the end of December comes and you have not been repaid, ask in writing for the payment date and a month-by-month calculation of what you are owed, and bring the answer here so we can compare notes.
 
 This applies to couples where **both** partners are on AISH or ADAP. If only one of you is, or if you are single, this change does not apply to you; the answer *Does the October 1 change help single people…* above lists what it leaves alone.
 
@@ -126,13 +152,13 @@ This applies to couples where **both** partners are on AISH or ADAP. If only one
       },
       {
         q: `My partner gets a pension — how much of it counts against my benefits?`,
-        a: `Less than it used to, and this is one of the few recent changes that went the right way. As of July 2026, the first **$1,200 a month** of a spouse or cohabiting partner's pension income is fully exempt, and **25 percent of whatever is left** is exempt as well. Only the remainder is counted.
+        a: `Less than it used to, and this is one of the few recent changes that went the right way. The first **$1,200 a month** of a spouse or cohabiting partner's pension income is fully exempt until December 31, 2026. From **January 1, 2027**, that rises to **$1,224 a month**. On top of that, **25 percent of whatever is left** is exempt as well. Only the remainder is counted. This is for a partner who is not on AISH or ADAP themselves.
 
 Pension income here means things like the Canada Disability Benefit, CPP and CPP Disability, Employment Insurance and Workers' Compensation paid to your partner — not their wages from a job.
 
-A small piece of good news buried in the policy: that $1,200 is not frozen. The manual says it is adjusted every year in line with the core benefit adjustments, so it rises with the rates each January 1.
+The manual says this amount is adjusted every year in line with the core benefit adjustments, so it should move again each January.
 
-Wages are a separate rule, and we can now point you at it. Your partner's **employment** income has its own exemption of **$1,500 a month**, published in the government's earnings table. See the earnings question further down for the full table. _(pension exemption and its annual adjustment confirmed on the DIA Policy Manual, Pension Income, and the ADAP fact sheet; the $1,500 partner employment exemption per the ADAP page earnings table and the DIA Policy Manual, September 2026)_`
+Wages are a separate rule. Your partner's **employment** income has its own exemption of **$1,500 a month**, published in the government's earnings table. That one did **not** go up in January 2027. See the earnings question further down for the full table. _(DIA Policy Manual, Pension Income; policy update DIA-Program-2026-012, December 18, 2026; Alberta Disability Assistance Program page and AISH and ADAP Financial Benefits Summary, effective January 1, 2027; all read December 27, 2026)_`
       },
       {
         q: `Do I have to apply for the Canada Disability Benefit if Alberta just takes it back?`,
@@ -150,9 +176,20 @@ Applying is not optional: the AISH/ADAP rules require you and your partner to ap
         q: `I need to send disability tax credit papers to CRA — has that changed?`,
         a: `Yes. The old online way to upload disability tax credit (DTC) documents to CRA has changed. If you need to send DTC papers, ask CRA or your doctor's office for the current method before you file anything. To apply for the CDB you must first be approved for the DTC, which means filing your taxes and having a medical practitioner complete the medical part of the form.
 
-Here is the part people miss. Your doctor can charge you for filling in that medical section, and **AISH and ADAP will cover that cost** for eligible clients. Bring an invoice or a written cost estimate from the medical professional to your worker; the program issues it as a supplemental benefit and you pay the practitioner. Be ready for the catch: you are required to repay the program once the federal government reimburses you for the fee. If the up-front cost is what is stopping you from applying, say so to your worker — that is the exact situation this is for.
+Here is the part people miss. Your doctor can charge you for filling in that medical section, and **AISH and ADAP will cover that cost** for eligible clients. Bring an invoice or a written cost estimate from the medical professional to your local AISH or ADAP office; the program issues it as a supplemental benefit and you pay the practitioner. Be ready for the catch: you are required to repay the program once the federal government reimburses you for the fee. If the up-front cost is what is stopping you from applying, say so to your local AISH or ADAP office — that is the exact situation this is for.
 
 One more, if you were turned down before: if you were denied the DTC **before 2025**, you are required to reapply, because the federal government broadened the eligibility criteria in 2025. An old "no" is not a current no. _(confirmed on the government's "Apply for federal disability supports" page, August 2026; CRA upload method not re-confirmed this month — ask CRA directly)_`
+      },
+      {
+        q: `My DTC was approved for past years. Why is it taking so long to get the money back from CRA?`,
+        a: `You are not imagining it, and it is not just you. On **December 3, 2026**, the federal Taxpayers' Ombudsperson said that at the beginning of December the Canada Revenue Agency was "taking up to 29 weeks to process complex requests," compared with a standard of 20 weeks. The statement names people "approved for the disability tax credit (DTC) for previous years" as a group these delays can hit, because going back more than three years can make the reassessment a complex one.
+
+What you can do:
+
+- Keep the date of your DTC approval letter and the date CRA started the reassessment.
+- If it has gone past the times above, you can make a service complaint to CRA. If that does not fix it, you can complain to the Office of the Taxpayers' Ombudsperson, which works independently from CRA.
+
+One thing to keep in mind on AISH or ADAP: you still have to tell the program when your Canada Disability Benefit is approved or denied, or your DTC is denied, even while the CRA refund is held up. Use the form on the government's "Apply for federal disability supports" page, and keep a copy. _(Office of the Taxpayers' Ombudsperson, statement of December 3, 2026; alberta.ca "Apply for federal disability supports"; both read December 27, 2026)_`
       },
       {
         q: `There is a $150 federal payment — is it real, when does it come, and will Alberta take it?`,
@@ -193,19 +230,31 @@ What it does is wider than the announcement suggested. It lets the Minister coun
 
 Notice what it does **not** do. It names no benefit at all. So the decision to count a specific one does not have to be filed, published or indexed anywhere, and there is no second rule to watch for. Once this is in force, the counting can begin with nothing further made public.
 
-The practical effect: rent in social housing is 30 percent of household income, so as a rough guide about **$30 a month more rent for every $100 counted**. The announced dates are January 1, 2027 for the Rent Assistance Benefit and January 1, 2028 for all community housing.
+The practical effect: rent in social housing is 30 percent of household income, so as a rough guide about **$30 a month more rent for every $100 counted**. The dates being reported are January 1, 2027 for the Rent Assistance Benefit and January 1, 2028 for all community housing. Those dates come from news coverage. We have not found them on the government's rent assistance page, which we read again on December 27, 2026.
 
 Two other things came in the same regulation, on the same date. Government-sponsored refugees and people with a pending refugee or immigration claim are no longer named as an eligible group for community housing. And a minimum rent floor was set, so basic rent cannot go below a prescribed minimum, which limits reductions some seniors previously received.
 
 Nothing changes on your rent today, and none of this reaches you until your own annual review. What you can do now: if you are in community housing or on the Rent Assistance Benefit and you get child benefits, ask your housing provider **in writing** what your rent will be on January 1, 2027 and on what basis, and keep the answer. The first sign that child benefits are being counted will not be a new law. It will be a rent notice. _(AR 180/2026 made by Ministerial Order 2026-018, amending AR 244/1994; The Alberta Gazette, Part II, July 31, 2026; verified against the King's Printer, August 2026)_`
       },
       {
-        q: `Are the child benefit amounts changing under ADAP?`,
-        a: `Yes. From the **August 2026** benefit period, the monthly child benefit is **$300 for the first child, $117 for the second, $88 for the third, $59 for the fourth, and $30 for each additional child**. The government says the new rates will increase benefits for about **7,000 families** receiving disability income assistance.
+        q: `Are the child benefit amounts changing?`,
+        a: `Yes, twice in five months. The rates changed in August 2026, and they go up again on **January 1, 2027**.
 
-Check your own statement against those numbers. If you have a larger family, do the arithmetic against what you were paid before rather than assuming it went up. Ask in writing for a breakdown of how your child benefit was calculated.
+**Until December 31, 2026:** $300 for the first child, $117 for the second, $88 for the third, $59 for the fourth, and $30 for each additional child.
 
-These are the 2026 rates. From **January 1, 2027**, the regulation adjusts AISH and ADAP benefit amounts every year by the Alberta escalator, and the child benefit is one of the amounts it names, so expect these figures to be adjusted from the January 2027 benefit period. The government has not yet published the new figures. _(child benefit rates per the Alberta Disability Assistance Program page, read November 15, 2026; the yearly adjustment per AR 96/2026, section 7(1)(c) and 7(3), read at the Alberta King's Printer November 15, 2026)_`
+**From January 1, 2027:** **$306** for the first child, **$120** for the second, **$90** for the third, **$61** for the fourth, and **$31** for each additional child. That applies on both AISH and ADAP.
+
+The January increase is the yearly adjustment. The government says it is 2 percent, and the published amounts are whole dollars.
+
+**If you have four or more children, do the arithmetic.** Before the change, AISH paid $232 for the first child and $117 for each one after that. Here is the monthly total under each set of rates:
+
+- **1 child:** was $232, then $300, now $306
+- **2 children:** was $349, then $417, now $426
+- **3 children:** was $466, then $505, now $516
+- **4 children:** was $583, then $564, now $577
+- **5 children:** was $700, then $594, now $608
+
+So families with one to three children gained, and families with four or more get less than they did under the old rates, even after the January increase. If your statement does not match these numbers, ask in writing for a breakdown of how your child benefit was calculated. _(DIA Policy Manual, Child Benefit, current rates and rate history; policy update DIA-Program-2026-012, December 18, 2026; Alberta Disability Assistance Program page; all read December 27, 2026; the family totals are our arithmetic from those rates)_`
       },
       {
         q: `I was denied the DTC or the CDB. How do I get the $200 back?`,
@@ -255,16 +304,18 @@ If they refuse, that written answer is what you need to appeal. You have 30 days
 CPP Disability is different. If it's paid to the AISH or ADAP client, it counts in full. _(DIA Policy Manual, "Income Type Exemption Table", read November 1, 2026)_`
       },
       {
-        q: `The federal budget came out this week. Does it change my AISH, ADAP or Canada Disability Benefit?`,
-        a: `Not that we can find, and we want to be careful about how far that goes.
+        q: `Does the federal budget change my AISH, ADAP or Canada Disability Benefit?`,
+        a: `Not your monthly amounts. But one piece of the November 2026 budget is now law and puts money in people's hands, and another could make the Disability Tax Credit easier to get.
 
-The federal budget was tabled on **November 5, 2026**. Budget measures are proposals until a law is passed, so nothing in a budget changes your payment by itself. In the government's budget news release we found no mention of the Canada Disability Benefit, the Disability Tax Credit, CPP or OAS. The budget summary page lists the Canada Disability Benefit as an existing program, at its current maximum, with no change shown.
+**The grocery top-up is law.** On **December 16, 2026**, a one-time supplement to the Canada Groceries and Essentials Benefit became law. That benefit is the new name for the GST/HST credit. It is worth up to **$339** for a single person with no children and up to **$679** for a couple with two children. The government says it is coming in **early 2027**.
 
-What we do not know yet is how Alberta would treat any new federal benefit that does come in. Alberta counts your monthly Canada Disability Benefit as income, dollar for dollar, because its regulation says so (AR 96/2026, Schedule 1, section 1(1)(e)). A new federal benefit would need its own decision, and none has been announced.
+**Be careful with the date.** Some websites say the top-up lands on January 5. That is the day of the **regular** Groceries and Essentials payment. The Canada Revenue Agency has not posted a day for the top-up, so do not plan around it yet.
 
-The budget does propose a one-time extra payment on top of the Canada Groceries and Essentials Benefit (the new name for the GST/HST credit), up to **$339** for a single person with no kids, planned for **early 2027**. It is a proposal, not law, and there is no payment date yet. Whether Alberta would count it as income on AISH or ADAP has not been announced.
+**Will Alberta take it?** The policy manual lists the Groceries and Essentials Benefit as "Fully Exempt" on AISH and ADAP. It does not mention the one-time supplement by name. So we expect it to be left alone, but we have not seen that in writing. If it shows up as income on your statement, ask in writing why, and bring it to us.
 
-So for now: your payment, your deductions and the $204.20 maximum are the same as before. If a post tells you the budget changed them, ask which page of which document says so. If your statement changes, ask in writing for a breakdown and bring it to us. _(Government of Canada, "Budget 2026: Masters of our destiny," November 5, 2026; Budget 2026, read November 5, 2026, for the grocery benefit supplement; Canada Disability Benefit amount page, read November 8, 2026; AR 96/2026, Schedule 1, section 1(1)(e), read November 8, 2026. The full budget report has not been read.)_`
+**The Disability Tax Credit changes are not law yet.** They are in **Bill C-43**, which passed second reading on December 7 and is now with a House of Commons committee. Its summary says it would improve the application process for people diagnosed with certain long-lasting medical conditions, and add to the list of practitioners who can certify. If it passes, that could help people reach the Canada Disability Benefit too, because the tax credit is the first step to it.
+
+**What has not changed:** the Canada Disability Benefit maximum is still **$204.20** a month until June 2027, and Alberta still counts the monthly benefit as income. If a post tells you the budget changed either one, ask which page of which document says so. _(Department of Finance Canada news release, December 16, 2026; LEGISinfo and the summary of Bill C-43; canada.ca payment dates and Canada Disability Benefit amount pages; DIA Policy Manual, Income Type Exemption Table and Pension Income; all read December 27, 2026)_`
       }
     ]
   },
@@ -273,7 +324,7 @@ So for now: your payment, your deductions and the $204.20 maximum are the same a
     items: [
       {
         q: `I was moved to ADAP but I cannot work — how do I get back to AISH?`,
-        a: `The way back is a reassessment. It is not automatic — you have to ask. The government now says plainly that it covers the cost of **one** medical assessment for people who were moved to ADAP and later choose to be assessed for AISH, and that this support **is not time-limited** — it is there whenever you decide to use it.
+        a: `The way back is to apply for AISH. It is not automatic — you have to ask, and if you were moved from AISH to ADAP you can use a shortened application. The government now says plainly that it covers the cost of **one** medical assessment for people who were moved to ADAP and later choose to be assessed for AISH, and that this support **is not time-limited** — it is there whenever you decide to use it.
 
 Ask for it in writing anyway, and keep the answer. Not because we doubt the policy, but because a written record of what you were promised is what protects you if a worker tells you something different later. If your condition means you cannot work at all, this is the path, and you do not have to do it alone. _(one covered medical assessment and the "not time-limited" wording confirmed on the government's ADAP page, ADAP fact sheet and ADAP appeal page, September 2026)_
 
@@ -315,13 +366,13 @@ If anyone tells you otherwise, ask them in writing which instrument makes it non
 Two big ones are barred outright:
 
 - **The move from AISH to ADAP itself.** It happened automatically, so there was never a decision to appeal.
-- **The AISH Medical Review Panel's finding that you are not medically eligible for AISH.** That one is final.
+- **The AISH Medical Review Panel's finding that you are not medically eligible for AISH.** That one is final. But watch the step before it. If a program adjudicator decides **not to send** your application to that panel at all, the policy manual says you **can** appeal that decision to the Medical Appeal Panel, in writing, within 30 days.
 
 The regulation also shuts out ten narrower things, mostly about money already paid: whether to let you off repaying a benefit, how a debt gets collected, a demand to repay a personal benefit, deducting a debt out of your benefit, spreading your income over a different period, a finding that you refused a transfer out of hospital, two specific exemption decisions, the decision **to grant** a personal benefit, and a cut for failing to apply for a federal benefit like CPP or Old Age Security (section 15(1)(b)(i) only, not the employment cut in section 15(4)).
 
 Here is a distinction worth holding onto, because it is where people get talked out of appealing. Two different things can put a decision out of reach, and they are not the same. Some decisions are on the regulation's exempt list. Others are simply not the Director's to make — they belong to the Minister, and an appeal panel cannot touch a Minister's decision at all. There is a third limit too: a panel has no power to rule on whether a decision is constitutional. So "you cannot appeal that" can mean three quite different things, and only one of them is the exempt list.
 
-That is why the question to ask is always the same. If you are told a decision cannot be appealed, do not take it as final: ask, in writing, **which instrument makes this decision exempt from appeal**. Get the answer in writing. A great deal is **not** barred — including the employment-related cut under section 15(4). And whatever else you do, file within **30 days** of the date you receive notice of the decision. Bring it to this community and we will help you word it. _(exempt list read from the Applications and Appeals (Ministerial) Regulation, AR 89/2007, section 6, as amended by AR 87/2026 — consolidated text current as of July 2, 2026, Alberta King's Printer; the three limits on the panel's reach per the DIA Policy Manual, Limits to the Appeal Panel's Authority; transition and medical-panel bars also confirmed on the government's ADAP appeal page, September 2026)_`
+That is why the question to ask is always the same. If you are told a decision cannot be appealed, do not take it as final: ask, in writing, **which instrument makes this decision exempt from appeal**. Get the answer in writing. A great deal is **not** barred — including the employment-related cut under section 15(4). And whatever else you do, file within **30 days** of the date you receive notice of the decision. Bring it to this community and we will help you word it. _(exempt list read from the Applications and Appeals (Ministerial) Regulation, AR 89/2007, section 6, as amended by AR 87/2026 — consolidated text current as of July 2, 2026, Alberta King's Printer; the three limits on the panel's reach per the DIA Policy Manual, Limits to the Appeal Panel's Authority; transition and medical-panel bars also confirmed on the government's ADAP appeal page, September 2026; the right to appeal a decision not to refer you to the panel per the DIA Policy Manual, Medical Review Panel, and Citizen Appeal Panel and Medical Appeal Panel, read December 27, 2026)_`
       },
       {
         q: `I have new medical evidence — should I send it in or file my appeal first?`,
@@ -371,16 +422,18 @@ If a payment arrives late or short, you are still owed the full amount. The regu
     cat: "Special benefits and equipment",
     items: [
       {
-        q: `I heard a new rule on October 1 means my health coverage has to be billed somewhere else first \u2014 does that affect my AISH or ADAP health benefits?`,
-        a: `No \u2014 good news, though we want to be upfront that we are relying on industry reporting for this one, not the law itself.
+        q: `I have private or work drug or dental coverage too. Does it have to be billed before my AISH or ADAP health benefits?`,
+        a: `Plan on yes. This answer used to say "no," and we are correcting it, because we have now read government sources instead of industry summaries.
 
-Starting **October 1, 2026**, a change means two *other* government health programs \u2014 Coverage for Seniors, and Non-Group Coverage \u2014 become the "payer of last resort" behind a private plan (an employer's, a spouse's, or a personal one). If you have one of those two programs and separately have private coverage, the private plan gets billed first.
+**If AISH or ADAP is your only coverage,** the government says nothing changed for you. Its October 1, 2026 news release says there are "no changes for Albertans who only have government-sponsored drug coverage."
 
-**AISH and ADAP health benefits are not one of the two named programs.** As far as we can find, this change does not touch your AISH or ADAP health coverage at all.
+**If you also have a private or employer plan,** yours or through a spouse:
 
-One caution: we have not read the legislation itself \u2014 everything above comes from insurance-industry summaries, not a government page we opened ourselves. If you are on AISH or ADAP and get a bill you weren't expecting after October 1, ask your worker in writing whether this rule applies to you, and bring the answer to us. _(reported by Alberta Blue Cross and insurance-industry sources; not independently confirmed against the Health Statutes Amendment Act, 2025 (No. 2) or its regulations)_
+- **Drugs:** the same release says people with private or employer drug insurance "will use those benefits before government-sponsored drug plans apply." It does not mention AISH or ADAP by name, either as included or as left out. It also says that if the private coverage is not available or runs out, government coverage continues for eligible people and eligible drugs.
+- **Dental:** the AISH and ADAP policy manual is direct. If you have another dental plan, your dental office applies to that plan first. If it pays less than the government's dental fee schedule, AISH or ADAP covers the difference up to that schedule.
+- **In general:** the government's benefits summary says clients get health benefits "unless they receive coverage through the federal government or full coverage from their employer."
 
-**Update, October 5, 2026:** the October 1, 2026 date above has now passed, so the change is meant to be in effect. Nothing we have found says it reaches AISH or ADAP health benefits, but we still have not read the legislation itself. If you have received a bill you were not expecting since October 1, ask your worker in writing whether this rule applies to you.`
+**What to do:** tell your pharmacy and your dental office about every plan you have. Then ask your local AISH or ADAP office in writing which one is billed first, and how the leftover cost gets covered. If you are refused, ask for the refusal in writing with the rule it is based on. _(Government of Alberta news release "Pharmacy changes take effect in Alberta," October 1, 2026; DIA Policy Manual, dental benefits, "Coordination of Benefits"; AISH and ADAP Financial Benefits Summary, effective January 1, 2027; all read December 27, 2026)_`
       },
       {
         q: `If I am on ADAP, do I still get medical equipment cost-free through AADL?`,
@@ -400,13 +453,13 @@ Three situations close the door on a cost-share exemption altogether, and they a
       },
       {
         q: `I have a medical appointment out of town, but I can't afford to pay up front. Do I have to?`,
-        a: `**The policy does not say you have to pay first.** AISH and ADAP have a travel benefit for health services outside your community. The manual says personal benefits, which include travel, are "normally" issued "at the end of the month for the following month," and "may be issued through a third party." That means your office can set the money up before you go, or pay the cab or hotel directly.
+        a: `**The policy does not say you have to pay first.** AISH and ADAP have a travel benefit for health services outside your community. The manual says personal benefits, which include travel, are normally issued "at the end of the month for the following month," and "may be issued through a third party." So ask your office to set the money up before you go, or to pay the cab or hotel directly.
 
-**What you need:** a letter from the clinic or doctor that says what the service is, where it is, how long you'll be there, and how often you need to go.
+**What you need:** a letter from your health services provider that says what the service is, where it is, how long it will take, and how often you need to go.
 
-**What it covers:** the cheapest public transit, or if you can't reasonably take transit, 37 cents a kilometre (the 2026 rate) or the cost of a taxi. If you're away more than 24 hours, food ($26 a day for an adult in 2026) and a hotel. You can also ask for someone to go with you. The manual's rate history shows the kilometre rate going up each January 1, so check the current rate with your local AISH or ADAP office in the new year.
+**What it covers:** the cheapest public transit. If you can't reasonably take transit, or there isn't any, it covers the cost of a taxi or a rate for a private vehicle: **37 cents a kilometre** until December 31, 2026, and **38 cents** from January 1, 2027. If you have to be away more than 24 hours, it can cover a hotel and food (**$27 a day** for an adult and **$21** for a dependent child from January 1, 2027). You can also ask for someone to go with you.
 
-**Ask early, in writing.** Email your local AISH/ADAP office with your full name and file number in the subject line, attach the letter, and ask for the travel to be approved ahead of time. If they say no, ask for the reason in writing. After hours, the 24-hour line is 1-866-644-5135. _(DIA Policy Manual, "Travel" and "Personal Benefits", read November 15, 2026)_`
+**Ask early, in writing.** Email your local AISH/ADAP office with your full name and file number in the subject line, attach the letter, and ask for the travel to be approved ahead of time. If they say no, ask for the reason in writing. For an emergency on an evening, weekend or holiday, the 24-hour line is 1-866-644-5135. _(DIA Policy Manual, "Travel" and "Personal Benefits," and the Contact AISH and ADAP page, read December 27, 2026)_`
       }
     ]
   },
@@ -414,12 +467,26 @@ Three situations close the door on a cost-share exemption altogether, and they a
     cat: "The employment side — the contractors and the action plan",
     items: [
       {
+        q: `The government is opening simulated worksites. Do I have to go to one if I am on ADAP?`,
+        a: `Nothing we have read says you have to. On **November 18, 2026**, the government announced **$35 million** to support **35 simulated worksites** across the province. Its news release says simulated worksites "are among the employment supports available" to Albertans with disabilities, including people on ADAP. It does not say anyone will be required to attend one.
+
+Here is why it still matters to you. The policy manual says ADAP clients "are required to participate in or make use of employment supports within the limitations of their impairment," and an ADAP benefit can be cut under section 15(4) of the regulation if the program decides you did not. So if you are offered a placement and you cannot do it, do not just say no out loud.
+
+- Put your reasons in writing: what your disability stops you from doing, and what you could do instead.
+- Ask, in writing, whether the placement is required or offered, and ask for accommodation.
+- Keep every message.
+
+If your benefit is cut under section 15(4), that decision **can be appealed**. It is not on the list of decisions exempt from appeal. File in writing within 30 days of the date you receive notice of it. The government's own ADAP page also says that if you are unable to find a job after receiving employment supports, you "will continue to receive" your financial and health benefits. _(news release "Opening doors to employment across Alberta," November 18, 2026; DIA Policy Manual, employment supports for ADAP clients; Alberta Disability Assistance Program page; all read December 27, 2026; the appeal right per AR 89/2007, section 6, as amended by AR 87/2026, and the AISH Act, section 10.1(1), last read on the Alberta King's Printer site December 20, 2026)_`
+      },
+      {
         q: `Who runs the ADAP employment side now?`,
         a: `The people who assess you and build your ADAP job plan work for two large private contractors hired by the province — one Australian-owned, one UK-affiliated (AKG Canada in the north, Serco Canada in the south). That is who decides your employment plan now, not your old AISH caseworker. Keep a record of every meeting and everything they ask of you.`
       },
       {
         q: `Is the ADAP action plan optional?`,
-        a: `The law doesn't use the words "action plan." What the regulation says is that a director **may** reduce or stop your ADAP benefit if, in the director's opinion, you refused or neglected to take part in an employment support (AR 96/2026 s.15(4)(b)). The government's own policy manual says the program should work with you on barriers first, and that you take part "within the limitations of your impairment." If your health means you can't take part, get that in writing from your doctor and give it to your worker.
+        a: `The law doesn't use the words "action plan." What the regulation says is that a director **may** reduce or stop your ADAP benefit if, in the director's opinion, you refused or neglected to take part in an employment support (AR 96/2026 s.15(4)(b)). The government's own policy manual goes further. It says ADAP clients "are required to participate in or make use of employment supports within the limitations of their impairment." So treat it as expected of you, but with real limits that work in your favour.
+
+What is on your side: the same policy says participation is "not based on fixed hours or standardized requirements." If you do not take part, it says the program "will first work with the client to identify and address barriers," and that supportive approaches come before "compliance measures." If your health means you can't take part, get that in writing from your doctor and send it to your local AISH or ADAP office. If your benefit is cut under section 15(4), you **can appeal**, in writing, within 30 days of the date you receive notice of the decision. _(DIA Policy Manual, employment supports for ADAP clients, read December 27, 2026; the appeal right per AR 89/2007, section 6, last read on the Alberta King's Printer site December 20, 2026)_
 
 **Correction, October 13, 2026:** this answer used to say the action plan "is a condition of your benefits." The law doesn't say that, and we should not have. The answer above replaces it. _(AR 96/2026 s.15(4)(b); Disability Income Assistance Policy Manual)_`
       },
@@ -435,7 +502,7 @@ If you are contacted, you can still say in writing what you can and cannot relia
       },
       {
         q: `How much can I earn before it affects my AISH or ADAP?`,
-        a: `The government has now published the whole table, so we can give you all four figures instead of three. As of November 2026, this is how much you can earn each month before it touches your benefits:
+        a: `The government has now published the whole table, so we can give you all four figures instead of three. This is how much you can earn each month before it touches your benefits. These amounts did **not** go up in January 2027 when the benefit rates did:
 
 - **AISH**, single or parent: **$350**
 - **ADAP**, single: **$700**
@@ -450,7 +517,9 @@ One hard rule underneath all of this: **report every pay on time**. The policy m
 
 A note on how partners are counted: if you and your partner are both on AISH or ADAP, your income is assessed separately on each file and you do not report each other's earnings. If your partner is not on the program, you each get your own fully exempt amount, they cannot be shared, and whatever is left over from both of you is added together for the partial exemption. _(AISH $350, ADAP $700, ADAP parent $1,100 and cohabiting partner $1,500 per the government's ADAP page earnings table and the ADAP fact sheet; reporting rule and partner treatment per the DIA Policy Manual, Employment and Self-Employment Income, September 2026. These are published government policy — the ministerial order that sets them has still not been published, and under the regulation the figures rise whenever the minimum wage rises, not on a fixed January 1 date)_
 
-_(Update, October 5, 2026: the regulation says these amounts rise automatically whenever the minimum wage rises, rounded up to the next dollar — AR 96/2026, Schedule 1, section 4(3) — rather than on a fixed January 1 date.)_`
+_(Update, October 5, 2026: the regulation says these amounts rise automatically whenever the minimum wage rises, rounded up to the next dollar — AR 96/2026, Schedule 1, section 4(3) — rather than on a fixed January 1 date.)_
+
+_(Update, December 27, 2026: the four monthly amounts are unchanged on the Alberta Disability Assistance Program page, which now shows the January 2027 benefit rates, and in the government's benefits summary effective January 1, 2027.)_`
       },
       {
         q: `Can they cut my ADAP benefit if my health forces me to reduce my work hours?`,
@@ -462,23 +531,45 @@ Better still, get ahead of it. Put your limits in writing before anything happen
       },
       {
         q: `If I earn too much and lose my benefits, do I lose my health coverage too?`,
-        a: `No — and this is worth knowing before you turn down a shift out of fear.
+        a: `No — and this is worth knowing before you turn down a shift out of fear. But which program you land in depends on why you came off, and the government's own documents do not fully agree, so get it in writing.
 
-If your earnings rise to the point where you no longer qualify for the monthly living allowance, your health coverage does not simply stop. The policy manual sets out where you land:
+**If you were on ADAP and your own job or self-employment takes you off,** you may receive **Enduring Health Benefits**. The manual says these can last until you turn 65, as long as you still live in Alberta and you and your partner stay at or under the $100,000 asset limit.
 
-- If you were on **AISH** and your employment, self-employment or CPP-Disability income takes you off the program, you are enrolled in the **Alberta Adult Health Benefit** and keep the same coverage you had. That benefit year runs October 1 to September 30 and is renewed annually — so keep an eye on the renewal.
-- If you were on **ADAP** and your earnings take you off, you may receive **Enduring Health Benefits**.
-- The ADAP page also says plainly that Albertans on ADAP keep their health benefits regardless of employment income.
+**If you were on ADAP and it was your partner's earnings or CPP Disability that took you off,** you may get the **Alberta Adult Health Benefit** instead.
 
-There is a second safety net underneath that one. If your earnings later drop back down, AISH and ADAP can be **reinstated within two years** without starting from scratch. The manual calls this rapid reinstatement.
+**If you were on AISH and your own earnings take you off,** the manual gives two answers. One section says you will be enrolled in the Alberta Adult Health Benefit. Another says you are transferred to ADAP. You should have health coverage either way, but the program matters. Ask in writing which one applies to you before you commit to the job.
 
-One caution, because it is not all good news. The manual also says an AISH client whose employment income causes a significant and prolonged reduction in their AISH benefit **may be moved to ADAP**. So earning more can change which program you are on, not only how much you receive. If a job is likely to push you near that line, ask in writing what it does to your program before you commit — and get the answer in writing. _(AAHB, Enduring Health Benefits, rapid reinstatement and the move-to-ADAP caution per the DIA Policy Manual, Employment and Self-Employment Income and Pension Income; the health-benefits-regardless-of-income statement per the government's ADAP page, September 2026)_`
+**Watch the renewal date.** The manual says the Alberta Adult Health Benefit year runs October 1 to September 30. The government's benefits summary says it ends **June 30**. If you are on it, ask which date applies to you, and until you have an answer, plan around the earlier one.
+
+**What you do lose:** personal benefits, such as special diets and medical travel, are not provided through either of these health programs.
+
+**If your earnings drop back down,** AISH and ADAP can be reopened without a full application if you have been off for less than 24 months and did not leave because your medical condition changed. The manual calls this rapid reinstatement.
+
+One more caution. If you are on AISH and your job income cuts your AISH benefit by a lot for a long time, the manual says you **may** be moved to ADAP, and the benefits summary says you **will** be. So earning more can change which program you are on, not only how much you receive. _(DIA Policy Manual, "Employment and Self-Employment Income," "Alberta Adult Health Benefit," "Enduring Health Benefits" and "Rapid Reinstatement"; AISH and ADAP Financial Benefits Summary, effective January 1, 2027; all read December 27, 2026)_`
       }
     ]
   },
   {
     cat: "Spotting misinformation",
     items: [
+      {
+        q: `Someone contacted me about the government data breach and offered credit monitoring. Is it real?`,
+        a: `The breach is real, and so is the credit monitoring. But be very careful about who is contacting you, because this is exactly what a scammer would pretend to be offering.
+
+**What the government has said:** someone got into government systems, took information and published some of it online. It may include names, dates of birth, addresses, Alberta health care numbers and social insurance numbers. Up to about **350,000 people** could be affected, and that number may go up or down. If the government confirms you are affected, it says it will **contact you directly** and offer credit monitoring through Equifax.
+
+**What it has not said:** how it will contact you, or which programs' records were involved. We do not know whether AISH, ADAP or Income Support records are in it, and we will not guess.
+
+**How to tell a real contact from a scam:** the government says it will **not** call, text or email you to ask for your social insurance number, banking information or passwords, or to ask you to pay anything because of this. If anyone does, stop there.
+
+- Do not click links or open attachments in an unexpected message.
+- Do not call back the number they give you. Look up the number yourself and call that one. Alberta Supports is 1-877-644-9992 (toll free in Alberta).
+- Check your bank statements. If something looks wrong, call your bank, and ask Equifax Canada and TransUnion Canada about a fraud alert. You do not have to wait for a notice to do that.
+- If you think someone has used your social insurance number, contact Service Canada.
+- Report scams to local police and the Canadian Anti-Fraud Centre at 1-888-495-8501.
+
+If you have moved or changed your phone number or email, tell your local AISH or ADAP office in writing, so a real notice can reach you. _(alberta.ca "Cybersecurity incident" page, last updated December 22, 2026, and Government of Alberta news release, December 19, 2026; both read December 27, 2026)_`
+      },
       {
         q: `Google or an AI tool told me the 88 percent couples rule is still in place. Who is right?`,
         a: `The order is. Search engines and AI tools summarize what has already been published online, and as of October 5, 2026 almost nothing online had caught up. The government's online copy of the regulation still showed the old text and was marked "Current as of May 12, 2026." The government's policy manual and ADAP page still described the 88 percent rule. There had been no news release.
@@ -758,7 +849,7 @@ Use the staged numbers instead: 7 and a half months to an eligibility decision, 
 
 **Left alone completely:** Pain and Suffering Compensation, Additional Pain and Suffering Compensation, War Veterans Allowance, Civilian War Pension and Merchant Navy Veteran's Compensation. All fully exempt as income.
 
-**The Disability Pension** (the older Pension Act benefit) isn't named in Alberta's table. It's tax free, and it almost certainly falls in the fully exempt row for "compensation due to disability or death due to war service", but the manual doesn't say so. Ask in writing if you're on it.
+**The Disability Pension** (the older Pension Act benefit) isn't named in Alberta's table. If your pension is for **war service**, it fits the fully exempt row for "compensation due to disability or death due to war service." If it's for **peacetime service**, that row's wording doesn't clearly cover you, and we found nothing else in the table that names it. Either way, ask in writing how your office is counting it, and keep the answer.
 
 **Taken off your cheque dollar for dollar:** anything Alberta files under "Veteran's Affairs: Financial Benefits." Once it is counted as income, section 11(1)(b) of AR 96/2026 deducts it from your living allowance.
 
@@ -770,7 +861,7 @@ If you are on the Income Replacement Benefit, ask your local AISH or ADAP office
         q: `There's a VAC payment that doesn't reduce my cheque but can still cost me AISH. What is it?`,
         a: `**Additional Pain and Suffering Compensation.** APSC. And almost nobody knows this.
 
-It is a monthly payment for life, for a severe and permanent impairment. At the top grade it is **$1,851.93 a month**, tax free.
+It is a monthly payment for life, for a severe and permanent impairment. At the top grade it is **$1,851.93 a month in 2026**, tax free. VAC sets its rates by calendar year, so check VAC's rates page for the amount from January 1, 2027.
 
 Alberta does **not** count it as income, so it does not reduce your cheque. But the policy manual says, word for word:
 
@@ -782,7 +873,7 @@ Now compare that with Pain and Suffering Compensation, where the manual says the
 
 **Two veterans, same bank, same balance.** The one saving PSC money is invisible to Alberta. The one saving APSC money is walking toward the asset limit. The difference is one line, in a note, in a table, in a manual that is not the law.
 
-If you receive APSC, ask in writing how your local AISH or ADAP office is counting it, and keep the answer. _(both quotes from the DIA Policy Manual, income exemption table and exempt asset list; asset limit per AR 96/2026 s.4(1)(c)(i))_`
+If you receive APSC, ask in writing how your local AISH or ADAP office is counting it, and keep the answer. _(both quotes from the DIA Policy Manual, income exemption table and exempt asset list; asset limit per AR 96/2026 s.4(1)(c)(i); 2026 rate per Veterans Affairs Canada's rates page; manual and rates page read December 27, 2026)_`
       },
       {
         q: `Why did AISH refuse to cover a medication that Veterans Affairs also covers?`,

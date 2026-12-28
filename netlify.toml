@@ -67,6 +67,17 @@
   to = "/pdfs/aish-adap/fillable/Fillable_ATIA_Request_for_Review_No_Response_Edition.pdf"
   status = 301
 
+# Old AISH Act copies renamed or taken down on 27 December 2026. Old links still work.
+[[redirects]]
+  from = "/pdfs/aish-adap/government-form-originals/regulations/assured-income-for-the-severely-handicapped-act.pdf"
+  to = "/pdfs/aish-adap/government-form-originals/regulations/assured-income-for-the-severely-handicapped-act-2.pdf"
+  status = 301
+
+[[redirects]]
+  from = "/pdfs/aish-adap/government-form-originals/regulations/alberta-kings-printer-publications-page.pdf"
+  to = "/pdfs/aish-adap/government-form-originals/regulations/aish-act-current-as-of-2025-01-01-before-bill-12.pdf"
+  status = 301
+
 # 404 fallback to home
 [[redirects]]
   from = "/*"
