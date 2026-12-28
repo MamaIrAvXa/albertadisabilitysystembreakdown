@@ -16,6 +16,11 @@ const SOURCE_LIBRARY = [
 "live": true,
 "versions": [
 {
+"date": "2026-12-21",
+"file": "/pdfs/source-library/main/dia-manual/2026-12-21.pdf",
+"how": "dated"
+},
+{
 "date": "2026-12-18",
 "file": "/pdfs/source-library/main/dia-manual/2026-12-18.pdf",
 "how": "dated"
@@ -1866,6 +1871,11 @@ const SOURCE_LIBRARY = [
 "live": true,
 "versions": [
 {
+"date": "2026-12-07",
+"file": "/pdfs/source-library/laws/ca-employment-insurance-act/2026-12-07.pdf",
+"how": "current as of"
+},
+{
 "date": "2026-11-29",
 "file": "/pdfs/source-library/laws/ca-employment-insurance-act/2026-11-29.pdf",
 "how": "current as of"
@@ -1990,6 +2000,11 @@ const SOURCE_LIBRARY = [
 "scan": false,
 "live": true,
 "versions": [
+{
+"date": "2026-12-07",
+"file": "/pdfs/source-library/veterans/ca-veterans-well-being-act/2026-12-07.pdf",
+"how": "current as of"
+},
 {
 "date": "2026-11-29",
 "file": "/pdfs/source-library/veterans/ca-veterans-well-being-act/2026-11-29.pdf",
@@ -2270,6 +2285,11 @@ const SOURCE_LIBRARY = [
 "scan": false,
 "live": true,
 "versions": [
+{
+"date": "2026-12-18",
+"file": "/pdfs/source-library/main/adjudication-guide/2026-12-18.pdf",
+"how": "dated"
+},
 {
 "date": "2026-07-07",
 "file": "/pdfs/source-library/main/adjudication-guide/2026-07-07.pdf",
@@ -3499,6 +3519,11 @@ const SOURCE_LIBRARY = [
 "date": "2026-10-02",
 "file": "/pdfs/source-library/seniors/sna-funding-maximums/2026-10-02.pdf",
 "how": "saved"
+},
+{
+"date": "2026-01-01",
+"file": "/pdfs/source-library/seniors/sna-funding-maximums/2026-01-01.pdf",
+"how": "dated"
 }
 ]
 },
@@ -3729,12 +3754,17 @@ const SOURCE_LIBRARY = [
 "stream": "main",
 "kind": "Publication",
 "cat": "pubs",
-"desc": "The government booklet that explains AISH and ADAP to applicants (July 2026 edition).",
+"desc": "The government booklet that explains AISH and ADAP to applicants (December 18, 2026 edition; the July 2026 edition is kept below).",
 "official": null,
 "officialLabel": null,
 "scan": false,
 "live": true,
 "versions": [
+{
+"date": "2026-12-18",
+"file": "/pdfs/source-library/main/guide-to-dia/2026-12-18.pdf",
+"how": "dated"
+},
 {
 "date": "2026-08-07",
 "file": "/pdfs/source-library/main/guide-to-dia/2026-08-07.pdf",
