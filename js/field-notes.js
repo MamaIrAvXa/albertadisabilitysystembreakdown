@@ -16,6 +16,23 @@ const FIELD_NOTES = [
     blurb: "The longer breakdowns — the reasoning and the receipts behind the headlines. Peer information, not legal advice.",
     items: [
       {
+        title: "Heads up: \"New Alberta Disability Benefit\" ads are insurance ads (December 29, 2026)",
+        date: "2026-12-29",
+        streams: ["AISH / ADAP / CPP-D", "General Topics"],
+        body: `There are ads going around Facebook that look like news reports or posts from people on AISH. They say things like _"New Alberta Disability Benefit"_ or _"people on AISH missed out on coverage."_
+
+**They're not from the government.** They're paid ads for private life insurance from a company called Canadian Life Rates. **There's no special insurance for people on AISH or ADAP, and you haven't missed out on any benefit.**
+
+## IF YOU SEE ONE
+**Don't take the quiz.** It asks for your name, phone and email, and salespeople will start calling.
+
+**Report it.** Tap the 3 dots on the ad, choose **"Report ad,"** and say it's misleading.
+
+**Not sure whether something is real?** Post it in [our Facebook group](https://www.facebook.com/groups/963489306025962) and ask. That's what the group is for.
+
+When there's a real change to AISH or ADAP, you'll see it in the **Where Things Stand** posts on this site, with a link to the government source.`
+      },
+      {
         title: "Waiting on your Christmas Bureau gift card? (December 25, 2026)",
         date: "2026-12-25",
         streams: ["AISH / ADAP / CPP-D", "Income Support", "Children / FSCD", "Seniors Benefits CPP/CPPD", "General Topics"],
