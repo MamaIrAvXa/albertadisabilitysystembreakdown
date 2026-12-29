@@ -16,6 +16,45 @@ const FIELD_NOTES = [
     blurb: "The longer breakdowns — the reasoning and the receipts behind the headlines. Peer information, not legal advice.",
     items: [
       {
+        title: "Building something new: looking for people (December 29, 2026)",
+        date: "2026-12-29",
+        streams: ["AISH / ADAP / CPP-D", "Income Support", "Children / FSCD", "Seniors Benefits CPP/CPPD", "Veterans", "Continuing Care / Home Care", "General Topics"],
+        body: `I've been working on an idea, and I can't build it alone.
+
+I want to start a political party made up of the people who live with government decisions every day. People on AISH, ADAP, Income Support and CPP Disability. Seniors. Veterans. Families raising kids with disabilities. Accident and injury survivors. People with vision, physical, psychological and developmental disabilities. Caregivers. Anyone navigating the systems that are supposed to help them.
+
+## WHAT IT WOULD STAND FOR, IN SHORT
+**Our MLAs would stay on the same programs as the people they speak for,** and keep only what those programs allow. No six-figure salary.
+
+**They'd live under every rule they vote for.**
+
+**The money they don't take would go toward building disability supports,** protected by law.
+
+**Everything in the open,** in plain language, and dated so anyone can check it.
+
+## WHY I'M NOT DOING THIS TOMORROW
+People say don't get into politics if you have something to lose. I do. I'm a single mom, and my kids come first. Politics in this province can get ugly and personal, and I won't put them in the middle of that while they still need me at home. So my goal is the **2031 election,** once my kids are grown.
+
+That doesn't mean sitting still until then. It takes years to build something like this the right way: finding the right people, writing the rules down, and doing the paperwork properly. If we start now, we're ready when the time comes. And I'll keep doing what I've been doing all along: sharing the information, helping people navigate the system, and keeping the receipts.
+
+## WHO I'M LOOKING FOR
+Nothing is registered yet. Right now I'm looking for:
+
+**People with lived experience** in each of the areas above
+
+**Someone with experience in finances or bookkeeping**
+
+**Someone with legal, non-profit or organizing experience**
+
+**People who'd consider running someday**
+
+**And maybe a leader.** It doesn't have to be me. What matters is that the right people are at the table.
+
+If this is you, or someone you know, email me at **albertadisabilitybreakdown@outlook.com** with **"Building something new"** in the subject line. Tell me which area you know from experience and how you'd like to help. **Please don't post your medical or benefit details publicly.** Keep those private.
+
+One car accident, one diagnosis, one bad fall, and you're one of us. Let's bring the people back into politics.`
+      },
+      {
         title: "Heads up: \"New Alberta Disability Benefit\" ads are insurance ads (December 29, 2026)",
         date: "2026-12-29",
         streams: ["AISH / ADAP / CPP-D", "General Topics"],
