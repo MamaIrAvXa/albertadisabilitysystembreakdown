@@ -16,6 +16,29 @@ const FIELD_NOTES = [
     blurb: "The longer breakdowns — the reasoning and the receipts behind the headlines. Peer information, not legal advice.",
     items: [
       {
+        title: "Update to Building Up (December 29, 2026)",
+        date: "2026-12-29",
+        streams: ["AISH / ADAP / CPP-D", "Children / FSCD", "Seniors Benefits CPP/CPPD", "Veterans", "General Topics"],
+        body: `Building Up: A Blueprint for the Alberta Accessibility and Inclusion Act was published in May 2026. Here's what has changed since then. **Nothing in it was wrong when it was published. These are updates, not corrections.**
+
+## 1. BILL 206, THE ACCESSIBLE ALBERTA ACT
+In March 2026, St. Albert MLA Marie Renaud introduced **Bill 206, the Accessible Alberta Act,** as a private member's bill. (A private member's bill is a bill introduced by an MLA who isn't a cabinet minister.) It would have created a committee of experts and people with lived experience to develop accessibility standards in areas like employment, transportation and health. It was **voted down 43 to 34** after second reading. Building Up didn't cover Bill 206, so it's added to the record here.
+
+## 2. ACCESSIBILITY LAWS IN PARTY PLATFORMS
+Section 2.8 of Building Up says the major parties' platforms hadn't committed to comprehensive accessibility legislation. **That has changed.** On **December 3, 2026,** the Official Opposition released a plan that includes an Accessible Alberta Act. The plan didn't give a timeline or a cost.
+
+## 3. ADAP IS NOW RUNNING
+Building Up was written before the Alberta Disability Assistance Program (ADAP) launched in July 2026. Where it describes ADAP as coming, read that as history. For current rates and rules, see the **Where Things Stand** posts.
+
+## WHAT HASN'T CHANGED
+**Alberta still has no accessibility law.** Canada and most provinces have one.
+
+## HOW BUILDING UP IS DIFFERENT FROM A FRAMEWORK BILL
+Bill 206 would have set up a process to develop standards later. Building Up lays out the standards themselves, in **8 areas,** along with the enforcement (inspectors, compliance orders and fines) and a full education standard. Both are on the record for anyone to read and compare.
+
+Building Up is free to share, print and use. You'll find it in **Documents,** under Building Up.`
+      },
+      {
         title: "Building something new: looking for people (December 29, 2026)",
         date: "2026-12-29",
         streams: ["AISH / ADAP / CPP-D", "Income Support", "Children / FSCD", "Seniors Benefits CPP/CPPD", "Veterans", "Continuing Care / Home Care", "General Topics"],
@@ -51,6 +74,8 @@ Nothing is registered yet. Right now I'm looking for:
 **And maybe a leader.** It doesn't have to be me. What matters is that the right people are at the table.
 
 If this is you, or someone you know, email me at **albertadisabilitybreakdown@outlook.com** with **"Building something new"** in the subject line. Tell me which area you know from experience and how you'd like to help. **Please don't post your medical or benefit details publicly.** Keep those private.
+
+**Want the details first?** Read the [Building Something New information package](/pdfs/aish-adap/december-2026-docs/Building_Something_New_Information_Package_PRINT.pdf) (5 pages, PDF). It covers how our MLAs would be paid, where the rest of the salary would go, what it takes to register a party in Alberta, and what we haven't figured out yet.
 
 One car accident, one diagnosis, one bad fall, and you're one of us. Let's bring the people back into politics.`
       },
