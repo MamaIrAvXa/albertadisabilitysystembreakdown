@@ -9,6 +9,457 @@
    ─────────────────────────────────────────────────────────────── */
 const DAILY_NEWS = [
   {
+    date: "2026-12-29",
+    stream: "AISH / ADAP / CPP-D",
+    title: "Where Things Stand \u2014 December 29, 2026",
+    body: `Ottawa posted the 2027 Canada Pension Plan (CPP) amounts today. The RDSP family rule ends in 2 days. And 2 things start January 1 that I hadn't covered yet: a lower default electricity rate, and a way for some caregivers to get the new Alberta caregiver credit on their paycheques now.
+
+Neither government announced a new Alberta disability rate, date or rule today.
+
+## 2 DAYS LEFT: THE RDSP FAMILY RULE
+A Registered Disability Savings Plan (RDSP) is a savings plan for people approved for the Disability Tax Credit. Normally the adult opens it themselves. Until Thursday, December 31, a family member can open one for them if all of these are true:
+
+The family member is a parent, a spouse or common-law partner, or a brother or sister (18 or older)
+
+The bank doubts the adult can sign the contract
+
+Nobody is legally acting for the adult, like a guardian or trustee
+
+The adult doesn't already have an RDSP
+
+The law says the plan has to be opened "before 2027." Bill C-43 in Ottawa would keep the rule going, but it hasn't passed. It's still in the House of Commons.
+
+What to do: call your bank first thing tomorrow. Ask for its own cutoff and its New Year's Eve hours. If you can't get it done by Thursday, don't give up. If the bill passes, the rule could come back, but until then a bank may have to say no. More in tonight's Kids and Families post.
+
+## NEW TODAY: CPP AMOUNTS FOR 2027
+If your CPP disability benefit starts in January 2027 or later, the most you can get is $1,810.76 a month (it was $1,741.20). Most people get less. The average for new recipients was $1,246.37 a month in October 2026.
+
+If you're already on CPP disability, you don't jump to the new maximum. Your payment goes up 2.7%, starting with the January 27 payment.
+
+If you're on AISH or ADAP: they count CPP disability, retirement and survivor's benefits as income, dollar for dollar. So expect AISH or ADAP to go down by about what your CPP goes up. The government hasn't said which month that starts.
+
+The CPP children's benefit is paid for the child of a parent who's on CPP disability or who has died. It's now $316.12 a month. If you get it for your child, AISH and ADAP don't count it. If you're 18 to 25, on AISH or ADAP, and you get it for yourself, it's counted.
+
+## WORKING WHILE ON CPP DISABILITY: THE 2027 LIMIT
+If you're on CPP disability and you work, you have to call Service Canada when you start working, and again once you've earned $7,600 before tax in 2027 (it was $7,400 in 2026). Going over that line doesn't end CPP disability by itself, but Service Canada says earnings above it "may affect" your benefits.
+
+Watch the gap if you're also on ADAP. A single person on ADAP can earn $700 a month before it affects ADAP. CPP's $7,600 is a yearly line, and earning ADAP's full $700 every month would take you past it. Staying under ADAP's limit doesn't mean you're under CPP's.
+
+## UPDATE: THE ALBERTA CAREGIVER CREDIT (STARTS JANUARY 1)
+Yesterday I said you'd claim this on your 2027 tax return, filed in early 2028. That's still right, but the 2027 tax form is out now and it tells us more:
+
+Who it's for: people supporting a spouse or partner with a disability, or a family member 18 or older with a disability. A healthy parent or grandparent 65 or older no longer counts.
+
+How much: you can claim up to $13,444. It shrinks once the person you support has a net income over $21,375, and it's gone at $34,819.
+
+Living together: the form doesn't require it for this credit.
+
+You might not have to wait: if you have tax taken off a paycheque or a pension, fill out the 2027 TD1AB form (Alberta's tax credits form) for your employer or pension payer. Then less Alberta tax comes off each payment.
+
+It's a tax credit, not a cheque. It only helps if you owe Alberta income tax. If you already claim that person as your spouse or as an eligible dependant, you may not gain anything.
+
+A free tax clinic can help you work out your number.
+
+## YOUR POWER BILL: THE DEFAULT RATE DROPS ABOUT 10% ON JANUARY 1
+If you never signed a contract with a power company, you're on the Rate of Last Resort. Look for "Rate of Last Resort" or "RoLR" on your bill. The new rate runs from January 1, 2027 to December 31, 2028:
+
+Edmonton (EPCOR) and FortisAlberta areas: 12.01 cents per kilowatt-hour now, 10.81 cents from January 1
+
+Calgary (ENMAX): 12.06 cents now, 10.85 cents from January 1
+
+ATCO Electric areas: 12.02 cents now, 10.82 cents from January 1
+
+It's automatic. Billing and delivery charges are separate and can change on their own. If power is included in your rent, you won't see this directly. It doesn't affect AISH or ADAP.
+
+## 2027 DISABILITY TAX CREDIT AMOUNTS
+If you're approved for the Disability Tax Credit, the 2027 amounts you can claim are $10,610 federally and $17,915 for Alberta, plus up to $6,189 federally for a child under 18. These are amounts you claim on your taxes, not cheques.
+
+## NEW RATES FROM JANUARY 1
+AISH: $1,979 a month (was $1,940)
+
+ADAP: $1,775 a month (was $1,740)
+
+ADAP transition benefit: $204 a month (was $200). This is only for people who were moved from AISH to ADAP. It ends December 31, 2027.
+
+AISH and ADAP child benefit: $306 for your first child, $120 for your second, $90 for your third, $61 for your fourth, and $31 for each child after that
+
+Income Support, single adult renting privately: $878 a month if you're expected to work, $1,021 if you have barriers to full employment
+
+## PAYMENT DATES
+Your December 18 deposit was January's money. Check your payment statement to see which rate it used.
+
+Next AISH, ADAP and Income Support payment: Tuesday, January 26. Then February 23, March 24 and April 27.
+
+Canada Disability Benefit (CDB): up to $204.20, on January 21. If you're on AISH or ADAP, it's clawed back dollar for dollar.
+
+Canada Groceries and Essentials Benefit: January 5. Ottawa still hasn't posted a day for the extra one-time top-up.
+
+Advance Canada Workers Benefit: January 12
+
+Canada Child Benefit: January 20
+
+CPP and Old Age Security (OAS): January 27
+
+## CAR ACCIDENTS AFTER JANUARY 1
+Alberta's new auto insurance system pays medical, recovery and income replacement benefits "regardless of who is at fault." The AISH and ADAP policy manual doesn't mention these new benefits yet. If you're on AISH or ADAP and you're hurt in a crash after January 1, ask your local AISH or ADAP office in writing how the insurance money will be counted before you spend any of it.
+
+## COMMUNITY HOUSING
+The province's law website is still blocked, so I couldn't re-check the new social housing rules. If you're in community housing, ask your housing provider in writing how your income will be counted at your next review.
+
+## THE DATA BREACH
+The government's page still says up to about 350,000 people, and that the number could change. It still doesn't name any program. The government says it won't call, text or email you asking for your social insurance number, banking details or passwords. If someone does, don't answer them.
+
+## OTHER DATES
+January 4: Alberta's Budget 2027 survey closes
+
+January 5: claims close in the Manitoba children-in-care settlement
+
+January 29: comments close on Ottawa's draft tax changes, including a federal caregiver credit that would be paid even if you owe no tax. That's a draft, not law yet.
+
+March 31: Alberta's fuel-tax relief ends, by the government's stated plan
+
+## WHAT I COULDN'T CHECK
+The province's law website (King's Printer) is still blocked, for the ninth night, so I can't say Alberta's laws are unchanged. It's not your connection. Members have seen the same block.
+
+## OFFICES REOPEN MONDAY, JANUARY 4
+Non-urgent offices reopen Monday, January 4. If you run out of food or need shelter before then, call 1-866-644-5135 (780-644-5135 in Edmonton), 24 hours a day.
+
+COVID-19 is rising in Alberta, according to Global and CBC. Worth knowing if you or someone you care for is at higher risk.
+
+## ALSO TONIGHT
+Kids and Families: the RDSP rule in detail, the CPP children's benefit at 18, and what an Ottawa review of the RDSP left out
+
+Seniors: new Old Age Security and Guaranteed Income Supplement amounts for January to March
+
+Veterans: why the new CPP amounts matter if you're on the Income Replacement Benefit
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.
+
+## SOURCES
+[CPP amounts](https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html)
+
+[CPP increase](https://www.canada.ca/en/services/benefits/publicpensions/cpp/receive-benefits/consumer-price-index.html)
+
+[CPP disability earnings](https://www.canada.ca/en/employment-social-development/programs/pension-plan-disability-benefits/reports/toolkit.html)
+
+[2027 TD1AB form](https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1ab/td1ab-27e.pdf)
+
+[TD1AB worksheet](https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1ab-ws/td1ab-ws-27e.pdf)
+
+[Rate of Last Resort](https://ucahelps.alberta.ca/utility-choices/current-rates-and-pricing/rate-of-last-resort/)
+
+[Tax credit amounts](https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html)
+
+[RDSP](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-disability-savings-plan-rdsp/opening-rdsp.html)
+
+[Bill C-43](https://www.parl.ca/legisinfo/en/bill/45-1/c-43)
+
+[ADAP](https://www.alberta.ca/alberta-disability-assistance-program)
+
+[Payment dates](https://www.alberta.ca/aish-adap-and-income-support-payment-dates)
+
+[Holiday closure](https://www.alberta.ca/services-during-holiday-closure)
+
+[Auto insurance](https://www.alberta.ca/care-first-auto-insurance)
+
+[Data breach](https://www.alberta.ca/cybersecurity-incident)
+
+[Federal benefit dates](https://www.canada.ca/en/services/benefits/calendar.html)`
+  },
+  {
+    date: "2026-12-29",
+    stream: "Seniors Benefits CPP/CPPD",
+    title: "Where Things Stand for Seniors \u2014 December 29, 2026",
+    body: `The new federal pension amounts were posted today. You don't need to apply for any of these increases. They happen on their own.
+
+## OLD AGE SECURITY (OAS), JANUARY TO MARCH 2027
+OAS went up 0.4% for this quarter.
+
+If you're 65 to 74: up to $765.55 a month (was $762.50)
+
+If you're 75 or older: up to $842.11 a month (was $838.75)
+
+Some websites are showing $842.10. The government's own figure is $842.11.
+
+## GUARANTEED INCOME SUPPLEMENT (GIS), JANUARY TO MARCH 2027
+Single, widowed or divorced, with income under $23,208: up to $1,143.46 a month (was $1,138.90)
+
+If your spouse or partner gets the full OAS: up to $688.30 a month (was $685.56)
+
+## ALLOWANCE (FOR PEOPLE 60 TO 64)
+Allowance, if your spouse or partner gets GIS, with combined income under $42,960: up to $1,453.85 a month (was $1,448.06)
+
+Allowance for the Survivor, with income under $31,272: up to $1,733.09 a month (was $1,726.18)
+
+## CANADA PENSION PLAN (CPP), 2027
+If you're already getting CPP, your payment goes up 2.7%, starting January 27. For people starting in 2027, the most you can get is:
+
+Retirement pension starting at 65: $1,578.42 a month (was $1,507.65)
+
+Disability benefit: $1,810.76 a month (was $1,741.20)
+
+Post-retirement disability benefit: $626.94 a month (was $610.46)
+
+Survivor's pension, 65 and older: $947.05 a month (was $904.59)
+
+Most people get less than the maximum. If you're on CPP disability, it switches to the retirement pension on its own when you turn 65.
+
+## PAYMENT DATES
+Canada Groceries and Essentials Benefit: January 5. Ottawa still hasn't posted a day for the extra one-time top-up. I'll share it as soon as they do.
+
+Alberta Seniors Benefit: Monday, January 25
+
+CPP and OAS: January 27
+
+## FAMILIES CARING FOR AN OLDER PARENT
+Starting January 1, Alberta's new caregiver credit no longer covers a healthy parent or grandparent 65 or older living with you. It does cover a spouse or partner with a disability, and a family member 18 or older with a disability. The details are in tonight's main post.
+
+## SPECIAL NEEDS ASSISTANCE
+The July 2026 income limits are still the posted ones, and there's no 2027 sheet yet:
+
+Single senior: $28,290 or less for primary and secondary items; $28,291 to $32,690 for primary items only
+
+Senior couple: $45,600 or less for primary and secondary items; $45,601 to $53,800 for primary items only
+
+## LODGES
+The government's page still says each lodge resident "must be left with at least $373 in monthly disposable income." The province's law website is still blocked, so I couldn't re-read the new lodge rules. Nothing goes up here about new lodge charges until I can.
+
+## YOUR POWER BILL
+If you never signed a contract with a power company, your rate drops about 10% on January 1. It's automatic. The details are in tonight's main post.
+
+## SCAM WARNING
+The government says it won't call, text or email you asking for your social insurance number, banking details or passwords. If someone does, hang up or don't answer.
+
+## WHAT I COULDN'T CHECK
+Alberta's law website is still showing a "you have been blocked" page. If it won't load for you either, it's not you. Nothing changed tonight in Alberta seniors' benefit amounts, care charges, forms or booklets, in what I could read.
+
+Offices reopen Monday, January 4. For emergency help with food or shelter before then, call 1-866-644-5135 (780-644-5135 in Edmonton), 24 hours a day.
+
+## ALSO TONIGHT
+Main post: CPP disability and AISH or ADAP, the caregiver credit, your power bill
+
+Kids and Families: the RDSP rule ends in 2 days
+
+Veterans: why the new CPP and OAS amounts matter for the Income Replacement Benefit
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.
+
+## SOURCES
+[OAS and GIS amounts](https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html)
+
+[GIS amounts](https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/benefit-amount.html)
+
+[Allowance amounts](https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/allowance/benefit-amount.html)
+
+[CPP amounts](https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html)
+
+[CPP increase](https://www.canada.ca/en/services/benefits/publicpensions/cpp/receive-benefits/consumer-price-index.html)
+
+[Federal benefit dates](https://www.canada.ca/en/services/benefits/calendar.html)
+
+[Alberta Seniors Benefit](https://www.alberta.ca/alberta-seniors-benefit)
+
+[Special Needs Assistance](https://www.alberta.ca/seniors-special-needs-assistance)
+
+[Lodges](https://www.alberta.ca/affordable-housing-programs)`
+  },
+  {
+    date: "2026-12-29",
+    stream: "Children / FSCD",
+    title: "Where Things Stand for Kids and Families \u2014 December 29, 2026",
+    body: `2 things moved tonight: the RDSP family rule is 2 days from closing, and the Canada Pension Plan (CPP) children's benefit went up.
+
+## 2 DAYS LEFT: THE RDSP FAMILY RULE
+A Registered Disability Savings Plan (RDSP) is a savings plan for people approved for the Disability Tax Credit. The government adds grants and bonds to it.
+
+Normally an adult opens their own RDSP. If your adult son or daughter's ability to sign a contract is in doubt, there's a special rule that lets family open one for them. It ends Thursday, December 31. You can use it if all of these are true:
+
+You're their parent, spouse or common-law partner, or brother or sister (18 or older)
+
+The bank doubts they can sign the contract
+
+Nobody is legally acting for them, like a guardian or trustee
+
+They don't already have an RDSP
+
+The rule has a second part that also ends December 31. If a family member who holds the plan dies, another qualifying family member can take it over. That also has to happen "before 2027."
+
+Bill C-43 in Ottawa would keep both parts going. It hasn't passed. It's still in the House of Commons, and Parliament has risen for the holidays.
+
+What to do: call your bank first thing tomorrow. Ask for its own cutoff and its New Year's Eve hours. If you can't get it done by Thursday, don't give up. If the bill passes, the rule could come back, but until then a bank may have to say no. Nobody can say yet what happens to a plan opened in January, so ask the bank before you count on it.
+
+## WHAT OTTAWA'S OWN REVIEW LEFT OUT
+Employment and Social Development Canada runs the RDSP. In its 2025 evaluation of the program, it interviewed 7 provincial and territorial governments and public guardian and trustee groups. The published report doesn't use the words "legal representation" once, and doesn't mention Alberta.
+
+The family rule was only ever meant to give provinces time to fix the problem of who can legally open a plan for an adult. The evaluation names 3 barriers to opening an RDSP: the withdrawal rules, the grant and bond holdback, and uncertain life expectancy. Who can legally open the plan isn't one of them.
+
+That's an evaluation report, not a law, and it doesn't tell us what Alberta did or didn't do. But the deadline is in 2 days, and the people who run the program haven't treated it as a problem worth naming.
+
+## UP FROM JANUARY: THE CPP CHILDREN'S BENEFIT
+If you get CPP disability, or your child's other parent got CPP and has died, your child may get the CPP children's benefit. From January:
+
+Under 18, or a full-time student 18 to 25: $316.12 a month (was $307.81)
+
+Part-time student: $158.06 a month (was $153.91)
+
+If you're on AISH or ADAP and you get this for your dependent child, AISH and ADAP don't count it. If your young adult is 18 to 25, on AISH or ADAP themselves, and gets it for themselves, it's counted.
+
+Turning 18 changes nothing for this benefit if they stay in school full time. If they leave school, it stops. I haven't found any Alberta transition-to-adulthood material that tells families that.
+
+The most you can get on CPP disability rises to $1,810.76 a month for benefits that start in 2027. If you're already on it, yours goes up 2.7%, starting January 27. AISH and ADAP count it as income, dollar for dollar.
+
+## FOR PARENTS CARING FOR AN ADULT CHILD: THE ALBERTA CAREGIVER CREDIT
+Starting January 1, if you support a family member 18 or older with a disability, you can claim up to $13,444 on your Alberta taxes. It shrinks once their net income is over $21,375 and is gone at $34,819. The 2027 form doesn't require you to live together. If you have tax taken off a paycheque or a pension, you can put this on the 2027 TD1AB form (Alberta's tax credits form) now and have less tax taken off each payment. It only helps if you owe Alberta income tax.
+
+## AISH AND ADAP CHILD BENEFIT FROM JANUARY 1
+$306 for your first child, $120 for your second, $90 for your third, $61 for your fourth, and $31 for each child after that.
+
+## SCHOOLS
+A change to Alberta's Education Act still comes into force January 4. A separate set of changes that was set for the same day was cancelled and moved to September 1, 2028. Those are 2 different things.
+
+Bill 33 became law on December 3, but the parts I'm watching for students haven't started. A law gets royal assent first and a start date later. Neither has a start date yet.
+
+The Family Support for Children with Disabilities (FSCD) policy manual has had one published update in all of 2026, on February 20.
+
+## PAYMENT DATES
+Canada Groceries and Essentials Benefit: January 5. No day has been posted for the extra one-time top-up.
+
+Canada Child Benefit: January 20
+
+Canada Disability Benefit: up to $204.20 on January 21. If you're on AISH or ADAP, it's clawed back dollar for dollar.
+
+AISH and ADAP: Tuesday, January 26. Your December 18 deposit was January's money.
+
+CPP: January 27
+
+Alberta Child and Family Benefit: February 26. There are only 4 payments in all of 2027: February 26, May 27, August 27 and November 26.
+
+## WHAT I COULDN'T CHECK
+The province's law website is still blocked, for the ninth night. The FSCD rates only live there, so I can't confirm them.
+
+Offices reopen Monday, January 4. For emergency help with food or shelter before then, call 1-866-644-5135 (780-644-5135 in Edmonton), 24 hours a day.
+
+## ALSO TONIGHT
+Main post: the full 2027 CPP changes, working while on CPP disability, the caregiver credit and your power bill
+
+Seniors: new Old Age Security amounts for January to March
+
+Veterans: CAF pension and VAC payment dates
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.
+
+## SOURCES
+[RDSP](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-disability-savings-plan-rdsp/opening-rdsp.html)
+
+[Bill C-43](https://www.parl.ca/legisinfo/en/bill/45-1/c-43)
+
+[RDSP evaluation](https://www.canada.ca/en/employment-social-development/corporate/reports/evaluations/disability-savings.html)
+
+[CPP amounts](https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html)
+
+[2027 TD1AB form](https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1ab/td1ab-27e.pdf)
+
+[Proclamations](https://www.alberta.ca/proclamations)
+
+[Federal payment dates](https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html)
+
+[ADAP](https://www.alberta.ca/alberta-disability-assistance-program)`
+  },
+  {
+    date: "2026-12-29",
+    stream: "Veterans",
+    title: "Where Things Stand for Veterans \u2014 December 29, 2026",
+    body: `Quiet again for Veterans Affairs Canada (VAC) itself. No VAC rate, payment date or income rule changed in anything I could read tonight. But Ottawa posted new Canada Pension Plan (CPP) and Old Age Security (OAS) amounts today, and those can change VAC money.
+
+## ON THE INCOME REPLACEMENT BENEFIT (IRB)? READ THIS
+VAC reduces your IRB by other income, including OAS, CPP and your Canadian Armed Forces (CAF) pension. So when CPP or OAS goes up, your IRB can change, even though nothing is posted on VAC's site.
+
+CPP goes up 2.7% in January for people already getting it. For people starting in 2027, the CPP disability maximum is $1,810.76 a month.
+
+OAS goes up 0.4% for January to March. If you're 65 to 74, the most you can get is $765.55 a month.
+
+If your CPP or OAS changes, tell VAC. How much your IRB changes depends on your own file.
+
+Also on the IRB:
+
+You can earn up to $20,000 a year from work without it reducing your IRB.
+
+At 65, IRB drops to 70% of what it was before 65, minus those other incomes.
+
+## PAYMENT DATES
+CAF pension: the next deposit is January 27. Changes to your address, direct deposit or tax deductions for January have to be in by January 13. CAF pensions go up 2.6% for 2027.
+
+VAC disability benefits: the first 2027 payment is January 28. After that: February 25, March 30, April 29, May 28, June 29, July 29, August 30, September 28, October 28, November 29 and December 23.
+
+## VAC'S 2027 RATES
+VAC hasn't put its 2027 rates on its rates page yet. I'll share the exact amounts as soon as it does.
+
+## THINGS THAT STILL HOLD
+Royal Canadian Mounted Police (RCMP) disability awards: from January 1, they're adjusted each year by the Consumer Price Index (inflation) only.
+
+Additional Pain and Suffering Compensation (APSC): there's no time limit to ask the Veterans Review and Appeal Board (VRAB) to review an APSC decision.
+
+Health-related travel: you have 18 months from your medical appointment to claim.
+
+The privacy breach class action (Federal Court file T-982-20): the deadline to claim is February 3, 2027.
+
+## ON AISH OR ADAP TOO?
+Your January AISH or ADAP payment already came on December 18, so it has to stretch a bit further this time. The next one is Tuesday, January 26.
+
+Pain and Suffering Compensation (PSC) isn't counted as income, and it's exempt as an asset.
+
+APSC isn't counted as income, but it's not exempt as an asset.
+
+CPP disability counts as income on AISH and ADAP, dollar for dollar.
+
+From January 1, if your partner gets a pension, the first $1,224 a month is fully exempt, and 25% of the rest is exempt.
+
+From January 1, ADAP is $1,775 a month. The transition benefit for people moved from AISH to ADAP is $204 a month, and it ends December 31, 2027.
+
+## WHAT I COULDN'T CHECK
+Alberta's law website is still blocked, for the ninth night, so I couldn't read Alberta's new orders or the Alberta Gazette.
+
+Alberta Supports Centres reopen Monday, January 4. If you're in a jam before then, the 24/7 emergency line is 1-866-644-5135 (780-644-5135 in Edmonton).
+
+## ALSO TONIGHT
+Main post: the full 2027 CPP changes and working while on CPP disability
+
+Seniors: the new OAS and Guaranteed Income Supplement amounts
+
+Kids and Families: the RDSP rule ends in 2 days
+
+## IF TONIGHT IS A HARD ONE
+If you're a Veteran or a family member and need someone to talk to, **VAC's Assistance Service is free and open 24/7 at 1-800-268-7708**.
+
+Call or text **988** any time. You don't have to wait for me. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day. The campaign line is **587-590-3590**.
+
+## SOURCES
+[VAC payment dates](https://veterans.gc.ca/en/mental-and-physical-health/physical-health-and-wellness/compensation-illness-or-injury/disability-benefits)
+
+[VAC rates](https://veterans.gc.ca/en/about-vac/resources/rates)
+
+[IRB](https://veterans.gc.ca/en/financial-programs-and-services/income-support/income-replacement-benefit)
+
+[CAF pension calendar](https://www.canada.ca/en/public-services-procurement/services/pay-pension/canadian-armed-forces/retired/plan-information/calendar.html)
+
+[CPP amounts](https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html)
+
+[OAS amounts](https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html)
+
+[RCMP Superannuation Act s.34.1](https://laws-lois.justice.gc.ca/eng/acts/R-11/section-34.1.html)
+
+[VRAB on APSC](https://vrab-tacra.gc.ca/en/news/what-s-new/veterans-review-and-appeal-board-issues-interpretation-decision-additional-pain-0)
+
+[Health-related travel](https://veterans.gc.ca/en/financial-programs-and-services/medical-costs/health-related-travel-expenses)
+
+[Class action](https://www.canada.ca/en/government/system/digital-government/online-security-privacy/sweet-hmk-class-action-suit/notice-settlement-approval-sweet-v-his-majesty-king-federal-court-file-t-982-20.html)
+
+[AISH and ADAP income table](https://manuals.alberta.ca/dia-policy-manual/aish-adap-program-policy/income/income-type-exemption-table/)`
+  },
+  {
     date: "2026-12-28",
     stream: "AISH / ADAP / CPP-D",
     title: "Where Things Stand \u2014 December 28, 2026",
