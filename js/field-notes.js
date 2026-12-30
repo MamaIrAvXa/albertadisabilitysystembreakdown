@@ -16,6 +16,48 @@ const FIELD_NOTES = [
     blurb: "The longer breakdowns — the reasoning and the receipts behind the headlines. Peer information, not legal advice.",
     items: [
       {
+        title: "7 minutes late, appointment cancelled, $50 fee (December 29, 2026)",
+        date: "2026-12-29",
+        streams: ["AISH / ADAP / CPP-D", "Income Support", "Seniors Benefits CPP/CPPD", "Children / FSCD", "Veterans", "General Topics"],
+        body: `You arrive at your doctor's office a few minutes late. Maybe the bus didn't come, maybe it was a bad pain day, maybe it took longer than usual to get out the door. You walk up to the desk, and they tell you your appointment's been cancelled. And there's a fee.
+
+Meanwhile, how many of us have sat in waiting rooms across this province for an hour or more, waiting for the doctor to see us? Nobody cancels anything for that. Nobody pays us for our time.
+
+This has happened to me.
+
+Here's what I found out. A missed appointment isn't covered by Alberta Health Care, so doctors' offices are allowed to charge for it. The college that oversees doctors in Alberta says it doesn't oversee what doctors bill, and I couldn't find any limit on how much an office can charge. So offices set their own fees.
+
+And it's this community that feels it the hardest. **$50 is a prescription. It's half our grocery budget for the week.** Some offices won't book you another appointment until the fee is paid. That leaves people without care, and without the medication they need.
+
+**This needs to change.**
+
+## A FEW THINGS YOU CAN DO
+**Ask whether you were told about the fee directly.** The college's rules say patients must be told about fees for services that aren't covered before the service, and a general notice in the office, like a sign on the wall, isn't enough by itself.
+
+**Ask whether the fee reflects what you can afford.** The same rules say fees must reasonably reflect the doctor's costs **and the patient's ability to pay,** and the doctor must be able to explain the fee if asked.
+
+**Ask for the office's missed appointment policy in writing.**
+
+**Ask if the fee can be waived, or paid in small amounts.** Tell them what it means for your budget.
+
+**If an office refuses to see you until you pay,** and you need care or a prescription, you can contact the College of Physicians and Surgeons of Alberta (CPSA) at [cpsa.ca](https://cpsa.ca) and ask whether that's allowed.
+
+## OTHER PROVINCES
+Other provinces have been fairer about this. In Manitoba, doctors are told not to charge a missed appointment fee when they themselves weren't available on time. In Ontario, doctors are told to think about whether a patient can afford to pay, and to make exceptions when it's reasonable. Alberta's rules on these fees haven't been updated since 2014, and they're under review right now. The proposed changes include new wording on missed appointments.
+
+## WHAT'S BEEN YOUR EXPERIENCE?
+Have you been charged a missed appointment or late fee? How much was it? Were you told about it ahead of time? Did an office refuse to see you until you paid? Tell us in [our Facebook group](https://www.facebook.com/groups/963489306025962). **Please don't post your doctor's name or the name of the clinic.**
+
+## SOURCES
+[CPSA, Charging for Uninsured Professional Services](https://cpsa.ca/physicians/standards-of-practice/charging-for-uninsured-professional-services)
+
+[CPSA review of the standard](https://cpsa.ca/?p=25818)
+
+[Doctors Manitoba, missed appointments](https://doctorsmanitoba.ca/managing-your-practice/remuneration/uninsured-services/uninsured-patients-and-services/missed-appointments)
+
+[College of Physicians and Surgeons of Ontario](https://www.cpso.on.ca/Physicians/Policies-Guidance/Policies/Uninsured-Services-Billing-and-Block-Fees)`
+      },
+      {
         title: "Update to Building Up (December 29, 2026)",
         date: "2026-12-29",
         streams: ["AISH / ADAP / CPP-D", "Children / FSCD", "Seniors Benefits CPP/CPPD", "Veterans", "General Topics"],
