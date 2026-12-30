@@ -73,9 +73,12 @@ Nothing is registered yet. Right now I'm looking for:
 
 **And maybe a leader.** It doesn't have to be me. What matters is that the right people are at the table.
 
-If this is you, or someone you know, email me at **albertadisabilitybreakdown@outlook.com** with **"Building something new"** in the subject line. Tell me which area you know from experience and how you'd like to help. **Please don't post your medical or benefit details publicly.** Keep those private.
+## READ MORE
+The [information package](/pdfs/aish-adap/december-2026-docs/Building_Something_New_Information_Package_PRINT.pdf) (5 pages, PDF) explains who we'd be, what we'd stand for, how the money would work and what we'd do first. **Please read the money part carefully. It isn't for everyone.**
 
-**Want the details first?** Read the [Building Something New information package](/pdfs/aish-adap/december-2026-docs/Building_Something_New_Information_Package_PRINT.pdf) (5 pages, PDF). It covers how our MLAs would be paid, where the rest of the salary would go, what it takes to register a party in Alberta, and what we haven't figured out yet.
+The first thing we'd push for is an accessibility law for Alberta. [Building Up](/pdfs/aish-adap/building-up/0_Building_Up_May2026.pdf) (PDF) is the blueprint for it. It's long, so start with the 10 design choices and the 8 areas it covers. It was written in May 2026, and some things have changed since then. The updates are in the Field Notes post "Update to Building Up (December 29, 2026)."
+
+If this is you, or someone you know, email me at **albertadisabilitybreakdown@outlook.com** with **"Building something new"** in the subject line. Tell me which area you know from experience and how you'd like to help. **Please don't post your medical or benefit details publicly.** Keep those private.
 
 One car accident, one diagnosis, one bad fall, and you're one of us. Let's bring the people back into politics.`
       },
