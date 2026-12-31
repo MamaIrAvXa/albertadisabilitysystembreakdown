@@ -16,6 +16,29 @@ const FIELD_NOTES = [
     blurb: "The longer breakdowns — the reasoning and the receipts behind the headlines. Peer information, not legal advice.",
     items: [
       {
+        title: "We are not entitled. We are surviving. (December 30, 2026)",
+        date: "2026-12-30",
+        streams: ["AISH / ADAP / CPP-D", "General Topics"],
+        body: `Here's something people need to understand: **disability is the only group anyone can join at any time.** One car accident, one diagnosis, one bad fall, and you're one of us. No one is exempt.
+
+I get why working people are frustrated. The working class is overworked and under-living their own lives, and that's real. But people on AISH and ADAP aren't the reason. Every one of us has different barriers, and most people never see them.
+
+If you want someone to be angry at, look up. MLAs in this province get a base salary of **$123,838** of taxpayer money. Ask them where your money goes. Ask about the projects that never see the light of day. That's accountability. Pointing at disabled people isn't.
+
+These programs are here for **EVERYONE** who needs them, including you, someday, if life turns on a dime.
+
+And for anyone who thinks we're sitting on a golden goose: imagine living on **$1,979 a month on AISH,** or **$1,775 on ADAP.** Not every 2 weeks. **A MONTH.** That has to cover rent, bills, food and everything else, in Alberta, this year. Have you seen your own bills go up? We're paying those same prices on a fraction of the income.
+
+That isn't living. It's surviving. If you think you could build a meaningful life on that, I invite you to try, using only the resources we're allowed to use.
+
+**We are not entitled. We are surviving disabilities in a province that doesn't meet our basic needs.**
+
+## SOURCES
+[MLA base salary: Legislative Assembly of Alberta, MLA Compensation Adjustments](https://www.assembly.ab.ca/members/related-resources/mla-compensation-adjustments)
+
+[AISH and ADAP rates from January 1, 2027: Alberta Disability Assistance Program](https://www.alberta.ca/alberta-disability-assistance-program)`
+      },
+      {
         title: "7 minutes late, appointment cancelled, $50 fee (December 29, 2026)",
         date: "2026-12-29",
         streams: ["AISH / ADAP / CPP-D", "Income Support", "Seniors Benefits CPP/CPPD", "Children / FSCD", "Veterans", "General Topics"],
