@@ -16,6 +16,28 @@ const FIELD_NOTES = [
     blurb: "The longer breakdowns — the reasoning and the receipts behind the headlines. Peer information, not legal advice.",
     items: [
       {
+        title: "Happy New Year (December 31, 2026)",
+        date: "2026-12-31",
+        streams: ["AISH / ADAP / CPP-D", "Income Support", "Seniors Benefits CPP/CPPD", "Children / FSCD", "Veterans", "Continuing Care / Home Care", "General Topics"],
+        body: `We're spending our last night of 2026 the way I like best: cozy by the fire, the kids bundled up in blankets, and the dog snoring on the rug. Nothing fancy, and that's exactly what I needed.
+
+What a year it's been. 2026 asked so much of this community. The move from AISH to ADAP, the letters, the appeals, the forms, the waiting, and all the worry that came with it. And through all of it, you showed up for each other. You answered each other's questions, shared what you learned, cheered when someone got back on AISH, and sat with each other on the hard days.
+
+I started this community to share information. What it became is a family. Thank you for trusting me with your questions, your stories and your hard moments. I don't take that lightly.
+
+My wish for all of us in 2027: more good days than bad ones, answers that come faster, and a little more ease. Whatever comes, we'll keep learning it together and sharing it in plain language, so nobody has to figure it out alone.
+
+## A FEW REMINDERS FOR THE NEW YEAR
+**Government offices reopen Monday, January 4.**
+
+**The next AISH, ADAP and Income Support payment is Tuesday, January 26.**
+
+Stay warm, stay safe, and be gentle with yourselves tonight. **Happy New Year.**
+
+## IF TONIGHT IS A HARD ONE
+Call or text **988** any time. You're not alone. The **Alberta Mental Health Help Line is 1-877-303-2642**, also any hour. If you have no money tonight, the **Income Support Contact Centre, 1-866-644-5135**, is answered 24 hours a day.`
+      },
+      {
         title: "We are not entitled. We are surviving. (December 30, 2026)",
         date: "2026-12-30",
         streams: ["AISH / ADAP / CPP-D", "General Topics"],
