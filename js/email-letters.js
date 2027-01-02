@@ -14,6 +14,81 @@
    ─────────────────────────────────────────────────────────────── */
 const EMAIL_LETTERS = [
   {
+    id: "school-emergency-plan",
+    stream: "Children / FSCD",
+    title: "NEW \u2014 Ask your child's school how its emergency plan covers your child",
+    blurb: "In September, the Minister of Education signed the School Critical Emergency Standards (Ministerial Order 029/2026). By Monday, January 4, every school authority (a school board or whoever runs the school) has to have an overall emergency framework, early childhood programs included. By April 5, every school has to have its own emergency plan, covering evacuation, shelter-in-place, lockdown, hold and secure, and the all clear. Schools have to practise the plans and share them with parents every year. When we read the order in September, it never used the word \"disability,\" and it didn't mention mobility or medication either. So if your child uses a wheelchair, can't be quiet in a lockdown, panics at alarms or needs medication on time, don't assume the plan covers it. Schools are writing these plans between now and April. This email asks the principal the questions in writing.",
+    to: "",
+    toHint: "Send it to <b>your child's principal</b>. You can find the principal's email on the school's website, or ask the school office.",
+    cc: "",
+    ccHint: "Copy your child's teacher, and the learning support or inclusive education lead if your child has an IPP.",
+    subject: "Emergency plan for my child - [Child's full name] - [Grade or class]",
+    note: "Fill in everything in [brackets] and delete the questions that don't apply. Describe only what the school needs to know to keep your child safe: you don't have to share a diagnosis. Ask for the answers in writing, and keep a copy of what you sent and what they send back, with the dates. If you hear nothing in 2 weeks, send it again and say it's a follow-up. Don't send this to ADSB.",
+    released: "2027-01-02",
+    body:
+`Hello [Principal's name],
+
+I'm the [mother / father / parent / guardian] of [child's full name], in [grade or class] at [school name].
+
+I understand that under the School Critical Emergency Standards (Ministerial Order 029/2026), every school has to have its own emergency plan by April 5, 2027, covering evacuation, shelter-in-place, lockdown, hold and secure, and the all clear. I'd like to make sure the plan covers my child.
+
+My child [describe only what the school needs to know. For example: uses a wheelchair / can't manage stairs / can't stay quiet in a lockdown / panics at alarms / needs medication at set times / needs an adult beside them to follow instructions].
+
+Please tell me in writing:
+
+1. Who will help my child get out of the building in an evacuation, and how? [Add if it applies: What happens if the elevator can't be used?]
+
+2. What happens for my child in a lockdown or a hold and secure, and who will be with them?
+
+3. Where will my child's medication and medical supplies be kept, and will they go with my child in an emergency? [Delete this question if it doesn't apply.]
+
+4. How will my child be prepared for drills, and can I be told before a drill happens?
+
+5. When will the school's emergency plan be shared with parents, and can my child's needs be written into it, or into their IPP or health plan?
+
+[Add any other questions about your child here.]
+
+I'm happy to meet to go over this. Thank you for making sure my child is included in the plan.
+
+[Your full name]
+[Date]
+[Your phone number]`
+  },
+  {
+    id: "anthem-excusal",
+    stream: "Children / FSCD",
+    title: "NEW \u2014 Excuse your child from the national anthem at school",
+    blurb: "From Monday, January 4, 2027, a change to Alberta's Education Act means schools have to play the national anthem at least once a week. Some kids with disabilities can't stand. Some can't speak or sing. For some, a loud room full of voices is painful, and they need to step out. That isn't disrespect. It's their disability. The law doesn't mention disability at all. It gives one way to be excused, and that's a signed request from a parent. If your child would struggle, don't wait for a hard morning. Fill in this note and send it to the principal or teacher.",
+    to: "",
+    toHint: "Send it to <b>your child's principal</b>, and copy the teacher if you like. You can find the principal's email on the school's website, or ask the school office.",
+    cc: "",
+    ccHint: "Copy your child's teacher if you want them to know too.",
+    subject: "Anthem excusal request - [Child's full name] - [Grade or class]",
+    note: "Fill in everything in [brackets], and delete the option you don't want. The disability part is optional: share only what you're comfortable with. The law asks for a request signed by a parent, so end with your full name and the date. If the school says an email isn't enough, print it, sign it by hand and hand it in. Keep a copy of what you sent, with the date. Don't send this to ADSB.",
+    released: "2027-01-02",
+    body:
+`Hello [Principal's or teacher's name],
+
+I'm the [mother / father / parent / guardian] of [child's full name], in [grade or class] at [school name].
+
+Please excuse my child from taking part in the national anthem, starting [date, for example Monday, January 4, 2027].
+
+[Choose one and delete the other:]
+My child may leave the room while the anthem is played.
+OR
+My child may stay in the room without standing or singing.
+
+[Optional. Add this only if you want to, and say only what you're comfortable sharing:]
+This is because of my child's disability. [For example: my child can't stand for long / can't speak or sing / finds a loud room full of voices painful and needs to step out.] It isn't disrespect.
+
+Please confirm that you've received this request and that it's been noted for my child's class. If you need this request in a different form, for example printed and signed on paper, please tell me.
+
+Signed,
+[Your full name]
+[Date]
+[Your phone number]`
+  },
+  {
     id: "income-report-pay-stubs",
     title: "NEW \u2014 Monthly income report: send your pay stubs to your AISH or ADAP office",
     blurb: "If you work while you're on AISH or ADAP, you have to report what you earn. This template lays out each pay stub the same way every month (pay period, hours, gross pay, deductions, net pay), so the office has everything it needs and nothing gets missed or guessed. Attach your pay stubs and fill in the blanks.",
