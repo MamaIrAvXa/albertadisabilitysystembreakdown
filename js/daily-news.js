@@ -181,6 +181,8 @@ I read the law on appeal time limits tonight. After Service Canada reconsiders a
 
 That's what happened in a tribunal decision last month. A senior's years in Canada were recounted from 40 down to 22, which means a smaller OAS pension. His appeal came in more than a year after the decision, so it didn't go ahead, and the case ended before anyone looked at whether the recount was right.
 
+**You have 90 days from getting Service Canada's decision letter to ask for a reconsideration.** If you still disagree after that, you have 90 days to appeal to the Social Security Tribunal.
+
 What to do: ask for a reconsideration first. Keep your letters, and write the date you got each one on the envelope.
 
 ## THE BREACH: LETTERS BY MAIL
