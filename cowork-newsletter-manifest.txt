@@ -1,5 +1,5 @@
 # ADSB Newsletter Manifest — FULL SITE (every git-tracked file, not PDFs only)
-# Generated: 2026-12-26 02:17 UTC | HEAD: 4eaccdf | Format: <sha1-12>	<path>
+# Generated: 2027-01-02 02:18 UTC | HEAD: 55247e7 | Format: <sha1-12>	<path>
 # Next run: diff this list, AND run `git diff <last HEAD> HEAD` to catch content added inside js/*.js data files.
 # Note: hashes are sha1 of the working-tree file read through the folder bridge; this run's Pass B found no unstable binaries.
 ff42ba4d877f	.gitattributes
@@ -115,17 +115,17 @@ a0db6ce003ac	audio/the-full-plain-language-library/9_Plain_Language_What_Your_Do
 4dcafd8303d8	cta-card.html
 90095b86efb3	fcssaa-package-section.html
 2082d2df8fa8	fcssaa.html
-5ec3b8b0ae31	index.html
-368f35fe7ca0	js/app.js
-4f21c35586ac	js/daily-news.js
+a1c96ae4ca49	index.html
+ce28d049403a	js/app.js
+d601136adfb5	js/daily-news.js
 90d3a361371a	js/email-letters.js
-a8d5d81b29de	js/faq.js
-bd2bdfe8d83a	js/field-notes.js
+dd9a13d6081b	js/faq.js
+6a2c7b7a73e9	js/field-notes.js
 a4bd59dab381	js/legal-package-sender.js
-838932ab689c	js/source-library.js
+29ff99e7a6d0	js/source-library.js
 a1398ef03296	netlify-catchall-fix.toml
 ff383b5d2421	netlify-redirects-to-add.toml
-5f5d82058e77	netlify.toml
+726b62434908	netlify.toml
 a69f06d23499	pdfs/aish-adap/access-gap/Access_Gap_Penalized_for_NonAbility.pdf
 8264e116f493	pdfs/aish-adap/access-gap/Access_Gap_Plain_Language.pdf
 720aac91cbbc	pdfs/aish-adap/adsb-from-greatness-to-betrayal/ADSB_From_Greatness_to_Betrayal_Complete_May2026.pdf
@@ -275,6 +275,7 @@ d4532cc6f219	pdfs/aish-adap/compound-failure/4_Compound_Failure_Pillar_III_FINAL
 91d1e866911f	pdfs/aish-adap/compound-failure/5_Compound_Failure_Section_V_FINAL.pdf
 324de986897e	pdfs/aish-adap/compound-failure/6_Compound_Failure_Section_VI_FINAL.pdf
 08eb77bfaa22	pdfs/aish-adap/consultation-gap-rebuttal/Consultation_Gap_Rebuttal_April2026.pdf
+699e1cb27845	pdfs/aish-adap/december-2026-docs/Building_Something_New_Information_Package_PRINT.pdf
 d42653c36778	pdfs/aish-adap/fillable/10_Fillable_Disability_Refugee_Newfoundland_and_Labrador.pdf
 d6943fb3d03e	pdfs/aish-adap/fillable/1_Fillable_Disability_Refugee_British_Columbia.pdf
 d7f801173078	pdfs/aish-adap/fillable/2_Fillable_Disability_Refugee_Saskatchewan.pdf
@@ -664,16 +665,15 @@ f2b0ae315997	pdfs/aish-adap/government-form-originals/news-articles/disabled-alb
 88724226a34d	pdfs/aish-adap/government-form-originals/news-articles/motion-passed-to-request-paused-adap.pdf
 10e4602cc85d	pdfs/aish-adap/government-form-originals/news-articles/st-albert-to-discuss-asking-province-to-pause.pdf
 b1050d2af8cd	pdfs/aish-adap/government-form-originals/regulations/SA 2006, c A-45.1 _ Assured Income for the Severely Handicapped Act _ CanLII.pdf
-16a622335c86	pdfs/aish-adap/government-form-originals/regulations/aish-act-applications-and-appeals-ministerial.pdf
+83486eb9e9aa	pdfs/aish-adap/government-form-originals/regulations/aish-act-applications-and-appeals-ministerial.pdf
+d5a977e1416b	pdfs/aish-adap/government-form-originals/regulations/aish-act-current-as-of-2025-01-01-before-bill-12.pdf
 7994ab5868fd	pdfs/aish-adap/government-form-originals/regulations/aish-act-general-regulation-ar-91-2007.pdf
 ab685fc21df2	pdfs/aish-adap/government-form-originals/regulations/aish-act-general-regulation-ar-96-2026-in-force.pdf
 23cbe73b03ff	pdfs/aish-adap/government-form-originals/regulations/alberta-gazette-part-i-may-30-2026.pdf
 6e2f097e3d58	pdfs/aish-adap/government-form-originals/regulations/alberta-gazette-part-ii-2026-cumulative-index.pdf
 1b649b9d46c9	pdfs/aish-adap/government-form-originals/regulations/alberta-gazette-part-ii-may-15-2026.pdf
-d5a977e1416b	pdfs/aish-adap/government-form-originals/regulations/alberta-kings-printer-publications-page.pdf
-ef659c3e9ce2	pdfs/aish-adap/government-form-originals/regulations/assured-income-for-the-severely-handicapped-act-2.pdf
+e1faa0210299	pdfs/aish-adap/government-form-originals/regulations/assured-income-for-the-severely-handicapped-act-2.pdf
 636309b82871	pdfs/aish-adap/government-form-originals/regulations/assured-income-for-the-severely-handicapped-act-3.pdf
-6f3726aa051d	pdfs/aish-adap/government-form-originals/regulations/assured-income-for-the-severely-handicapped-act.pdf
 43d137b1b99e	pdfs/aish-adap/government-form-originals/regulations/child-youth-and-family-enhancement-act-2.pdf
 6826c41ede1f	pdfs/aish-adap/government-form-originals/regulations/child-youth-and-family-enhancement-act-3.pdf
 331fadfe53af	pdfs/aish-adap/government-form-originals/regulations/child-youth-and-family-enhancement-act-adoption.pdf
@@ -693,11 +693,11 @@ af207329edbb	pdfs/aish-adap/government-form-originals/regulations/early-learning
 803db9bbbab6	pdfs/aish-adap/government-form-originals/regulations/income-and-employment-supports-act-child-and.pdf
 4764e3dc1c94	pdfs/aish-adap/government-form-originals/regulations/income-and-employment-supports-act-disability.pdf
 0353083a7e0f	pdfs/aish-adap/government-form-originals/regulations/income-and-employment-supports-act-recovery.pdf
-a69f81f08db3	pdfs/aish-adap/government-form-originals/regulations/income-and-employment-supports-act-sa-2003-c-i.pdf
+7fd885d9c182	pdfs/aish-adap/government-form-originals/regulations/income-and-employment-supports-act-sa-2003-c-i.pdf
 087b7ba423cd	pdfs/aish-adap/government-form-originals/regulations/income-and-employment-supports-act-support.pdf
 2eaf958deb08	pdfs/aish-adap/government-form-originals/regulations/income-and-employment-supports-act-training.pdf
 a0fe0ad51e67	pdfs/aish-adap/government-form-originals/regulations/mental-health-services-protection-act-sa-2018-c.pdf
-965628b42dd3	pdfs/aish-adap/government-form-originals/regulations/mental-health-services-protection-act.pdf
+2ce02b3b8ca2	pdfs/aish-adap/government-form-originals/regulations/mental-health-services-protection-act.pdf
 859afcac8543	pdfs/aish-adap/government-form-originals/regulations/ministerial-order-2026-001-assisted-living-and.pdf
 8b56c152b72c	pdfs/aish-adap/government-form-originals/regulations/pdd-services-act-developmental-disabilities.pdf
 402efc9ebdbf	pdfs/aish-adap/government-form-originals/regulations/pdd-services-act-pdd-services-regulation-ar-228.pdf
@@ -706,7 +706,7 @@ e34f8d27b437	pdfs/aish-adap/government-form-originals/regulations/protection-for
 8f7545551265	pdfs/aish-adap/government-form-originals/regulations/protection-for-persons-in-care-act-protection.pdf
 0afccb6886a2	pdfs/aish-adap/government-form-originals/regulations/protection-for-persons-in-care-act-sa-2009-c-p.pdf
 38113226b49f	pdfs/aish-adap/government-form-originals/regulations/public-health-act-aids-to-daily-living-and.pdf
-9addd41358ac	pdfs/aish-adap/government-form-originals/regulations/public-sector-compensation-transparency-act-2.pdf
+123f883a2a44	pdfs/aish-adap/government-form-originals/regulations/public-sector-compensation-transparency-act-2.pdf
 9aa0b6c49a10	pdfs/aish-adap/government-form-originals/regulations/public-sector-compensation-transparency-act-sa.pdf
 1e9e64270dc5	pdfs/aish-adap/government-form-originals/regulations/public-sector-compensation-transparency-act.pdf
 25f96af1e478	pdfs/aish-adap/government-form-originals/regulations/seniors-benefit-act-general-regulation-ar-213.pdf
@@ -993,6 +993,7 @@ f2f114a8590d	pdfs/seniors/government-form-originals/01_Seniors_Alberta/SNA_Speci
 57fe50b5d765	pdfs/seniors/government-form-originals/02_Federal_OAS_GIS_CPP/ISP3025_Application_for_the_Guaranteed_Income_Supplement_FILLABLE.pdf
 d0f0187b6386	pdfs/seniors/government-form-originals/02_Federal_OAS_GIS_CPP/ISP3025_Application_for_the_Guaranteed_Income_Supplement_PRINT_COPY.pdf
 d06334862fa4	pdfs/seniors/government-form-originals/02_Federal_OAS_GIS_CPP/NHSP0004_New_Horizons_for_Seniors_Regional_Committee_Application.pdf
+809d8e8eb772	pdfs/shared/budget_book/ADSB_Budget_Book_2025-2026_Cover_Thumbnail.jpg
 98826092b222	pdfs/shared/budget_book/ADSB_Budget_Book_2025-2026_Edition_Digital.pdf
 09fc6836f923	pdfs/shared/civida_low_income_housing/ADSB_Civida_Lights_and_CDB_Rent_Research_Brief_Dec2026.pdf
 36fba010e604	pdfs/shared/civida_low_income_housing/Petition_Civida_Lights_and_CDB_Rent_Dec2026.pdf
@@ -1101,6 +1102,7 @@ d7a9d3b7b2d0	pdfs/source-library/laws/ab-p-32-5/2026-05-14.pdf
 41bd978eca51	pdfs/source-library/laws/ab-p-9-5/2023-12-07.pdf
 4b322682478e	pdfs/source-library/laws/ab-r-17-1/2026-05-14.pdf
 4198d4610d7a	pdfs/source-library/laws/ca-employment-insurance-act/2026-11-29.pdf
+8cbab0b89537	pdfs/source-library/laws/ca-employment-insurance-act/2026-12-07.pdf
 0b7fc4fd7a86	pdfs/source-library/laws/ca-income-tax-act/2026-11-29.pdf
 70136c01ecb8	pdfs/source-library/laws/f-2a0db6a1aa21/2026-12-18.pdf
 6dd8aa9b0871	pdfs/source-library/laws/f-4e1177c29a9a/2026-11-27.pdf
@@ -1173,6 +1175,7 @@ dcb12917c90a	pdfs/source-library/main/adap-engagement-page/2026-02-18.pdf
 ed8f0dd2dfd2	pdfs/source-library/main/adap-fact-sheet/2026-12-12.pdf
 3e8ec878c178	pdfs/source-library/main/adap-fact-sheet/2026-12-18.pdf
 4113300b3f3f	pdfs/source-library/main/adjudication-guide/2026-07-07.pdf
+688590e89102	pdfs/source-library/main/adjudication-guide/2026-12-18.pdf
 c2f418290b9e	pdfs/source-library/main/ca-accessible-canada-act/2026-05-26.pdf
 cec5c0a89b32	pdfs/source-library/main/ca-canada-health-act/2026-05-26.pdf
 98c40c65ab3b	pdfs/source-library/main/cccp-intake-two-qa/2026-12-11.pdf
@@ -1184,6 +1187,7 @@ caee20ddbb1a	pdfs/source-library/main/dia-manual/2026-04-16.pdf
 57c3852ce0b9	pdfs/source-library/main/dia-manual/2026-07-24.pdf
 914bf199d46c	pdfs/source-library/main/dia-manual/2026-12-11.pdf
 fbb7ea29b6af	pdfs/source-library/main/dia-manual/2026-12-18.pdf
+21ea8bc6691c	pdfs/source-library/main/dia-manual/2026-12-21.pdf
 bb3e8ae68f85	pdfs/source-library/main/fbs-aish-adap/2026-01-01.pdf
 7dd5b35f3679	pdfs/source-library/main/fbs-aish-adap/2026-07-02.pdf
 dc372e65b7d0	pdfs/source-library/main/fbs-aish-adap/2026-10-18.pdf
@@ -1194,6 +1198,7 @@ d53b301e5b28	pdfs/source-library/main/fbs-aish-adap/2026-12-18.pdf
 53f0cf598a4f	pdfs/source-library/main/fbs-aish-adap/2026-12-18_c.pdf
 f2e0a4e741b8	pdfs/source-library/main/fbs-aish-adap/2026-12-18_d.pdf
 03a8599570f9	pdfs/source-library/main/guide-to-dia/2026-08-07.pdf
+16a0ed1aa0b2	pdfs/source-library/main/guide-to-dia/2026-12-18.pdf
 c88757aa5f06	pdfs/source-library/main/h-02a43852a215/2026-12-13.pdf
 3c95cc1d8a03	pdfs/source-library/main/h-04b7b5765d0d/2026-05-17.pdf
 033724adb869	pdfs/source-library/main/h-0a3b7d753665/2026-10-18.pdf
@@ -1438,6 +1443,7 @@ c05e3d09ba11	pdfs/source-library/seniors/h-e6d1775fd50e/2026-10-05.pdf
 65b3376255ed	pdfs/source-library/seniors/h-ffc27280f2fb/2026-10-02.pdf
 57fe50b5d765	pdfs/source-library/seniors/isp-3025/2026-10-02.pdf
 bf3e64dca496	pdfs/source-library/seniors/isp-3025/2026-10-02_b.pdf
+b6666f426ba1	pdfs/source-library/seniors/sna-funding-maximums/2026-01-01.pdf
 1b4a2f41f726	pdfs/source-library/seniors/sna-funding-maximums/2026-10-02.pdf
 c2fc45bea23a	pdfs/source-library/seniors/sna-info-sheet/2026-10-02.pdf
 6bef6dacea34	pdfs/source-library/veterans/ca-pension-act/2026-11-12.pdf
@@ -1445,6 +1451,7 @@ ea8ebc048246	pdfs/source-library/veterans/ca-pension-act/2026-11-29.pdf
 a3163a4a5450	pdfs/source-library/veterans/ca-pensions-and-allowances/2026-11-12.pdf
 1f7023c95492	pdfs/source-library/veterans/ca-veterans-well-being-act/2026-11-12.pdf
 49e1a25e2dae	pdfs/source-library/veterans/ca-veterans-well-being-act/2026-11-29.pdf
+316e22cb2584	pdfs/source-library/veterans/ca-veterans-well-being-act/2026-12-07.pdf
 4fad5b1577c8	pdfs/source-library/veterans/ca-veterans-well-being/2026-11-12.pdf
 27f57798638a	pdfs/source-library/veterans/ca-veterans-well-being/2026-11-29.pdf
 bc36b7646afe	pdfs/source-library/veterans/h-2edca82c4f0f/2026-12-13.pdf
